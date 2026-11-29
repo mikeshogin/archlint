@@ -41,7 +41,7 @@
       "status": "PASSED",
       "modularity": 0.577,
       "threshold": 0.3,
-      "communities_count": 28
+      "communities_count": 29
     },
     {
       "name": "abstractness",
@@ -629,110 +629,110 @@
           "component": "tests",
           "impact_radius": 124,
           "sample_dependents": [
-            "src::app::agent_provisioning",
+            "src::app::commands::tui",
+            "src::infra::context_store",
             "src::app::adapters::telegram::attachments",
-            "src::infra::sm_store",
-            "src::app::tasklog",
-            "src::app::workflow"
+            "src::app::process_builder",
+            "src::infra::dto::task"
           ]
         },
         {
           "component": "task",
           "impact_radius": 95,
           "sample_dependents": [
-            "src::infra::sm_store",
-            "src::app::commands::graph",
-            "src::app::workflow",
-            "src::app::commands::agent",
-            "src::domain::workitem"
+            "src::app::commands::tui",
+            "src::infra::context_store",
+            "src::app::message",
+            "src::app::process_builder",
+            "src::infra::dto::task"
           ]
         },
         {
           "component": "context",
           "impact_radius": 94,
           "sample_dependents": [
-            "src::infra::sm_store",
-            "src::app::commands::graph",
-            "src::app::workflow",
-            "src::app::commands::agent",
-            "src::domain::workitem"
+            "src::app::commands::tui",
+            "src::infra::context_store",
+            "src::app::message",
+            "src::app::process_builder",
+            "src::infra::dto::task"
           ]
         },
         {
           "component": "agent",
           "impact_radius": 93,
           "sample_dependents": [
-            "src::infra::sm_store",
-            "src::app::commands::graph",
-            "src::app::workflow",
-            "src::app::commands::agent",
-            "src::domain::workitem"
+            "src::app::commands::tui",
+            "src::infra::context_store",
+            "src::app::message",
+            "src::app::process_builder",
+            "src::infra::dto::task"
           ]
         },
         {
           "component": "message",
           "impact_radius": 92,
           "sample_dependents": [
-            "src::infra::sm_store",
-            "src::app::commands::graph",
-            "src::app::workflow",
-            "src::app::commands::agent",
-            "src::domain::workitem"
+            "src::app::commands::tui",
+            "src::infra::context_store",
+            "src::app::message",
+            "src::app::process_builder",
+            "src::infra::dto::task"
           ]
         },
         {
           "component": "statemachine",
           "impact_radius": 92,
           "sample_dependents": [
-            "src::infra::sm_store",
-            "src::app::commands::graph",
-            "src::app::workflow",
-            "src::app::commands::agent",
-            "src::domain::workitem"
+            "src::app::commands::tui",
+            "src::infra::context_store",
+            "src::app::message",
+            "src::app::process_builder",
+            "src::infra::dto::task"
           ]
         },
         {
           "component": "bus",
           "impact_radius": 74,
           "sample_dependents": [
-            "src::app::commands::graph",
-            "src::app::workflow",
-            "src::app::commands::agent",
-            "src::app::commands::a2a",
-            "src::app::adapters::web"
+            "src::infra::context_store",
+            "src::infra::memory_store",
+            "src::app",
+            "src::app::adapters::web::routes::logout",
+            "src::app::adapters::web::routes::metrics"
           ]
         },
         {
           "component": "events",
           "impact_radius": 61,
           "sample_dependents": [
-            "src::app::a2a",
-            "src::infra::bus_server",
-            "src::infra::sm_store",
-            "src::app::workflow",
-            "src::app::adapters"
+            "src::domain::workitem",
+            "src::app::adapters::web::routes::cost",
+            "src::app::commands::tui",
+            "src::infra::context_store",
+            "src::app::bus"
           ]
         },
         {
           "component": "config_types",
           "impact_radius": 60,
           "sample_dependents": [
-            "src::app::a2a",
-            "src::infra::bus_server",
-            "src::infra::sm_store",
-            "src::app::workflow",
-            "src::app::adapters"
+            "src::domain::workitem",
+            "src::app::adapters::web::routes::cost",
+            "src::app::commands::tui",
+            "src::infra::context_store",
+            "src::app::bus"
           ]
         },
         {
           "component": "workitem",
           "impact_radius": 60,
           "sample_dependents": [
-            "src::app::a2a",
-            "src::infra::bus_server",
-            "src::infra::sm_store",
-            "src::app::workflow",
-            "src::app::adapters"
+            "src::domain::workitem",
+            "src::app::adapters::web::routes::cost",
+            "src::app::commands::tui",
+            "src::infra::context_store",
+            "src::app::bus"
           ]
         }
       ],

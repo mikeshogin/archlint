@@ -10,8 +10,8 @@
     "errors": 0
   },
   "graph": {
-    "nodes": 116,
-    "edges": 232
+    "nodes": 119,
+    "edges": 239
   },
   "checks": [
     {
@@ -34,7 +34,7 @@
       "name": "modularity",
       "description": "Модульность графа должна быть >= 0.3",
       "status": "PASSED",
-      "modularity": 0.517,
+      "modularity": 0.514,
       "threshold": 0.3,
       "communities_count": 8
     },
@@ -44,8 +44,8 @@
       "status": "WARNING",
       "abstractness": 0.0,
       "abstract_count": 0,
-      "concrete_count": 116,
-      "total_count": 116,
+      "concrete_count": 119,
+      "total_count": 119,
       "min_threshold": 0.1,
       "max_threshold": 0.8,
       "issue": "Слишком мало абстракций (< 0.1)"
@@ -193,7 +193,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         }
       ],
-      "violations_count": 74
+      "violations_count": 75
     },
     {
       "name": "clustering_coefficient",
@@ -243,41 +243,41 @@
           "coefficient": 0.0
         }
       ],
-      "low_clustering_count": 61
+      "low_clustering_count": 64
     },
     {
       "name": "edge_density",
       "description": "Плотность графа между 0.01 и 0.3",
       "status": "PASSED",
-      "density": 0.0174,
-      "nodes": 116,
-      "edges": 232,
-      "max_possible_edges": 13340
+      "density": 0.017,
+      "nodes": 119,
+      "edges": 239,
+      "max_possible_edges": 14042
     },
     {
       "name": "articulation_points",
       "description": "Критические узлы (удаление разбивает граф)",
       "status": "WARNING",
       "articulation_points": [
-        "git_cliff_core",
-        "git-cliff::src::file",
-        "git-cliff-core::src::release",
-        "git-cliff-core::src::remote",
-        "git-cliff-core::src::markdown",
-        "test",
-        "git-cliff-core::src::error",
-        "git-cliff-core::src::statistics",
-        "git-cliff-core::src::changelog",
         "git-cliff::src::bin::completions",
         "git-cliff::src::bin::mangen",
         "git-cliff::src::main",
         "git-cliff::src::lib",
+        "git-cliff-core::src::remote",
+        "git-cliff-core::src::release",
+        "git-cliff-core::src::error",
+        "git-cliff-core::src::markdown",
+        "test",
+        "git-cliff-core::src::statistics",
+        "git-cliff-core::src::changelog",
+        "git-cliff::src::file",
         "git-cliff::src::args",
         "git-cliff-core::src::repo",
         "git-cliff-core::src::embed",
-        "git-cliff-core::src::config",
-        "serde",
         "git-cliff-core::src::template",
+        "serde",
+        "git-cliff-core::src::config",
+        "git_cliff_core",
         "git-cliff::src::logger"
       ],
       "count": 21,
@@ -382,7 +382,7 @@
       "name": "avg_path_length",
       "description": "Средняя длина пути <= 5.0",
       "status": "PASSED",
-      "avg_path_length": 4.49,
+      "avg_path_length": 4.471,
       "threshold": 5.0
     },
     {
@@ -393,43 +393,43 @@
       "peripheral_nodes": [
         {
           "node": "test",
-          "closeness": 0.165
+          "closeness": 0.161
         },
         {
           "node": "git-cliff-core::error",
-          "closeness": 0.157
+          "closeness": 0.153
         },
         {
           "node": "git-cliff-core::config",
-          "closeness": 0.122
+          "closeness": 0.119
         },
         {
           "node": "serde",
-          "closeness": 0.113
+          "closeness": 0.11
         },
         {
           "node": "pretty_assertions",
-          "closeness": 0.104
+          "closeness": 0.102
         },
         {
           "node": "git_cliff_core",
-          "closeness": 0.078
+          "closeness": 0.085
         },
         {
           "node": "regex",
-          "closeness": 0.078
+          "closeness": 0.076
         },
         {
           "node": "git-cliff-core::remote",
-          "closeness": 0.061
-        },
-        {
-          "node": "git-cliff-core::commit",
-          "closeness": 0.052
+          "closeness": 0.059
         },
         {
           "node": "temp_dir",
-          "closeness": 0.052
+          "closeness": 0.059
+        },
+        {
+          "node": "clap",
+          "closeness": 0.059
         }
       ],
       "avg_closeness": 0.017
@@ -442,42 +442,42 @@
       "influential_nodes": [
         {
           "node": "test",
-          "eigenvector": 0.45
+          "eigenvector": 0.442
         },
         {
           "node": "git-cliff-core::error",
-          "eigenvector": 0.426
+          "eigenvector": 0.419
         },
         {
           "node": "git-cliff-core::config",
-          "eigenvector": 0.332
+          "eigenvector": 0.326
         },
         {
           "node": "serde",
-          "eigenvector": 0.308
+          "eigenvector": 0.303
         }
       ],
       "influential_count": 4,
       "top_5": [
         {
           "node": "test",
-          "eigenvector": 0.45
+          "eigenvector": 0.442
         },
         {
           "node": "git-cliff-core::error",
-          "eigenvector": 0.426
+          "eigenvector": 0.419
         },
         {
           "node": "git-cliff-core::config",
-          "eigenvector": 0.332
+          "eigenvector": 0.326
         },
         {
           "node": "serde",
-          "eigenvector": 0.308
+          "eigenvector": 0.303
         },
         {
           "node": "pretty_assertions",
-          "eigenvector": 0.284
+          "eigenvector": 0.279
         }
       ]
     },
@@ -489,8 +489,8 @@
       "threshold": 5,
       "core_distribution": {
         "1": 55,
-        "2": 21,
-        "3": 15,
+        "2": 18,
+        "3": 21,
         "4": 1,
         "5": 12,
         "6": 12
@@ -527,26 +527,27 @@
       "threshold": 4,
       "large_cliques": [],
       "large_cliques_count": 0,
-      "total_cliques": 232
+      "total_cliques": 239
     },
     {
       "name": "degree_distribution",
       "description": "Распределение степеней узлов",
       "status": "INFO",
-      "mean_degree": 4.0,
-      "std_degree": 4.33,
+      "mean_degree": 4.02,
+      "std_degree": 4.3,
       "max_degree": 19,
       "min_degree": 1,
       "distribution": {
         "1": 55,
-        "2": 10,
-        "3": 10,
-        "4": 7,
-        "5": 3,
-        "6": 7,
-        "7": 1,
+        "2": 11,
+        "3": 11,
+        "4": 6,
+        "5": 5,
+        "6": 5,
+        "7": 3,
         "8": 2,
-        "9": 8,
+        "9": 7,
+        "10": 1,
         "11": 4,
         "12": 3,
         "13": 1,
@@ -562,15 +563,15 @@
       "name": "dependency_entropy",
       "description": "Энтропия распределения зависимостей",
       "status": "PASSED",
-      "entropy": 4.764,
-      "max_entropy": 6.858,
-      "normalized_entropy": 0.695
+      "entropy": 4.84,
+      "max_entropy": 6.895,
+      "normalized_entropy": 0.702
     },
     {
       "name": "gini_coefficient",
       "description": "Коэффициент Джини <= 0.6",
       "status": "PASSED",
-      "gini": 0.523,
+      "gini": 0.52,
       "threshold": 0.6,
       "interpretation": "Неравномерно"
     },
@@ -582,34 +583,34 @@
         {
           "node": "test",
           "degree": 19,
-          "z_score": 3.47
+          "z_score": 3.48
         },
         {
           "node": "git-cliff-core::src::lib",
           "degree": 18,
-          "z_score": 3.24
+          "z_score": 3.25
         },
         {
           "node": "git-cliff-core::error",
           "degree": 18,
-          "z_score": 3.24
+          "z_score": 3.25
         },
         {
           "node": "git-cliff-core::src::remote",
           "degree": 17,
-          "z_score": 3.0
+          "z_score": 3.02
         }
       ],
       "outliers_count": 4,
-      "mean_degree": 4.0,
-      "std_degree": 4.33,
+      "mean_degree": 4.02,
+      "std_degree": 4.3,
       "z_threshold": 3.0
     },
     {
       "name": "algebraic_connectivity",
       "description": "Алгебраическая связность >= 0.1",
       "status": "WARNING",
-      "algebraic_connectivity": 0.0275,
+      "algebraic_connectivity": 0.0277,
       "threshold": 0.1,
       "interpretation": "Слабо связан",
       "issue": "Слабая связность - граф легко разбить"
@@ -635,7 +636,7 @@
       "description": "Радиус изменений <= 20 компонентов",
       "status": "PASSED",
       "threshold": 20,
-      "avg_impact": 2.0,
+      "avg_impact": 2.01,
       "max_impact": 19,
       "top_impact": [
         {
