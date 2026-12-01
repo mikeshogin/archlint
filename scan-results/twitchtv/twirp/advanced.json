@@ -34,7 +34,7 @@
       "name": "modularity",
       "description": "Модульность графа должна быть >= 0.3",
       "status": "PASSED",
-      "modularity": 0.434,
+      "modularity": 0.45,
       "threshold": 0.3,
       "communities_count": 89
     },
@@ -660,110 +660,110 @@
           "component": "fmt",
           "impact_radius": 109,
           "sample_dependents": [
-            "internal::gen::typemap::typemap",
-            "_tools::src::github.com::twitchtv::retool::main",
-            "_tools::src::google.golang.org::protobuf::internal::filedesc::desc",
-            "server_options_test",
-            "_tools::src::google.golang.org::protobuf::internal::impl::validate"
+            "_tools::src::github.com::kisielk::gotool::match18",
+            "clientcompat::run",
+            "_tools::src::golang.org::x::tools::go::ast::astutil::enclosing",
+            "_tools::src::google.golang.org::protobuf::internal::impl::codec_field",
+            "_tools::src::google.golang.org::protobuf::proto::decode_gen"
           ]
         },
         {
           "component": "protoreflect",
           "impact_radius": 100,
           "sample_dependents": [
-            "_tools::src::google.golang.org::protobuf::internal::genid::api_gen",
-            "internal::twirptest::importmapping::y::y.pb",
-            "_tools::src::google.golang.org::protobuf::internal::filedesc::desc",
-            "_tools::src::google.golang.org::protobuf::internal::impl::validate",
-            "internal::twirptest::service.pb"
+            "_tools::src::google.golang.org::protobuf::internal::genid::descriptor_gen",
+            "clientcompat::internal::clientcompat::clientcompat.pb",
+            "_tools::src::google.golang.org::protobuf::internal::impl::codec_field",
+            "_tools::src::google.golang.org::protobuf::proto::decode_gen",
+            "_tools::src::google.golang.org::protobuf::proto::checkinit"
           ]
         },
         {
           "component": "strconv",
           "impact_radius": 76,
           "sample_dependents": [
-            "internal::gen::typemap::typemap",
+            "clientcompat::run",
+            "_tools::src::google.golang.org::protobuf::internal::impl::codec_field",
             "_tools::src::golang.org::x::tools::go::loader::util",
-            "server_options_test",
-            "internal::twirptest::client_test",
-            "_tools::src::google.golang.org::protobuf::internal::encoding::messageset::messageset"
+            "_tools::src::google.golang.org::protobuf::proto::checkinit",
+            "_tools::src::google.golang.org::protobuf::proto::decode_gen"
           ]
         },
         {
           "component": "json",
           "impact_radius": 66,
           "sample_dependents": [
-            "internal::gen::typemap::typemap",
-            "server_options_test",
-            "_tools::src::google.golang.org::protobuf::internal::encoding::messageset::messageset",
-            "internal::descriptors::descriptors",
-            "internal::twirptest::client_test"
+            "clientcompat::run",
+            "_tools::src::google.golang.org::protobuf::internal::impl::codec_field",
+            "_tools::src::google.golang.org::protobuf::proto::decode_gen",
+            "_tools::src::google.golang.org::protobuf::proto::checkinit",
+            "_tools::src::google.golang.org::protobuf::internal::filedesc::desc_list"
           ]
         },
         {
           "component": "http",
           "impact_radius": 64,
           "sample_dependents": [
-            "internal::gen::typemap::typemap",
-            "server_options_test",
-            "internal::twirptest::client_test",
-            "_tools::src::google.golang.org::protobuf::internal::encoding::messageset::messageset",
-            "internal::descriptors::descriptors"
+            "clientcompat::run",
+            "_tools::src::google.golang.org::protobuf::internal::impl::codec_field",
+            "_tools::src::google.golang.org::protobuf::proto::decode_gen",
+            "_tools::src::google.golang.org::protobuf::proto::checkinit",
+            "_tools::src::google.golang.org::protobuf::internal::filedesc::desc_list"
           ]
         },
         {
           "component": "errors",
           "impact_radius": 63,
           "sample_dependents": [
-            "_tools::src::google.golang.org::protobuf::proto::encode_gen",
-            "internal::gen::typemap::typemap",
-            "_tools::src::google.golang.org::protobuf::internal::encoding::text::encode",
-            "_tools::src::google.golang.org::protobuf::reflect::protodesc::desc_init",
-            "_tools::src::google.golang.org::protobuf::reflect::protodesc::desc"
+            "errors_test",
+            "clientcompat::run",
+            "_tools::src::google.golang.org::protobuf::internal::impl::codec_extension",
+            "_tools::src::google.golang.org::protobuf::internal::impl::codec_field",
+            "_tools::src::google.golang.org::protobuf::proto::decode_gen"
           ]
         },
         {
           "component": "reflect",
           "impact_radius": 55,
           "sample_dependents": [
-            "internal::twirptest::importmapping::y::y.pb",
-            "_tools::src::google.golang.org::protobuf::internal::impl::codec_map",
-            "internal::twirptest::multiple::multiple1.pb",
-            "_tools::src::google.golang.org::protobuf::internal::impl::validate",
-            "internal::twirptest::multiple::multiple2.pb"
+            "clientcompat::internal::clientcompat::clientcompat.pb",
+            "_tools::src::google.golang.org::protobuf::internal::impl::codec_reflect",
+            "_tools::src::google.golang.org::protobuf::internal::impl::codec_field",
+            "_tools::src::google.golang.org::protobuf::internal::filetype::build",
+            "_tools::src::google.golang.org::protobuf::proto::equal"
           ]
         },
         {
           "component": "strings",
           "impact_radius": 47,
           "sample_dependents": [
-            "_tools::src::google.golang.org::protobuf::internal::encoding::text::encode",
-            "_tools::src::github.com::kisielk::errcheck::main",
-            "license_test",
-            "internal::twirptest::client_test",
-            "_tools::src::github.com::kisielk::gotool::internal::load::pkg"
+            "_tools::src::github.com::kisielk::gotool::match18",
+            "_tools::src::google.golang.org::protobuf::cmd::protoc-gen-go::internal_gengo::reflect",
+            "_tools::src::google.golang.org::protobuf::internal::strs::strings",
+            "_tools::src::golang.org::x::tools::go::ast::astutil::imports",
+            "_tools::src::golang.org::x::tools::go::buildutil::util"
           ]
         },
         {
           "component": "sync",
           "impact_radius": 37,
           "sample_dependents": [
-            "internal::twirptest::importmapping::y::y.pb",
-            "_tools::src::google.golang.org::protobuf::internal::filedesc::desc_init",
-            "_tools::src::golang.org::x::tools::go::loader::util",
-            "internal::twirptest::multiple::multiple1.pb",
-            "_tools::src::google.golang.org::protobuf::internal::filedesc::desc"
+            "errors_test",
+            "_tools::src::google.golang.org::protobuf::internal::impl::codec_extension",
+            "clientcompat::internal::clientcompat::clientcompat.pb",
+            "_tools::src::google.golang.org::protobuf::internal::impl::codec_field",
+            "_tools::src::golang.org::x::tools::go::loader::util"
           ]
         },
         {
           "component": "os",
           "impact_radius": 34,
           "sample_dependents": [
-            "_tools::src::github.com::kisielk::errcheck::main",
+            "_tools::src::github.com::kisielk::gotool::match18",
+            "_tools::src::google.golang.org::protobuf::internal::detrand::rand",
             "_tools::src::golang.org::x::tools::go::loader::util",
-            "license_test",
-            "_tools::src::github.com::twitchtv::retool::spec",
-            "_tools::src::github.com::twitchtv::retool::main"
+            "_tools::src::golang.org::x::tools::go::buildutil::util",
+            "_tools::src::google.golang.org::protobuf::reflect::protoregistry::registry"
           ]
         }
       ],
@@ -861,16 +861,16 @@
       "description": "Отсутствие использования deprecated компонентов",
       "status": "PASSED",
       "deprecated_components": [
-        "_tools::src::google.golang.org::protobuf::internal::impl::legacy_message",
-        "_tools::src::google.golang.org::protobuf::internal::flags::proto_legacy_disable",
         "_tools::src::google.golang.org::protobuf::internal::impl::legacy_export",
-        "_tools::src::google.golang.org::protobuf::internal::impl::legacy_extension",
         "_tools::src::google.golang.org::protobuf::internal::impl::legacy_enum",
-        "_tools::src::google.golang.org::protobuf::internal::flags::proto_legacy_enable",
         "_tools::src::github.com::twitchtv::retool::tooldir",
-        "_tools::src::google.golang.org::protobuf::internal::impl::legacy_file",
         "_tools::src::google.golang.org::protobuf::runtime::protoiface::legacy",
-        "_tools::src::google.golang.org::protobuf::internal::filedesc::placeholder"
+        "_tools::src::google.golang.org::protobuf::internal::flags::proto_legacy_disable",
+        "_tools::src::google.golang.org::protobuf::internal::impl::legacy_message",
+        "_tools::src::google.golang.org::protobuf::internal::impl::legacy_file",
+        "_tools::src::google.golang.org::protobuf::internal::filedesc::placeholder",
+        "_tools::src::google.golang.org::protobuf::internal::flags::proto_legacy_enable",
+        "_tools::src::google.golang.org::protobuf::internal::impl::legacy_extension"
       ],
       "deprecated_count": 10,
       "violations": [],

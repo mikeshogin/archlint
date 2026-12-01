@@ -24,15 +24,15 @@
           "package": "src::main",
           "domains_count": 17,
           "domains": [
-            "src::args",
-            "webdav_fs",
-            "consts",
-            "src::config",
-            "src::errors",
-            "file_utils",
             "auth",
-            "renderer",
-            "src::file_op",
+            "errors",
+            "src::args",
+            "file_utils",
+            "args",
+            "listing",
+            "src::errors",
+            "consts",
+            "pipe",
             "file_op"
           ]
         },
@@ -40,45 +40,45 @@
           "package": "src::args",
           "domains_count": 7,
           "domains": [
-            "tests",
-            "AuthParseError",
-            "src::auth",
-            "src::renderer",
             "auth",
+            "tests",
+            "src::auth",
             "RequiredAuthPassword",
-            "src::listing"
+            "src::renderer",
+            "src::listing",
+            "AuthParseError"
           ]
         },
         {
           "package": "src::listing",
           "domains_count": 6,
           "domains": [
-            "src::errors",
-            "src::auth",
-            "src::renderer",
             "percent_encode_sets",
-            "src::archive",
-            "src::percent_encode_sets"
+            "src::percent_encode_sets",
+            "src::auth",
+            "src::errors",
+            "src::renderer",
+            "src::archive"
           ]
         },
         {
           "package": "tests::navigation",
           "domains_count": 4,
           "domains": [
+            "utils",
             "fixtures",
-            "tests::utils",
             "tests::fixtures",
-            "utils"
+            "tests::utils"
           ]
         },
         {
           "package": "src::renderer",
           "domains_count": 4,
           "domains": [
-            "src::auth",
-            "tests",
+            "src::consts",
             "src::listing",
-            "src::consts"
+            "tests",
+            "src::auth"
           ]
         }
       ],
