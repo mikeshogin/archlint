@@ -24,31 +24,31 @@
           "package": "src::app",
           "domains_count": 47,
           "domains": [
-            "cli",
-            "agent_process",
-            "bus",
-            "jsonrpc",
+            "statemachine",
+            "context_size",
+            "reload_state",
+            "a2a",
+            "schedule",
+            "unified_inbox",
+            "alerts",
+            "task",
             "agent",
-            "agent_components",
-            "a2a_server",
-            "serve",
-            "mcp_service",
-            "worker"
+            "mcp_service"
           ]
         },
         {
           "package": "src::app::commands",
           "domains_count": 19,
           "domains": [
-            "bus",
-            "agent",
-            "tests",
-            "sm",
+            "upgrade",
+            "dashboard",
+            "a2a",
             "schedule",
-            "graph",
-            "status",
-            "usage",
+            "task",
+            "agent",
             "session",
+            "reload",
+            "sm",
             "context"
           ]
         },
@@ -56,118 +56,118 @@
           "package": "src::app::adapters::web",
           "domains_count": 18,
           "domains": [
-            "middleware",
-            "src::app",
+            "audit",
+            "panel",
+            "data_log",
             "data",
-            "auth",
-            "view",
             "event_query",
+            "middleware",
             "routes",
-            "templates",
-            "data_chart",
-            "state"
+            "view",
+            "state",
+            "src::app"
           ]
         },
         {
           "package": "src::app::adapters::web::routes",
           "domains_count": 16,
           "domains": [
-            "logout",
-            "src::app",
-            "metrics",
-            "github_webhook",
-            "cost",
-            "health",
-            "tests",
             "cost_feed",
+            "panel",
+            "agent_task",
+            "cost",
+            "metrics",
+            "static_assets",
+            "health",
             "sse",
-            "static_assets"
+            "src::app",
+            "dashboard"
           ]
         },
         {
           "package": "src::infra",
           "domains_count": 11,
           "domains": [
-            "unix_bus",
-            "sm_store",
-            "task_store",
-            "dto",
-            "paths",
             "agent_file",
-            "memory_bus",
+            "sm_store",
+            "paths",
+            "task_store",
+            "unix_bus",
+            "dto",
             "context_store",
-            "diag",
-            "bus_server"
+            "memory_bus",
+            "bus_server",
+            "memory_store"
           ]
         },
         {
           "package": "src::app::adapters::web::view",
           "domains_count": 9,
           "domains": [
-            "cards",
-            "task",
-            "cost",
-            "log",
-            "strip",
-            "tests",
-            "breadcrumb",
             "detail",
-            "chart"
+            "strip",
+            "cost",
+            "chart",
+            "cards",
+            "breadcrumb",
+            "log",
+            "task",
+            "tests"
           ]
         },
         {
           "package": "src::domain",
           "domains_count": 8,
           "domains": [
-            "task",
-            "agent",
             "message",
             "statemachine",
-            "workitem",
             "events",
+            "config_types",
             "context",
-            "config_types"
+            "workitem",
+            "task",
+            "agent"
           ]
         },
         {
           "package": "src::app::adapters::federation",
           "domains_count": 8,
           "domains": [
+            "frame",
             "glob",
             "routing",
-            "registry",
-            "peer",
-            "forward",
-            "frame",
             "preflight",
-            "hub"
+            "forward",
+            "peer",
+            "hub",
+            "registry"
           ]
         },
         {
           "package": "src::app::adapters::web::state",
           "domains_count": 8,
           "domains": [
-            "src::app",
-            "src::middleware",
-            "src::data_cost",
-            "src::routes",
-            "src::config",
             "src::audit",
+            "src::data_cost",
             "src::dispatch",
-            "src::auth"
+            "src::app",
+            "src::config",
+            "src::auth",
+            "src::routes",
+            "src::middleware"
           ]
         },
         {
           "package": "src::app::adapters::federation::hub",
           "domains_count": 7,
           "domains": [
+            "src::preflight",
             "src::forward",
             "src::app",
+            "src::frame",
             "src::routing",
             "src::registry",
-            "tests",
-            "src::preflight",
-            "src::frame"
+            "tests"
           ]
         }
       ],

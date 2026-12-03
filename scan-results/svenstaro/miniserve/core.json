@@ -10,7 +10,7 @@
     "errors": 3
   },
   "graph": {
-    "nodes": 54,
+    "nodes": 53,
     "edges": 79
   },
   "checks": [
@@ -20,8 +20,8 @@
       "status": "FAILED",
       "cycles": [
         [
-          "src::renderer",
-          "src::listing"
+          "src::listing",
+          "src::renderer"
         ]
       ],
       "cycles_count": 1
@@ -213,20 +213,19 @@
       "description": "Компоненты без связей (возможно мертвый код)",
       "status": "WARNING",
       "orphans": [
-        "src::pipe",
-        "build"
+        "src::pipe"
       ],
-      "orphans_count": 2
+      "orphans_count": 1
     },
     {
       "name": "strongly_connected_components",
       "description": "Группы с взаимными зависимостями (размер > 1)",
       "status": "ERROR",
-      "total_sccs": 53,
+      "total_sccs": 52,
       "problematic_sccs": [
         [
-          "src::renderer",
-          "src::listing"
+          "src::listing",
+          "src::renderer"
         ]
       ],
       "problematic_count": 1

@@ -34,7 +34,7 @@
       "name": "modularity",
       "description": "Модульность графа должна быть >= 0.3",
       "status": "PASSED",
-      "modularity": 0.45,
+      "modularity": 0.454,
       "threshold": 0.3,
       "communities_count": 89
     },
@@ -660,66 +660,66 @@
           "component": "fmt",
           "impact_radius": 109,
           "sample_dependents": [
-            "_tools::src::github.com::kisielk::gotool::match18",
-            "clientcompat::run",
-            "_tools::src::golang.org::x::tools::go::ast::astutil::enclosing",
-            "_tools::src::google.golang.org::protobuf::internal::impl::codec_field",
-            "_tools::src::google.golang.org::protobuf::proto::decode_gen"
+            "_tools::src::google.golang.org::protobuf::internal::impl::legacy_enum",
+            "_tools::src::google.golang.org::protobuf::proto::checkinit",
+            "clientcompat::main",
+            "_tools::src::google.golang.org::protobuf::internal::impl::api_export",
+            "interceptors"
           ]
         },
         {
           "component": "protoreflect",
           "impact_radius": 100,
           "sample_dependents": [
-            "_tools::src::google.golang.org::protobuf::internal::genid::descriptor_gen",
             "clientcompat::internal::clientcompat::clientcompat.pb",
-            "_tools::src::google.golang.org::protobuf::internal::impl::codec_field",
-            "_tools::src::google.golang.org::protobuf::proto::decode_gen",
-            "_tools::src::google.golang.org::protobuf::proto::checkinit"
+            "_tools::src::google.golang.org::protobuf::internal::impl::legacy_enum",
+            "_tools::src::google.golang.org::protobuf::proto::checkinit",
+            "internal::twirptest::importmapping::y::y.pb",
+            "_tools::src::google.golang.org::protobuf::internal::impl::api_export"
           ]
         },
         {
           "component": "strconv",
           "impact_radius": 76,
           "sample_dependents": [
-            "clientcompat::run",
-            "_tools::src::google.golang.org::protobuf::internal::impl::codec_field",
-            "_tools::src::golang.org::x::tools::go::loader::util",
             "_tools::src::google.golang.org::protobuf::proto::checkinit",
-            "_tools::src::google.golang.org::protobuf::proto::decode_gen"
+            "clientcompat::main",
+            "_tools::src::google.golang.org::protobuf::internal::impl::api_export",
+            "interceptors",
+            "_tools::src::google.golang.org::protobuf::internal::impl::codec_field"
           ]
         },
         {
           "component": "json",
           "impact_radius": 66,
           "sample_dependents": [
-            "clientcompat::run",
-            "_tools::src::google.golang.org::protobuf::internal::impl::codec_field",
-            "_tools::src::google.golang.org::protobuf::proto::decode_gen",
             "_tools::src::google.golang.org::protobuf::proto::checkinit",
-            "_tools::src::google.golang.org::protobuf::internal::filedesc::desc_list"
+            "clientcompat::main",
+            "_tools::src::google.golang.org::protobuf::internal::impl::api_export",
+            "interceptors",
+            "_tools::src::google.golang.org::protobuf::internal::impl::codec_field"
           ]
         },
         {
           "component": "http",
           "impact_radius": 64,
           "sample_dependents": [
-            "clientcompat::run",
-            "_tools::src::google.golang.org::protobuf::internal::impl::codec_field",
-            "_tools::src::google.golang.org::protobuf::proto::decode_gen",
             "_tools::src::google.golang.org::protobuf::proto::checkinit",
-            "_tools::src::google.golang.org::protobuf::internal::filedesc::desc_list"
+            "clientcompat::main",
+            "_tools::src::google.golang.org::protobuf::internal::impl::api_export",
+            "interceptors",
+            "_tools::src::google.golang.org::protobuf::internal::impl::codec_field"
           ]
         },
         {
           "component": "errors",
           "impact_radius": 63,
           "sample_dependents": [
-            "errors_test",
-            "clientcompat::run",
-            "_tools::src::google.golang.org::protobuf::internal::impl::codec_extension",
-            "_tools::src::google.golang.org::protobuf::internal::impl::codec_field",
-            "_tools::src::google.golang.org::protobuf::proto::decode_gen"
+            "example::cmd::client::main",
+            "_tools::src::google.golang.org::protobuf::proto::checkinit",
+            "_tools::src::google.golang.org::protobuf::cmd::protoc-gen-go::main",
+            "clientcompat::main",
+            "_tools::src::google.golang.org::protobuf::internal::impl::api_export"
           ]
         },
         {
@@ -727,43 +727,43 @@
           "impact_radius": 55,
           "sample_dependents": [
             "clientcompat::internal::clientcompat::clientcompat.pb",
-            "_tools::src::google.golang.org::protobuf::internal::impl::codec_reflect",
-            "_tools::src::google.golang.org::protobuf::internal::impl::codec_field",
-            "_tools::src::google.golang.org::protobuf::internal::filetype::build",
-            "_tools::src::google.golang.org::protobuf::proto::equal"
+            "_tools::src::google.golang.org::protobuf::internal::impl::legacy_enum",
+            "internal::twirptest::importer::importer.pb",
+            "internal::twirptest::importmapping::y::y.pb",
+            "_tools::src::google.golang.org::protobuf::internal::impl::api_export"
           ]
         },
         {
           "component": "strings",
           "impact_radius": 47,
           "sample_dependents": [
-            "_tools::src::github.com::kisielk::gotool::match18",
-            "_tools::src::google.golang.org::protobuf::cmd::protoc-gen-go::internal_gengo::reflect",
-            "_tools::src::google.golang.org::protobuf::internal::strs::strings",
-            "_tools::src::golang.org::x::tools::go::ast::astutil::imports",
-            "_tools::src::golang.org::x::tools::go::buildutil::util"
+            "_tools::src::google.golang.org::protobuf::internal::impl::legacy_enum",
+            "_tools::src::golang.org::x::tools::go::buildutil::fakecontext",
+            "internal::gen::wrappers",
+            "_tools::src::github.com::kisielk::gotool::internal::load::path",
+            "_tools::src::google.golang.org::protobuf::internal::encoding::tag::tag"
           ]
         },
         {
           "component": "sync",
           "impact_radius": 37,
           "sample_dependents": [
-            "errors_test",
-            "_tools::src::google.golang.org::protobuf::internal::impl::codec_extension",
             "clientcompat::internal::clientcompat::clientcompat.pb",
+            "_tools::src::google.golang.org::protobuf::internal::impl::legacy_enum",
+            "internal::twirptest::importmapping::y::y.pb",
             "_tools::src::google.golang.org::protobuf::internal::impl::codec_field",
-            "_tools::src::golang.org::x::tools::go::loader::util"
+            "_tools::src::google.golang.org::protobuf::internal::filedesc::desc_list_gen"
           ]
         },
         {
           "component": "os",
           "impact_radius": 34,
           "sample_dependents": [
-            "_tools::src::github.com::kisielk::gotool::match18",
-            "_tools::src::google.golang.org::protobuf::internal::detrand::rand",
-            "_tools::src::golang.org::x::tools::go::loader::util",
-            "_tools::src::golang.org::x::tools::go::buildutil::util",
-            "_tools::src::google.golang.org::protobuf::reflect::protoregistry::registry"
+            "_tools::src::google.golang.org::protobuf::cmd::protoc-gen-go::main",
+            "clientcompat::main",
+            "_tools::src::golang.org::x::tools::go::buildutil::fakecontext",
+            "_tools::src::golang.org::x::tools::go::buildutil::allpackages",
+            "example::cmd::server::main"
           ]
         }
       ],
@@ -861,16 +861,16 @@
       "description": "Отсутствие использования deprecated компонентов",
       "status": "PASSED",
       "deprecated_components": [
-        "_tools::src::google.golang.org::protobuf::internal::impl::legacy_export",
+        "_tools::src::google.golang.org::protobuf::internal::flags::proto_legacy_enable",
         "_tools::src::google.golang.org::protobuf::internal::impl::legacy_enum",
-        "_tools::src::github.com::twitchtv::retool::tooldir",
         "_tools::src::google.golang.org::protobuf::runtime::protoiface::legacy",
+        "_tools::src::google.golang.org::protobuf::internal::impl::legacy_export",
+        "_tools::src::google.golang.org::protobuf::internal::filedesc::placeholder",
+        "_tools::src::google.golang.org::protobuf::internal::impl::legacy_extension",
+        "_tools::src::github.com::twitchtv::retool::tooldir",
         "_tools::src::google.golang.org::protobuf::internal::flags::proto_legacy_disable",
         "_tools::src::google.golang.org::protobuf::internal::impl::legacy_message",
-        "_tools::src::google.golang.org::protobuf::internal::impl::legacy_file",
-        "_tools::src::google.golang.org::protobuf::internal::filedesc::placeholder",
-        "_tools::src::google.golang.org::protobuf::internal::flags::proto_legacy_enable",
-        "_tools::src::google.golang.org::protobuf::internal::impl::legacy_extension"
+        "_tools::src::google.golang.org::protobuf::internal::impl::legacy_file"
       ],
       "deprecated_count": 10,
       "violations": [],

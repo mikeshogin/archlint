@@ -24,75 +24,75 @@
           "package": "src::export",
           "domains_count": 15,
           "domains": [
-            "asciidoc",
-            "src::orgmode",
-            "markdown",
-            "csv",
-            "src::csv",
+            "tests",
             "src::benchmark",
+            "src::orgmode",
+            "src::metric",
             "json",
+            "markdown",
             "src::output",
-            "src::asciidoc",
-            "src::json"
+            "markup",
+            "src::json",
+            "orgmode"
           ]
         },
         {
           "package": "src::main",
           "domains_count": 14,
           "domains": [
-            "error",
-            "util",
-            "command",
-            "benchmark",
-            "output",
+            "outlier_detection",
             "metric",
+            "output",
+            "shell_syntax",
             "timer",
+            "quantity",
             "parameter",
-            "export",
-            "shell_syntax"
+            "util",
+            "error",
+            "cli"
           ]
         },
         {
           "package": "src::benchmark",
           "domains_count": 11,
           "domains": [
-            "src::executor",
-            "scheduler",
-            "src::parameter",
-            "src::output",
             "src::outlier_detection",
+            "src::parameter",
+            "scheduler",
             "measurement",
-            "benchmark_result",
             "executor",
+            "src::output",
             "src::quantity",
-            "src::options"
+            "benchmark_result",
+            "src::options",
+            "src::command"
           ]
         },
         {
           "package": "src::timer",
           "domains_count": 8,
           "domains": [
-            "linux_counters",
-            "windows_sys",
-            "unix_timer",
-            "wall_clock_timer",
-            "windows_timer",
-            "src::benchmark",
             "nix",
-            "macos_counters"
+            "src::benchmark",
+            "wall_clock_timer",
+            "linux_counters",
+            "macos_counters",
+            "windows_timer",
+            "windows_sys",
+            "unix_timer"
           ]
         },
         {
           "package": "src::benchmark::scheduler",
           "domains_count": 7,
           "domains": [
-            "src::executor",
             "src::export",
             "src::benchmark_result",
+            "src::options",
+            "src::command",
             "src::cli",
             "src::Benchmark",
-            "src::options",
-            "src::command"
+            "src::executor"
           ]
         },
         {
@@ -103,51 +103,51 @@
             "src::timer",
             "src::util",
             "src::output",
-            "src::command",
+            "src::quantity",
             "src::options",
-            "src::quantity"
+            "src::command"
           ]
         },
         {
           "package": "src::benchmark::measurement",
           "domains_count": 5,
           "domains": [
-            "src::util",
-            "src::outlier_detection",
             "tests",
-            "src::metric",
-            "src::quantity"
+            "src::outlier_detection",
+            "src::util",
+            "src::quantity",
+            "src::metric"
           ]
         },
         {
           "package": "src::export::tests",
           "domains_count": 5,
           "domains": [
-            "src::Exporter",
             "src::export",
             "src::benchmark",
-            "src::metric",
-            "src::quantity"
+            "src::Exporter",
+            "src::quantity",
+            "src::metric"
           ]
         },
         {
           "package": "src::options",
           "domains_count": 4,
           "domains": [
-            "src::quantity",
-            "src::metric",
             "src::error",
-            "src::command"
+            "src::metric",
+            "src::command",
+            "src::quantity"
           ]
         },
         {
           "package": "src::export::csv",
           "domains_count": 4,
           "domains": [
-            "src::Exporter",
-            "src::benchmark",
             "src::metric",
-            "src::quantity"
+            "src::Exporter",
+            "src::quantity",
+            "src::benchmark"
           ]
         }
       ],
