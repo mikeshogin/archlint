@@ -2,15 +2,15 @@
   "status": "ERROR",
   "summary": {
     "total_checks": 29,
-    "passed": 17,
+    "passed": 19,
     "failed": 0,
     "warnings": 2,
-    "info": 8,
+    "info": 6,
     "skipped": 1,
     "errors": 1
   },
   "graph": {
-    "nodes": 9,
+    "nodes": 12,
     "edges": 0
   },
   "checks": [
@@ -25,47 +25,10 @@
     {
       "name": "pagerank",
       "description": "Компоненты с PageRank > 0.1 критически важны",
-      "status": "INFO",
+      "status": "PASSED",
       "threshold": 0.1,
-      "critical_components": [
-        {
-          "node": "env_test",
-          "pagerank": 0.111
-        },
-        {
-          "node": "env_tomap_test",
-          "pagerank": 0.111
-        },
-        {
-          "node": "env_tomap_windows",
-          "pagerank": 0.111
-        },
-        {
-          "node": "example_test",
-          "pagerank": 0.111
-        },
-        {
-          "node": "env_tomap",
-          "pagerank": 0.111
-        },
-        {
-          "node": "env",
-          "pagerank": 0.111
-        },
-        {
-          "node": "slice_pointer_defaults_test",
-          "pagerank": 0.111
-        },
-        {
-          "node": "error",
-          "pagerank": 0.111
-        },
-        {
-          "node": "env_tomap_windows_test",
-          "pagerank": 0.111
-        }
-      ],
-      "critical_count": 9
+      "critical_components": [],
+      "critical_count": 0
     },
     {
       "name": "modularity",
@@ -73,7 +36,7 @@
       "status": "ERROR",
       "modularity": 0,
       "threshold": 0.3,
-      "communities_count": 9
+      "communities_count": 12
     },
     {
       "name": "abstractness",
@@ -81,8 +44,8 @@
       "status": "WARNING",
       "abstractness": 0.0,
       "abstract_count": 0,
-      "concrete_count": 9,
-      "total_count": 9,
+      "concrete_count": 12,
+      "total_count": 12,
       "min_threshold": 0.1,
       "max_threshold": 0.8,
       "issue": "Слишком мало абстракций (< 0.1)"
@@ -114,7 +77,28 @@
           "nodes_count": 1
         },
         {
+          "package": "scalar_slice_consumed_test",
+          "abstractness": 0.0,
+          "instability": 0.5,
+          "distance": 0.5,
+          "nodes_count": 1
+        },
+        {
           "package": "example_test",
+          "abstractness": 0.0,
+          "instability": 0.5,
+          "distance": 0.5,
+          "nodes_count": 1
+        },
+        {
+          "package": "scalar_slice_io_test",
+          "abstractness": 0.0,
+          "instability": 0.5,
+          "distance": 0.5,
+          "nodes_count": 1
+        },
+        {
+          "package": "scalar_slice_test",
           "abstractness": 0.0,
           "instability": 0.5,
           "distance": 0.5,
@@ -140,20 +124,6 @@
           "instability": 0.5,
           "distance": 0.5,
           "nodes_count": 1
-        },
-        {
-          "package": "error",
-          "abstractness": 0.0,
-          "instability": 0.5,
-          "distance": 0.5,
-          "nodes_count": 1
-        },
-        {
-          "package": "env_tomap_windows_test",
-          "abstractness": 0.0,
-          "instability": 0.5,
-          "distance": 0.5,
-          "nodes_count": 1
         }
       ],
       "violations": [],
@@ -173,9 +143,9 @@
       "description": "Плотность графа между 0.01 и 0.3",
       "status": "INFO",
       "density": 0,
-      "nodes": 9,
+      "nodes": 12,
       "edges": 0,
-      "max_possible_edges": 72,
+      "max_possible_edges": 132,
       "issue": "Низкая плотность (фрагментация) < 0.01"
     },
     {
@@ -198,7 +168,7 @@
       "description": "Диаметр графа",
       "status": "INFO",
       "diameter": "infinity",
-      "reason": "Граф не связан (9 компонент)"
+      "reason": "Граф не связан (12 компонент)"
     },
     {
       "name": "avg_path_length",
@@ -227,7 +197,19 @@
           "closeness": 0.0
         },
         {
+          "node": "scalar_slice_consumed_test",
+          "closeness": 0.0
+        },
+        {
           "node": "example_test",
+          "closeness": 0.0
+        },
+        {
+          "node": "scalar_slice_io_test",
+          "closeness": 0.0
+        },
+        {
+          "node": "scalar_slice_test",
           "closeness": 0.0
         },
         {
@@ -240,14 +222,6 @@
         },
         {
           "node": "slice_pointer_defaults_test",
-          "closeness": 0.0
-        },
-        {
-          "node": "error",
-          "closeness": 0.0
-        },
-        {
-          "node": "env_tomap_windows_test",
           "closeness": 0.0
         }
       ],
@@ -256,67 +230,30 @@
     {
       "name": "eigenvector_centrality",
       "description": "Влиятельность узлов",
-      "status": "INFO",
+      "status": "PASSED",
       "threshold": 0.3,
-      "influential_nodes": [
-        {
-          "node": "env_test",
-          "eigenvector": 0.333
-        },
-        {
-          "node": "env_tomap_test",
-          "eigenvector": 0.333
-        },
-        {
-          "node": "env_tomap_windows",
-          "eigenvector": 0.333
-        },
-        {
-          "node": "example_test",
-          "eigenvector": 0.333
-        },
-        {
-          "node": "env_tomap",
-          "eigenvector": 0.333
-        },
-        {
-          "node": "env",
-          "eigenvector": 0.333
-        },
-        {
-          "node": "slice_pointer_defaults_test",
-          "eigenvector": 0.333
-        },
-        {
-          "node": "error",
-          "eigenvector": 0.333
-        },
-        {
-          "node": "env_tomap_windows_test",
-          "eigenvector": 0.333
-        }
-      ],
-      "influential_count": 9,
+      "influential_nodes": [],
+      "influential_count": 0,
       "top_5": [
         {
           "node": "env_test",
-          "eigenvector": 0.333
+          "eigenvector": 0.289
         },
         {
           "node": "env_tomap_test",
-          "eigenvector": 0.333
+          "eigenvector": 0.289
         },
         {
           "node": "env_tomap_windows",
-          "eigenvector": 0.333
+          "eigenvector": 0.289
+        },
+        {
+          "node": "scalar_slice_consumed_test",
+          "eigenvector": 0.289
         },
         {
           "node": "example_test",
-          "eigenvector": 0.333
-        },
-        {
-          "node": "env_tomap",
-          "eigenvector": 0.333
+          "eigenvector": 0.289
         }
       ]
     },
@@ -327,7 +264,7 @@
       "max_k_core": 0,
       "threshold": 5,
       "core_distribution": {
-        "0": 9
+        "0": 12
       },
       "high_core_nodes": [],
       "high_core_count": 0
@@ -340,7 +277,7 @@
       "threshold": 4,
       "large_cliques": [],
       "large_cliques_count": 0,
-      "total_cliques": 9
+      "total_cliques": 12
     },
     {
       "name": "degree_distribution",
@@ -351,7 +288,7 @@
       "max_degree": 0,
       "min_degree": 0,
       "distribution": {
-        "0": 9
+        "0": 12
       },
       "is_scale_free": false,
       "interpretation": "Относительно равномерное распределение"
@@ -417,11 +354,11 @@
           "impact": 0
         },
         {
-          "node": "example_test",
+          "node": "scalar_slice_consumed_test",
           "impact": 0
         },
         {
-          "node": "env_tomap",
+          "node": "example_test",
           "impact": 0
         }
       ],

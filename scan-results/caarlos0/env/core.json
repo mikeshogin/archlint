@@ -10,7 +10,7 @@
     "errors": 0
   },
   "graph": {
-    "nodes": 9,
+    "nodes": 12,
     "edges": 0
   },
   "checks": [
@@ -62,13 +62,13 @@
           "ce": 0
         },
         {
-          "node": "example_test",
+          "node": "scalar_slice_consumed_test",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
         },
         {
-          "node": "env_tomap",
+          "node": "example_test",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
@@ -177,20 +177,23 @@
         "env_test",
         "env_tomap_test",
         "env_tomap_windows",
+        "scalar_slice_consumed_test",
         "example_test",
+        "scalar_slice_io_test",
+        "scalar_slice_test",
         "env_tomap",
         "env",
         "slice_pointer_defaults_test",
         "error",
         "env_tomap_windows_test"
       ],
-      "orphans_count": 9
+      "orphans_count": 12
     },
     {
       "name": "strongly_connected_components",
       "description": "Группы с взаимными зависимостями (размер > 1)",
       "status": "PASSED",
-      "total_sccs": 9,
+      "total_sccs": 12,
       "problematic_sccs": [],
       "problematic_count": 0
     },

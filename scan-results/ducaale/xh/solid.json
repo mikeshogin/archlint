@@ -24,16 +24,16 @@
           "package": "src::main",
           "domains_count": 30,
           "domains": [
-            "printer",
+            "src::printer",
+            "src::download",
             "src::request_items",
-            "formatting",
-            "to_curl",
-            "download",
-            "src::utils",
-            "src::buffer",
-            "src::auth",
+            "message_signature",
             "session",
-            "content_disposition"
+            "buffer",
+            "request_items",
+            "utils",
+            "cli",
+            "netrc"
           ]
         },
         {
@@ -41,84 +41,84 @@
           "domains_count": 6,
           "domains": [
             "xml",
+            "unix_socket",
             "logging",
-            "compress_request_body",
             "auth_message_signature",
             "download",
-            "unix_socket"
+            "compress_request_body"
           ]
         },
         {
           "package": "src::cli",
           "domains_count": 5,
           "domains": [
-            "src::redacted",
-            "src::request_items",
-            "tests",
+            "src::buffer",
             "src::utils",
-            "src::buffer"
+            "src::request_items",
+            "src::redacted",
+            "tests"
           ]
         },
         {
           "package": "src::auth",
           "domains_count": 5,
           "domains": [
-            "src::netrc",
+            "src::utils",
             "src::cli",
-            "src::middleware",
             "tests",
-            "src::utils"
+            "src::netrc",
+            "src::middleware"
           ]
         },
         {
           "package": "src::request_items",
           "domains_count": 5,
           "domains": [
+            "RequestItem",
             "src::utils",
-            "src::nested_json",
-            "tests",
             "src::cli",
-            "RequestItem"
+            "tests",
+            "src::nested_json"
           ]
         },
         {
           "package": "src::download",
           "domains_count": 4,
           "domains": [
-            "src::content_disposition",
-            "src::utils",
             "tests",
-            "src::decoder"
+            "src::content_disposition",
+            "src::decoder",
+            "src::utils"
           ]
         },
         {
           "package": "src::nested_json",
           "domains_count": 4,
           "domains": [
-            "Token",
-            "src::utils",
             "PathAction",
-            "tests"
+            "Token",
+            "tests",
+            "src::utils"
           ]
         },
         {
           "package": "src::redirect",
           "domains_count": 4,
           "domains": [
-            "src::cli",
+            "tests",
             "src::middleware",
-            "src::utils",
-            "tests"
+            "src::cli",
+            "src::utils"
           ]
         },
         {
           "package": "src::to_curl",
           "domains_count": 4,
           "domains": [
+            "tests",
             "src::cli",
-            "src::request_items",
             "src::utils",
-            "tests"
+            "src::request_items"
           ]
         }
       ],
