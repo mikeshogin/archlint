@@ -20,8 +20,8 @@
       "status": "FAILED",
       "cycles": [
         [
-          "src::request_items",
-          "src::cli"
+          "src::cli",
+          "src::request_items"
         ]
       ],
       "cycles_count": 1
@@ -48,16 +48,16 @@
       "ce_threshold": 10,
       "violations": [
         {
-          "node": "src::main",
-          "afferent_coupling": 0,
-          "efferent_coupling": 30,
+          "node": "src::utils",
+          "afferent_coupling": 13,
+          "efferent_coupling": 1,
           "ca_threshold": 10,
           "ce_threshold": 10
         },
         {
-          "node": "src::utils",
-          "afferent_coupling": 13,
-          "efferent_coupling": 1,
+          "node": "src::main",
+          "afferent_coupling": 0,
+          "efferent_coupling": 30,
           "ca_threshold": 10,
           "ce_threshold": 10
         }
@@ -70,65 +70,65 @@
       "status": "ERROR",
       "most_unstable": [
         {
-          "node": "tests::cli",
+          "node": "src::formatting::headers",
           "instability": 1.0,
           "ca": 0,
-          "ce": 3
+          "ce": 2
         },
         {
-          "node": "tests::cases::logging",
+          "node": "src::formatting::palette",
+          "instability": 1.0,
+          "ca": 0,
+          "ce": 2
+        },
+        {
+          "node": "src::redirect",
+          "instability": 1.0,
+          "ca": 0,
+          "ce": 4
+        },
+        {
+          "node": "src::message_signature",
           "instability": 1.0,
           "ca": 0,
           "ce": 1
         },
         {
-          "node": "tests::cases::xml",
+          "node": "src::main",
           "instability": 1.0,
           "ca": 0,
-          "ce": 1
-        },
-        {
-          "node": "tests::cases::download",
-          "instability": 1.0,
-          "ca": 0,
-          "ce": 1
-        },
-        {
-          "node": "tests::cases",
-          "instability": 1.0,
-          "ca": 0,
-          "ce": 6
+          "ce": 30
         }
       ],
       "most_stable": [
         {
-          "node": "network_interface",
+          "node": "compress_request_body",
           "instability": 0.0,
           "ca": 1,
           "ce": 0
         },
         {
-          "node": "RequestItem",
+          "node": "logging",
           "instability": 0.0,
           "ca": 1,
           "ce": 0
         },
         {
-          "node": "util",
+          "node": "unix_socket",
           "instability": 0.0,
           "ca": 1,
           "ce": 0
         },
         {
-          "node": "headers",
+          "node": "xml",
           "instability": 0.0,
           "ca": 1,
           "ce": 0
         },
         {
-          "node": "palette",
+          "node": "tests::prelude",
           "instability": 0.0,
-          "ca": 1,
+          "ca": 5,
           "ce": 0
         }
       ],
@@ -234,9 +234,9 @@
       "description": "Компоненты без связей (возможно мертвый код)",
       "status": "WARNING",
       "orphans": [
+        "src::error_reporting",
         "tests::server",
         "tests::cases::auth_message_signature",
-        "src::error_reporting",
         "build"
       ],
       "orphans_count": 4
@@ -248,8 +248,8 @@
       "total_sccs": 70,
       "problematic_sccs": [
         [
-          "src::request_items",
-          "src::cli"
+          "src::cli",
+          "src::request_items"
         ]
       ],
       "problematic_count": 1
