@@ -24,40 +24,40 @@
           "package": "src::main",
           "domains_count": 17,
           "domains": [
+            "args",
+            "webdav_fs",
+            "errors",
+            "consts",
+            "src::webdav_fs",
             "file_op",
             "listing",
-            "src::webdav_fs",
-            "src::config",
             "src::args",
-            "config",
-            "file_utils",
             "renderer",
-            "archive",
-            "args"
+            "src::file_op"
           ]
         },
         {
           "package": "src::args",
           "domains_count": 7,
           "domains": [
-            "src::auth",
-            "auth",
-            "src::renderer",
-            "src::listing",
             "tests",
-            "RequiredAuthPassword",
-            "AuthParseError"
+            "src::listing",
+            "src::renderer",
+            "AuthParseError",
+            "auth",
+            "src::auth",
+            "RequiredAuthPassword"
           ]
         },
         {
           "package": "src::listing",
           "domains_count": 6,
           "domains": [
-            "src::auth",
+            "src::percent_encode_sets",
+            "src::archive",
             "percent_encode_sets",
             "src::renderer",
-            "src::archive",
-            "src::percent_encode_sets",
+            "src::auth",
             "src::errors"
           ]
         },
@@ -65,20 +65,20 @@
           "package": "tests::navigation",
           "domains_count": 4,
           "domains": [
-            "tests::utils",
+            "utils",
             "tests::fixtures",
-            "fixtures",
-            "utils"
+            "tests::utils",
+            "fixtures"
           ]
         },
         {
           "package": "src::renderer",
           "domains_count": 4,
           "domains": [
-            "src::auth",
+            "tests",
             "src::consts",
             "src::listing",
-            "tests"
+            "src::auth"
           ]
         }
       ],
