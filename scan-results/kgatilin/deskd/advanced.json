@@ -39,9 +39,9 @@
       "name": "modularity",
       "description": "Модульность графа должна быть >= 0.3",
       "status": "PASSED",
-      "modularity": 0.578,
+      "modularity": 0.577,
       "threshold": 0.3,
-      "communities_count": 30
+      "communities_count": 29
     },
     {
       "name": "abstractness",
@@ -629,110 +629,110 @@
           "component": "tests",
           "impact_radius": 124,
           "sample_dependents": [
-            "src::app::adapters::web::middleware::rate_limit",
-            "src::app::commands::reload",
-            "src::app::adapters::web::view::strip",
-            "src::infra::context_store",
-            "src::app::mcp_protocol"
+            "src::app::adapters::web::state",
+            "src::app::scope",
+            "src::app::commands::tui",
+            "src::app::adapters::web::event_query",
+            "src::infra::bus_server"
           ]
         },
         {
           "component": "task",
           "impact_radius": 95,
           "sample_dependents": [
-            "src::app::commands::reload",
-            "src::ports::store",
-            "src::infra::context_store",
-            "src::app::context_size",
-            "src::app::adapters::web::routes::github_webhook"
+            "src::app::adapters::web::state",
+            "src::app::message",
+            "src::app::commands::tui",
+            "src::app::adapters::web::event_query",
+            "src::infra::bus_server"
           ]
         },
         {
           "component": "context",
           "impact_radius": 94,
           "sample_dependents": [
-            "src::app::commands::reload",
-            "src::ports::store",
-            "src::infra::context_store",
-            "src::app::context_size",
-            "src::app::adapters::web::routes::github_webhook"
+            "src::app::adapters::web::state",
+            "src::app::message",
+            "src::app::commands::tui",
+            "src::app::adapters::web::event_query",
+            "src::infra::bus_server"
           ]
         },
         {
           "component": "agent",
           "impact_radius": 93,
           "sample_dependents": [
-            "src::app::commands::reload",
-            "src::ports::store",
-            "src::infra::context_store",
-            "src::app::context_size",
-            "src::app::adapters::web::routes::github_webhook"
+            "src::app::adapters::web::state",
+            "src::app::message",
+            "src::app::commands::tui",
+            "src::app::adapters::web::event_query",
+            "src::infra::bus_server"
           ]
         },
         {
           "component": "message",
           "impact_radius": 92,
           "sample_dependents": [
-            "src::app::commands::reload",
-            "src::ports::store",
-            "src::infra::context_store",
-            "src::app::context_size",
-            "src::app::adapters::web::routes::github_webhook"
+            "src::app::adapters::web::state",
+            "src::app::message",
+            "src::app::commands::tui",
+            "src::app::adapters::web::event_query",
+            "src::infra::bus_server"
           ]
         },
         {
           "component": "statemachine",
           "impact_radius": 92,
           "sample_dependents": [
-            "src::app::commands::reload",
-            "src::ports::store",
-            "src::infra::context_store",
-            "src::app::context_size",
-            "src::app::adapters::web::routes::github_webhook"
+            "src::app::adapters::web::state",
+            "src::app::message",
+            "src::app::commands::tui",
+            "src::app::adapters::web::event_query",
+            "src::infra::bus_server"
           ]
         },
         {
           "component": "bus",
           "impact_radius": 74,
           "sample_dependents": [
-            "src::app::adapters::web::view::strip",
-            "src::infra::context_store",
-            "src::app::mcp_protocol",
-            "src::app::adapters::federation::hub",
-            "src::app::context_size"
+            "src::app::adapters::web::state",
+            "src::app::adapters::web::event_query",
+            "src::app::adapters::federation::forward",
+            "src::app::commands::usage",
+            "src::app::adapters::web::routes::agent_detail"
           ]
         },
         {
           "component": "events",
           "impact_radius": 61,
           "sample_dependents": [
-            "src::app::adapters::web::routes::cost",
-            "src::ports::store",
-            "src::infra::context_store",
-            "src::app::adapters::discord",
-            "src::app::adapters::web::routes::github_webhook"
+            "src::app::adapters",
+            "src::app::adapters::web::state",
+            "src::app::message",
+            "src::app::commands::tui",
+            "src::infra::dto::task"
           ]
         },
         {
           "component": "config_types",
           "impact_radius": 60,
           "sample_dependents": [
-            "src::app::adapters::web::routes::cost",
-            "src::ports::store",
-            "src::infra::context_store",
-            "src::app::adapters::discord",
-            "src::app::adapters::web::routes::github_webhook"
+            "src::app::adapters",
+            "src::app::adapters::web::state",
+            "src::app::message",
+            "src::app::commands::tui",
+            "src::infra::dto::task"
           ]
         },
         {
           "component": "workitem",
           "impact_radius": 60,
           "sample_dependents": [
-            "src::app::adapters::web::routes::cost",
-            "src::ports::store",
-            "src::infra::context_store",
-            "src::app::adapters::discord",
-            "src::app::adapters::web::routes::github_webhook"
+            "src::app::adapters",
+            "src::app::adapters::web::state",
+            "src::app::message",
+            "src::app::commands::tui",
+            "src::infra::dto::task"
           ]
         }
       ],
