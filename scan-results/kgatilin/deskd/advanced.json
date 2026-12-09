@@ -39,9 +39,9 @@
       "name": "modularity",
       "description": "Модульность графа должна быть >= 0.3",
       "status": "PASSED",
-      "modularity": 0.577,
+      "modularity": 0.578,
       "threshold": 0.3,
-      "communities_count": 29
+      "communities_count": 30
     },
     {
       "name": "abstractness",
@@ -629,110 +629,110 @@
           "component": "tests",
           "impact_radius": 124,
           "sample_dependents": [
-            "src::app::adapters::web::state",
-            "src::app::scope",
-            "src::app::commands::tui",
-            "src::app::adapters::web::event_query",
-            "src::infra::bus_server"
+            "src::app::commands::bus",
+            "src::app::commands::agent",
+            "src::app::adapters::federation::preflight",
+            "src::app::schedule",
+            "src::app::adapters::web::routes::static_assets"
           ]
         },
         {
           "component": "task",
           "impact_radius": 95,
           "sample_dependents": [
-            "src::app::adapters::web::state",
-            "src::app::message",
-            "src::app::commands::tui",
-            "src::app::adapters::web::event_query",
-            "src::infra::bus_server"
+            "src::app::commands::bus",
+            "src::app::commands::agent",
+            "src::ports::bus_wire",
+            "src::app::schedule",
+            "src::infra::dto::bus"
           ]
         },
         {
           "component": "context",
           "impact_radius": 94,
           "sample_dependents": [
-            "src::app::adapters::web::state",
-            "src::app::message",
-            "src::app::commands::tui",
-            "src::app::adapters::web::event_query",
-            "src::infra::bus_server"
+            "src::app::commands::bus",
+            "src::app::commands::agent",
+            "src::ports::bus_wire",
+            "src::app::schedule",
+            "src::infra::dto::bus"
           ]
         },
         {
           "component": "agent",
           "impact_radius": 93,
           "sample_dependents": [
-            "src::app::adapters::web::state",
-            "src::app::message",
-            "src::app::commands::tui",
-            "src::app::adapters::web::event_query",
-            "src::infra::bus_server"
+            "src::app::commands::bus",
+            "src::app::commands::agent",
+            "src::ports::bus_wire",
+            "src::app::schedule",
+            "src::infra::dto::bus"
           ]
         },
         {
           "component": "message",
           "impact_radius": 92,
           "sample_dependents": [
-            "src::app::adapters::web::state",
-            "src::app::message",
-            "src::app::commands::tui",
-            "src::app::adapters::web::event_query",
-            "src::infra::bus_server"
+            "src::app::commands::bus",
+            "src::app::commands::agent",
+            "src::ports::bus_wire",
+            "src::app::schedule",
+            "src::infra::dto::bus"
           ]
         },
         {
           "component": "statemachine",
           "impact_radius": 92,
           "sample_dependents": [
-            "src::app::adapters::web::state",
-            "src::app::message",
-            "src::app::commands::tui",
-            "src::app::adapters::web::event_query",
-            "src::infra::bus_server"
+            "src::app::commands::bus",
+            "src::app::commands::agent",
+            "src::ports::bus_wire",
+            "src::app::schedule",
+            "src::infra::dto::bus"
           ]
         },
         {
           "component": "bus",
           "impact_radius": 74,
           "sample_dependents": [
-            "src::app::adapters::web::state",
-            "src::app::adapters::web::event_query",
-            "src::app::adapters::federation::forward",
-            "src::app::commands::usage",
-            "src::app::adapters::web::routes::agent_detail"
+            "src::app::commands::bus",
+            "src::app::commands::agent",
+            "src::app::schedule",
+            "src::infra::dto::bus",
+            "src::app::acp"
           ]
         },
         {
           "component": "events",
           "impact_radius": 61,
           "sample_dependents": [
-            "src::app::adapters",
-            "src::app::adapters::web::state",
-            "src::app::message",
-            "src::app::commands::tui",
-            "src::infra::dto::task"
+            "src::infra::memory_store",
+            "src::app::commands::agent",
+            "src::app::commands::bus",
+            "src::app::schedule",
+            "src::infra::dto::bus"
           ]
         },
         {
           "component": "config_types",
           "impact_radius": 60,
           "sample_dependents": [
-            "src::app::adapters",
-            "src::app::adapters::web::state",
-            "src::app::message",
-            "src::app::commands::tui",
-            "src::infra::dto::task"
+            "src::infra::memory_store",
+            "src::app::commands::agent",
+            "src::app::commands::bus",
+            "src::app::schedule",
+            "src::infra::dto::bus"
           ]
         },
         {
           "component": "workitem",
           "impact_radius": 60,
           "sample_dependents": [
-            "src::app::adapters",
-            "src::app::adapters::web::state",
-            "src::app::message",
-            "src::app::commands::tui",
-            "src::infra::dto::task"
+            "src::infra::memory_store",
+            "src::app::commands::agent",
+            "src::app::commands::bus",
+            "src::app::schedule",
+            "src::infra::dto::bus"
           ]
         }
       ],
