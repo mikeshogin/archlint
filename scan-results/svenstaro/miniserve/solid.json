@@ -24,16 +24,16 @@
           "package": "src::main",
           "domains_count": 17,
           "domains": [
+            "file_op",
+            "src::file_op",
             "errors",
-            "archive",
-            "consts",
-            "file_utils",
-            "renderer",
+            "src::webdav_fs",
+            "args",
+            "config",
             "webdav_fs",
-            "src::args",
-            "auth",
-            "src::config",
-            "src::errors"
+            "archive",
+            "pipe",
+            "auth"
           ]
         },
         {
@@ -41,12 +41,12 @@
           "domains_count": 7,
           "domains": [
             "src::auth",
-            "tests",
-            "auth",
+            "src::renderer",
+            "AuthParseError",
             "RequiredAuthPassword",
             "src::listing",
-            "AuthParseError",
-            "src::renderer"
+            "auth",
+            "tests"
           ]
         },
         {
@@ -54,31 +54,31 @@
           "domains_count": 6,
           "domains": [
             "src::auth",
-            "src::errors",
+            "src::renderer",
             "src::archive",
-            "percent_encode_sets",
             "src::percent_encode_sets",
-            "src::renderer"
-          ]
-        },
-        {
-          "package": "src::renderer",
-          "domains_count": 4,
-          "domains": [
-            "tests",
-            "src::auth",
-            "src::consts",
-            "src::listing"
+            "src::errors",
+            "percent_encode_sets"
           ]
         },
         {
           "package": "tests::navigation",
           "domains_count": 4,
           "domains": [
+            "utils",
             "tests::fixtures",
-            "tests::utils",
             "fixtures",
-            "utils"
+            "tests::utils"
+          ]
+        },
+        {
+          "package": "src::renderer",
+          "domains_count": 4,
+          "domains": [
+            "src::auth",
+            "src::consts",
+            "src::listing",
+            "tests"
           ]
         }
       ],

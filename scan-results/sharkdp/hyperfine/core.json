@@ -23,9 +23,9 @@
           "src::benchmark"
         ],
         [
+          "src::options",
           "src::metric",
-          "src::benchmark",
-          "src::options"
+          "src::benchmark"
         ]
       ],
       "cycles_count": 2
@@ -37,13 +37,13 @@
       "threshold": 10,
       "violations": [
         {
-          "node": "src::benchmark",
-          "fan_out": 12,
+          "node": "src::main",
+          "fan_out": 14,
           "threshold": 10
         },
         {
-          "node": "src::main",
-          "fan_out": 14,
+          "node": "src::benchmark",
+          "fan_out": 12,
           "threshold": 10
         },
         {
@@ -62,20 +62,6 @@
       "ce_threshold": 10,
       "violations": [
         {
-          "node": "src::benchmark",
-          "afferent_coupling": 14,
-          "efferent_coupling": 12,
-          "ca_threshold": 10,
-          "ce_threshold": 10
-        },
-        {
-          "node": "src::quantity",
-          "afferent_coupling": 12,
-          "efferent_coupling": 2,
-          "ca_threshold": 10,
-          "ce_threshold": 10
-        },
-        {
           "node": "src::main",
           "afferent_coupling": 0,
           "efferent_coupling": 14,
@@ -83,9 +69,23 @@
           "ce_threshold": 10
         },
         {
+          "node": "src::benchmark",
+          "afferent_coupling": 14,
+          "efferent_coupling": 12,
+          "ca_threshold": 10,
+          "ce_threshold": 10
+        },
+        {
           "node": "src::export",
           "afferent_coupling": 5,
           "efferent_coupling": 15,
+          "ca_threshold": 10,
+          "ce_threshold": 10
+        },
+        {
+          "node": "src::quantity",
+          "afferent_coupling": 12,
+          "efferent_coupling": 2,
           "ca_threshold": 10,
           "ce_threshold": 10
         }
@@ -98,31 +98,31 @@
       "status": "ERROR",
       "most_unstable": [
         {
-          "node": "src::benchmark::benchmark_result",
+          "node": "tests::integration_tests",
           "instability": 1.0,
           "ca": 0,
           "ce": 1
         },
         {
-          "node": "src::benchmark::scheduler",
+          "node": "tests::execution_order_tests",
           "instability": 1.0,
           "ca": 0,
-          "ce": 7
+          "ce": 1
         },
         {
-          "node": "src::benchmark::measurement",
+          "node": "src::timer::wall_clock_timer",
           "instability": 1.0,
           "ca": 0,
-          "ce": 5
+          "ce": 1
         },
         {
-          "node": "src::benchmark::executor",
+          "node": "src::timer::macos_counters",
           "instability": 1.0,
           "ca": 0,
-          "ce": 7
+          "ce": 1
         },
         {
-          "node": "src::quantity::statistics",
+          "node": "src::timer::unix_timer",
           "instability": 1.0,
           "ca": 0,
           "ce": 1
@@ -130,21 +130,15 @@
       ],
       "most_stable": [
         {
-          "node": "src::orgmode",
+          "node": "src::markdown",
           "instability": 0.0,
           "ca": 1,
           "ce": 0
         },
         {
-          "node": "src::markup",
+          "node": "src::orgmode",
           "instability": 0.0,
-          "ca": 3,
-          "ce": 0
-        },
-        {
-          "node": "src::Exporter",
-          "instability": 0.0,
-          "ca": 4,
+          "ca": 1,
           "ce": 0
         },
         {
@@ -154,9 +148,15 @@
           "ce": 0
         },
         {
-          "node": "common",
+          "node": "si",
           "instability": 0.0,
-          "ca": 2,
+          "ca": 1,
+          "ce": 0
+        },
+        {
+          "node": "statistics",
+          "instability": 0.0,
+          "ca": 1,
           "ce": 0
         }
       ],
@@ -256,16 +256,16 @@
           "out_degree": 15
         },
         {
-          "node": "src::quantity",
-          "total_degree": 14,
-          "in_degree": 12,
-          "out_degree": 2
-        },
-        {
           "node": "src::main",
           "total_degree": 14,
           "in_degree": 0,
           "out_degree": 14
+        },
+        {
+          "node": "src::quantity",
+          "total_degree": 14,
+          "in_degree": 12,
+          "out_degree": 2
         },
         {
           "node": "src::metric",
@@ -281,12 +281,12 @@
       "description": "Компоненты без связей (возможно мертвый код)",
       "status": "WARNING",
       "orphans": [
+        "tests::common",
         "src::util::randomized_environment_offset",
         "src::util::exit_code",
         "src::util::number",
         "src::parameter::tokenize",
         "src::export::json::metadata",
-        "tests::common",
         "build"
       ],
       "orphans_count": 7
@@ -298,9 +298,9 @@
       "total_sccs": 98,
       "problematic_sccs": [
         [
+          "src::options",
           "src::metric",
-          "src::benchmark",
-          "src::options"
+          "src::benchmark"
         ]
       ],
       "problematic_count": 1

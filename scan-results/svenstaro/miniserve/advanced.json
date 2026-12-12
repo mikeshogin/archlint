@@ -65,7 +65,7 @@
       "status": "WARNING",
       "packages": [
         {
-          "package": "src::errors",
+          "package": "src::file_op",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -74,7 +74,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::file_op",
+          "package": "src::errors",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -101,7 +101,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::percent_encode_sets",
+          "package": "fixtures",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -110,7 +110,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "percent_encode_sets",
+          "package": "fake_tty",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -119,7 +119,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "RequiredAuthPassword",
+          "package": "utils",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -157,7 +157,7 @@
       ],
       "violations": [
         {
-          "package": "src::errors",
+          "package": "src::file_op",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -166,7 +166,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::file_op",
+          "package": "src::errors",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -193,7 +193,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::percent_encode_sets",
+          "package": "fixtures",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -212,27 +212,7 @@
       "threshold": 0.1,
       "low_clustering_nodes": [
         {
-          "node": "src::file_utils",
-          "coefficient": 0.0
-        },
-        {
-          "node": "src::main",
-          "coefficient": 0.007
-        },
-        {
-          "node": "src::config",
-          "coefficient": 0.0
-        },
-        {
-          "node": "tests::paste",
-          "coefficient": 0.0
-        },
-        {
-          "node": "tests::cli",
-          "coefficient": 0.0
-        },
-        {
-          "node": "tests::upload_files",
+          "node": "tests::header",
           "coefficient": 0.0
         },
         {
@@ -240,15 +220,35 @@
           "coefficient": 0.0
         },
         {
+          "node": "tests::upload_files",
+          "coefficient": 0.0
+        },
+        {
+          "node": "tests::cli",
+          "coefficient": 0.0
+        },
+        {
+          "node": "tests::qrcode",
+          "coefficient": 0.0
+        },
+        {
+          "node": "tests::webdav",
+          "coefficient": 0.0
+        },
+        {
           "node": "tests::serve_request",
           "coefficient": 0.0
         },
         {
-          "node": "tests::create_directories",
+          "node": "tests::auth",
           "coefficient": 0.0
         },
         {
           "node": "tests::tls",
+          "coefficient": 0.0
+        },
+        {
+          "node": "tests::auth_file",
           "coefficient": 0.0
         }
       ],
@@ -268,12 +268,12 @@
       "description": "Критические узлы (удаление разбивает граф)",
       "status": "WARNING",
       "articulation_points": [
-        "src::listing",
-        "src::main",
-        "src::renderer",
-        "src::args",
         "tests::qrcode",
-        "tests::navigation"
+        "tests::navigation",
+        "src::main",
+        "src::listing",
+        "src::args",
+        "src::renderer"
       ],
       "count": 6,
       "recommendation": "Уменьшить зависимость от критических узлов"
@@ -284,24 +284,24 @@
       "status": "INFO",
       "bridges": [
         {
+          "from": "tests::qrcode",
+          "to": "fake_tty"
+        },
+        {
+          "from": "tests::utils",
+          "to": "tests::navigation"
+        },
+        {
+          "from": "tests::navigation",
+          "to": "utils"
+        },
+        {
+          "from": "src::renderer",
+          "to": "src::consts"
+        },
+        {
           "from": "src::file_op",
           "to": "src::main"
-        },
-        {
-          "from": "src::listing",
-          "to": "src::percent_encode_sets"
-        },
-        {
-          "from": "src::listing",
-          "to": "percent_encode_sets"
-        },
-        {
-          "from": "src::webdav_fs",
-          "to": "src::main"
-        },
-        {
-          "from": "src::consts",
-          "to": "src::renderer"
         },
         {
           "from": "src::main",
@@ -348,20 +348,20 @@
           "to": "webdav_fs"
         },
         {
+          "from": "src::main",
+          "to": "src::webdav_fs"
+        },
+        {
+          "from": "src::listing",
+          "to": "src::percent_encode_sets"
+        },
+        {
+          "from": "src::listing",
+          "to": "percent_encode_sets"
+        },
+        {
           "from": "src::args",
           "to": "AuthParseError"
-        },
-        {
-          "from": "tests::utils",
-          "to": "tests::navigation"
-        },
-        {
-          "from": "tests::qrcode",
-          "to": "fake_tty"
-        },
-        {
-          "from": "tests::navigation",
-          "to": "utils"
         }
       ],
       "count": 20
@@ -404,11 +404,11 @@
           "closeness": 0.06
         },
         {
-          "node": "src::listing",
+          "node": "src::renderer",
           "closeness": 0.043
         },
         {
-          "node": "src::renderer",
+          "node": "src::listing",
           "closeness": 0.043
         },
         {
@@ -420,11 +420,11 @@
           "closeness": 0.038
         },
         {
-          "node": "src::percent_encode_sets",
+          "node": "auth",
           "closeness": 0.038
         },
         {
-          "node": "percent_encode_sets",
+          "node": "src::percent_encode_sets",
           "closeness": 0.038
         }
       ],
@@ -472,7 +472,7 @@
           "eigenvector": 0.32
         },
         {
-          "node": "src::listing",
+          "node": "src::renderer",
           "eigenvector": 0.16
         }
       ]

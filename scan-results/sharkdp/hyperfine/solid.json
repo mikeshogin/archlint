@@ -24,87 +24,87 @@
           "package": "src::export",
           "domains_count": 15,
           "domains": [
+            "src::json",
+            "tests",
+            "json",
+            "src::benchmark",
+            "src::output",
             "src::markdown",
+            "src::asciidoc",
             "markdown",
             "markup",
-            "src::metric",
-            "orgmode",
-            "tests",
-            "src::asciidoc",
-            "src::orgmode",
-            "src::output",
-            "src::csv"
+            "csv"
           ]
         },
         {
           "package": "src::main",
           "domains_count": 14,
           "domains": [
-            "error",
-            "shell_syntax",
-            "options",
-            "export",
-            "quantity",
-            "cli",
-            "command",
-            "timer",
             "benchmark",
-            "parameter"
+            "cli",
+            "shell_syntax",
+            "timer",
+            "options",
+            "output",
+            "parameter",
+            "quantity",
+            "export",
+            "command"
           ]
         },
         {
           "package": "src::benchmark",
           "domains_count": 11,
           "domains": [
-            "scheduler",
-            "src::command",
             "executor",
+            "src::output",
+            "benchmark_result",
+            "src::outlier_detection",
+            "src::options",
             "src::quantity",
             "src::parameter",
-            "src::outlier_detection",
+            "scheduler",
             "measurement",
-            "src::output",
-            "src::options",
-            "benchmark_result"
+            "src::executor"
           ]
         },
         {
           "package": "src::timer",
           "domains_count": 8,
           "domains": [
-            "windows_sys",
             "unix_timer",
-            "macos_counters",
-            "nix",
             "windows_timer",
+            "windows_sys",
+            "src::benchmark",
+            "nix",
             "wall_clock_timer",
-            "linux_counters",
-            "src::benchmark"
+            "macos_counters",
+            "linux_counters"
           ]
         },
         {
           "package": "src::benchmark::scheduler",
           "domains_count": 7,
           "domains": [
-            "src::command",
-            "src::benchmark_result",
-            "src::options",
             "src::cli",
             "src::Benchmark",
+            "src::export",
+            "src::options",
+            "src::benchmark_result",
             "src::executor",
-            "src::export"
+            "src::command"
           ]
         },
         {
           "package": "src::benchmark::executor",
           "domains_count": 7,
           "domains": [
-            "src::command",
-            "src::util",
-            "src::quantity",
-            "src::timer",
             "src::output",
             "src::options",
+            "src::quantity",
+            "src::util",
+            "src::timer",
+            "src::command",
             "src::benchmark"
           ]
         },
@@ -112,22 +112,22 @@
           "package": "src::benchmark::measurement",
           "domains_count": 5,
           "domains": [
-            "src::metric",
             "src::util",
-            "tests",
             "src::quantity",
-            "src::outlier_detection"
+            "src::metric",
+            "src::outlier_detection",
+            "tests"
           ]
         },
         {
           "package": "src::export::tests",
           "domains_count": 5,
           "domains": [
-            "src::metric",
             "src::quantity",
+            "src::export",
+            "src::metric",
             "src::Exporter",
-            "src::benchmark",
-            "src::export"
+            "src::benchmark"
           ]
         },
         {
@@ -146,8 +146,8 @@
           "domains": [
             "src::Exporter",
             "src::metric",
-            "src::quantity",
-            "src::benchmark"
+            "src::benchmark",
+            "src::quantity"
           ]
         }
       ],
