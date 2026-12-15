@@ -39,9 +39,9 @@
       "name": "modularity",
       "description": "Модульность графа должна быть >= 0.3",
       "status": "PASSED",
-      "modularity": 0.578,
+      "modularity": 0.577,
       "threshold": 0.3,
-      "communities_count": 30
+      "communities_count": 28
     },
     {
       "name": "abstractness",
@@ -629,110 +629,110 @@
           "component": "tests",
           "impact_radius": 124,
           "sample_dependents": [
-            "src::app::adapters::web::routes::agent_task",
-            "src::app::agent_state",
-            "src::app::adapters::web::data_cost",
-            "src::app::timeout_sweep",
-            "src::app::adapters::web::data_chart"
+            "src::app::adapters::web::routes::sse",
+            "src::app::adapters::web::routes::static_assets",
+            "src::app::mcp_service",
+            "src::app::schedule",
+            "src::app::commands::session"
           ]
         },
         {
           "component": "task",
           "impact_radius": 95,
           "sample_dependents": [
-            "src::app::adapters::web::routes::logout",
-            "src::app::adapters::web::routes::agent_task",
-            "src::app::agent_state",
-            "src::app::timeout_sweep",
-            "src::app::adapters::web::data_cost"
+            "src::app::adapters::web::routes::sse",
+            "src::app::message",
+            "src::app::mcp_service",
+            "src::ports::store",
+            "src::app::schedule"
           ]
         },
         {
           "component": "context",
           "impact_radius": 94,
           "sample_dependents": [
-            "src::app::adapters::web::routes::logout",
-            "src::app::adapters::web::routes::agent_task",
-            "src::app::agent_state",
-            "src::app::timeout_sweep",
-            "src::app::adapters::web::data_cost"
+            "src::app::adapters::web::routes::sse",
+            "src::app::message",
+            "src::app::mcp_service",
+            "src::ports::store",
+            "src::app::schedule"
           ]
         },
         {
           "component": "agent",
           "impact_radius": 93,
           "sample_dependents": [
-            "src::app::adapters::web::routes::logout",
-            "src::app::adapters::web::routes::agent_task",
-            "src::app::agent_state",
-            "src::app::timeout_sweep",
-            "src::app::adapters::web::data_cost"
+            "src::app::adapters::web::routes::sse",
+            "src::app::message",
+            "src::app::mcp_service",
+            "src::ports::store",
+            "src::app::schedule"
           ]
         },
         {
           "component": "message",
           "impact_radius": 92,
           "sample_dependents": [
-            "src::app::adapters::web::routes::logout",
-            "src::app::adapters::web::routes::agent_task",
-            "src::app::agent_state",
-            "src::app::timeout_sweep",
-            "src::app::adapters::web::data_cost"
+            "src::app::adapters::web::routes::sse",
+            "src::app::message",
+            "src::app::mcp_service",
+            "src::ports::store",
+            "src::app::schedule"
           ]
         },
         {
           "component": "statemachine",
           "impact_radius": 92,
           "sample_dependents": [
-            "src::app::adapters::web::routes::logout",
-            "src::app::adapters::web::routes::agent_task",
-            "src::app::agent_state",
-            "src::app::timeout_sweep",
-            "src::app::adapters::web::data_cost"
+            "src::app::adapters::web::routes::sse",
+            "src::app::message",
+            "src::app::mcp_service",
+            "src::ports::store",
+            "src::app::schedule"
           ]
         },
         {
           "component": "bus",
           "impact_radius": 74,
           "sample_dependents": [
-            "src::app::adapters::web::routes::logout",
-            "src::app::adapters::web::routes::agent_task",
-            "src::app::timeout_sweep",
-            "src::app::adapters::web::data_cost",
-            "src::app::adapters::web::data_chart"
+            "src::app::adapters::web::routes::sse",
+            "src::app::mcp_service",
+            "src::app::schedule",
+            "src::app::commands::session",
+            "src::app::adapters::web::data"
           ]
         },
         {
           "component": "events",
           "impact_radius": 61,
           "sample_dependents": [
-            "src::ports::bus_wire",
-            "src::app::agent_state",
-            "src::app::adapters::web::view::cost",
-            "src::app::timeout_sweep",
-            "src::infra::agent_file"
+            "src::infra::dto::instance",
+            "src::app::message",
+            "src::infra::memory_bus",
+            "src::app::mcp_service",
+            "src::ports::store"
           ]
         },
         {
           "component": "config_types",
           "impact_radius": 60,
           "sample_dependents": [
-            "src::ports::bus_wire",
-            "src::app::agent_state",
-            "src::app::adapters::web::view::cost",
-            "src::app::timeout_sweep",
-            "src::infra::agent_file"
+            "src::infra::dto::instance",
+            "src::app::message",
+            "src::infra::memory_bus",
+            "src::app::mcp_service",
+            "src::ports::store"
           ]
         },
         {
           "component": "workitem",
           "impact_radius": 60,
           "sample_dependents": [
-            "src::ports::bus_wire",
-            "src::app::agent_state",
-            "src::app::adapters::web::view::cost",
-            "src::app::timeout_sweep",
-            "src::infra::agent_file"
+            "src::infra::dto::instance",
+            "src::app::message",
+            "src::infra::memory_bus",
+            "src::app::mcp_service",
+            "src::ports::store"
           ]
         }
       ],
