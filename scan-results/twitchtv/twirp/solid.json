@@ -24,160 +24,160 @@
           "package": "_tools::src::google.golang.org::protobuf::compiler::protogen::protogen",
           "domains_count": 24,
           "domains": [
-            "genid",
-            "os",
-            "printer",
-            "path",
-            "prototext",
-            "bytes",
-            "filepath",
+            "bufio",
+            "token",
+            "strconv",
             "proto",
-            "strings",
-            "types"
+            "prototext",
+            "types",
+            "fmt",
+            "ast",
+            "sort",
+            "strs"
           ]
         },
         {
           "package": "internal::twirptest::service_test",
           "domains_count": 19,
           "domains": [
-            "http",
+            "time",
             "descriptors",
+            "fmt",
+            "twirp",
             "os",
+            "reflect",
             "protojson",
+            "testing",
             "bytes",
-            "httptest",
-            "io",
-            "strings",
-            "errors",
-            "sync"
+            "errors"
           ]
         },
         {
           "package": "protoc-gen-twirp::generator",
           "domains_count": 18,
           "domains": [
-            "strings",
-            "typemap",
-            "gzip",
-            "printer",
-            "path",
+            "bufio",
             "fmt",
+            "token",
+            "typemap",
+            "sort",
             "gen",
+            "strconv",
+            "gzip",
             "parser",
-            "bytes",
-            "errors"
+            "bytes"
           ]
         },
         {
           "package": "_tools::src::google.golang.org::protobuf::cmd::protoc-gen-go::internal_gengo::main",
           "domains_count": 17,
           "domains": [
-            "protogen",
-            "strings",
-            "math",
             "genid",
             "fmt",
-            "protoimpl",
+            "token",
             "ast",
-            "parser",
+            "strconv",
+            "protoimpl",
             "version",
-            "pluginpb"
+            "parser",
+            "utf8",
+            "math"
           ]
         },
         {
           "package": "_tools::src::google.golang.org::protobuf::encoding::prototext::encode",
           "domains_count": 15,
           "domains": [
-            "flags",
             "genid",
-            "text",
-            "strs",
             "fmt",
-            "messageset",
-            "errors",
-            "protowire",
+            "protoregistry",
             "pragma",
-            "proto"
+            "strs",
+            "strconv",
+            "flags",
+            "utf8",
+            "proto",
+            "protoreflect"
           ]
         },
         {
           "package": "_tools::src::golang.org::x::tools::go::loader::loader",
           "domains_count": 15,
           "domains": [
-            "strings",
-            "cgo",
-            "types",
-            "os",
-            "time",
-            "astutil",
             "fmt",
+            "token",
             "ast",
+            "time",
+            "sort",
+            "astutil",
+            "os",
+            "filepath",
             "parser",
-            "errors"
-          ]
-        },
-        {
-          "package": "_tools::src::google.golang.org::protobuf::encoding::prototext::decode",
-          "domains_count": 13,
-          "domains": [
-            "flags",
-            "genid",
-            "text",
-            "set",
-            "strs",
-            "fmt",
-            "messageset",
-            "errors",
-            "pragma",
-            "proto"
-          ]
-        },
-        {
-          "package": "_tools::src::google.golang.org::protobuf::internal::impl::validate",
-          "domains_count": 13,
-          "domains": [
-            "flags",
-            "math",
-            "genid",
-            "protoiface",
-            "strs",
-            "fmt",
-            "reflect",
-            "messageset",
-            "protowire",
-            "bits"
-          ]
-        },
-        {
-          "package": "_tools::src::google.golang.org::protobuf::internal::filedesc::desc",
-          "domains_count": 13,
-          "domains": [
-            "protoregistry",
-            "genid",
-            "defval",
-            "strs",
-            "fmt",
-            "atomic",
-            "bytes",
-            "messageset",
-            "pragma",
-            "descopts"
+            "build"
           ]
         },
         {
           "package": "_tools::src::github.com::kisielk::errcheck::internal::errcheck::errcheck",
           "domains_count": 13,
           "domains": [
-            "regexp",
-            "strings",
-            "types",
-            "os",
-            "fmt",
-            "ast",
-            "errors",
-            "loader",
             "bufio",
-            "token"
+            "fmt",
+            "token",
+            "ast",
+            "loader",
+            "sort",
+            "os",
+            "regexp",
+            "build",
+            "strings"
+          ]
+        },
+        {
+          "package": "_tools::src::google.golang.org::protobuf::encoding::prototext::decode",
+          "domains_count": 13,
+          "domains": [
+            "genid",
+            "fmt",
+            "protoregistry",
+            "pragma",
+            "strs",
+            "flags",
+            "set",
+            "utf8",
+            "proto",
+            "protoreflect"
+          ]
+        },
+        {
+          "package": "_tools::src::google.golang.org::protobuf::internal::impl::validate",
+          "domains_count": 13,
+          "domains": [
+            "genid",
+            "fmt",
+            "protoregistry",
+            "strs",
+            "flags",
+            "reflect",
+            "protoiface",
+            "utf8",
+            "math",
+            "protoreflect"
+          ]
+        },
+        {
+          "package": "_tools::src::google.golang.org::protobuf::internal::filedesc::desc",
+          "domains_count": 13,
+          "domains": [
+            "genid",
+            "fmt",
+            "descfmt",
+            "protoregistry",
+            "defval",
+            "pragma",
+            "strs",
+            "bytes",
+            "protoreflect",
+            "sync"
           ]
         }
       ],
@@ -213,21 +213,7 @@
       "threshold": 0.3,
       "violations": [
         {
-          "source": "example::service.pb",
-          "concrete_deps": [
-            "protoimpl"
-          ],
-          "count": 1
-        },
-        {
           "source": "_tools::src::google.golang.org::protobuf::cmd::protoc-gen-go::internal_gengo::main",
-          "concrete_deps": [
-            "protoimpl"
-          ],
-          "count": 1
-        },
-        {
-          "source": "_tools::src::google.golang.org::protobuf::types::pluginpb::plugin.pb",
           "concrete_deps": [
             "protoimpl"
           ],
@@ -241,6 +227,13 @@
           "count": 1
         },
         {
+          "source": "_tools::src::google.golang.org::protobuf::types::pluginpb::plugin.pb",
+          "concrete_deps": [
+            "protoimpl"
+          ],
+          "count": 1
+        },
+        {
           "source": "_tools::src::google.golang.org::protobuf::internal::filetype::build",
           "concrete_deps": [
             "impl"
@@ -248,21 +241,35 @@
           "count": 1
         },
         {
-          "source": "clientcompat::internal::clientcompat::clientcompat.pb",
+          "source": "example::service.pb",
           "concrete_deps": [
             "protoimpl"
           ],
           "count": 1
         },
         {
-          "source": "internal::twirptest::importer::importer.pb",
+          "source": "internal::twirptest::multiple::multiple2.pb",
           "concrete_deps": [
             "protoimpl"
           ],
           "count": 1
         },
         {
-          "source": "internal::twirptest::snake_case_names::snake_case_names.pb",
+          "source": "internal::twirptest::multiple::multiple1.pb",
+          "concrete_deps": [
+            "protoimpl"
+          ],
+          "count": 1
+        },
+        {
+          "source": "internal::twirptest::importer_local::importer_local.pb",
+          "concrete_deps": [
+            "protoimpl"
+          ],
+          "count": 1
+        },
+        {
+          "source": "internal::twirptest::importer_local::importer_local_msgdef.pb",
           "concrete_deps": [
             "protoimpl"
           ],
@@ -270,13 +277,6 @@
         },
         {
           "source": "internal::twirptest::importable::importable.pb",
-          "concrete_deps": [
-            "protoimpl"
-          ],
-          "count": 1
-        },
-        {
-          "source": "internal::twirptest::service.pb",
           "concrete_deps": [
             "protoimpl"
           ],
