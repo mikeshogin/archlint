@@ -24,16 +24,16 @@
           "package": "src::main",
           "domains_count": 17,
           "domains": [
-            "args",
+            "renderer",
+            "archive",
             "consts",
             "listing",
-            "webdav_fs",
+            "src::args",
+            "errors",
+            "src::config",
+            "args",
             "src::file_op",
-            "archive",
-            "file_op",
-            "auth",
-            "src::errors",
-            "renderer"
+            "src::webdav_fs"
           ]
         },
         {
@@ -41,24 +41,34 @@
           "domains_count": 7,
           "domains": [
             "src::listing",
-            "src::renderer",
-            "auth",
-            "tests",
             "RequiredAuthPassword",
-            "AuthParseError",
-            "src::auth"
+            "tests",
+            "src::auth",
+            "auth",
+            "src::renderer",
+            "AuthParseError"
           ]
         },
         {
           "package": "src::listing",
           "domains_count": 6,
           "domains": [
-            "src::renderer",
-            "src::archive",
-            "src::errors",
-            "percent_encode_sets",
             "src::percent_encode_sets",
-            "src::auth"
+            "src::archive",
+            "src::auth",
+            "src::errors",
+            "src::renderer",
+            "percent_encode_sets"
+          ]
+        },
+        {
+          "package": "tests::navigation",
+          "domains_count": 4,
+          "domains": [
+            "fixtures",
+            "utils",
+            "tests::utils",
+            "tests::fixtures"
           ]
         },
         {
@@ -66,19 +76,9 @@
           "domains_count": 4,
           "domains": [
             "src::listing",
-            "src::auth",
             "tests",
+            "src::auth",
             "src::consts"
-          ]
-        },
-        {
-          "package": "tests::navigation",
-          "domains_count": 4,
-          "domains": [
-            "tests::fixtures",
-            "utils",
-            "fixtures",
-            "tests::utils"
           ]
         }
       ],

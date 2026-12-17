@@ -44,7 +44,13 @@
       "status": "PASSED",
       "most_unstable": [
         {
-          "node": "env_tomap",
+          "node": "env_test",
+          "instability": 0.5,
+          "ca": 0,
+          "ce": 0
+        },
+        {
+          "node": "env_tomap_test",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
@@ -56,19 +62,13 @@
           "ce": 0
         },
         {
-          "node": "env_test",
+          "node": "scalar_slice_consumed_test",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
         },
         {
-          "node": "env_tomap_windows_test",
-          "instability": 0.5,
-          "ca": 0,
-          "ce": 0
-        },
-        {
-          "node": "slice_pointer_defaults_test",
+          "node": "example_test",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
@@ -76,13 +76,7 @@
       ],
       "most_stable": [
         {
-          "node": "env_tomap_test",
-          "instability": 0.5,
-          "ca": 0,
-          "ce": 0
-        },
-        {
-          "node": "scalar_slice_test",
+          "node": "env_tomap",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
@@ -94,13 +88,19 @@
           "ce": 0
         },
         {
+          "node": "slice_pointer_defaults_test",
+          "instability": 0.5,
+          "ca": 0,
+          "ce": 0
+        },
+        {
           "node": "error",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
         },
         {
-          "node": "scalar_slice_consumed_test",
+          "node": "env_tomap_windows_test",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
@@ -174,18 +174,18 @@
       "description": "Компоненты без связей (возможно мертвый код)",
       "status": "WARNING",
       "orphans": [
-        "env_tomap",
-        "env_tomap_windows",
         "env_test",
-        "env_tomap_windows_test",
-        "slice_pointer_defaults_test",
-        "scalar_slice_io_test",
-        "example_test",
         "env_tomap_test",
+        "env_tomap_windows",
+        "scalar_slice_consumed_test",
+        "example_test",
+        "scalar_slice_io_test",
         "scalar_slice_test",
+        "env_tomap",
         "env",
+        "slice_pointer_defaults_test",
         "error",
-        "scalar_slice_consumed_test"
+        "env_tomap_windows_test"
       ],
       "orphans_count": 12
     },

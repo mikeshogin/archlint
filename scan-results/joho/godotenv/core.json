@@ -44,18 +44,6 @@
       "status": "PASSED",
       "most_unstable": [
         {
-          "node": "cmd::godotenv::cmd",
-          "instability": 0.5,
-          "ca": 0,
-          "ce": 0
-        },
-        {
-          "node": "godotenv_test",
-          "instability": 0.5,
-          "ca": 0,
-          "ce": 0
-        },
-        {
           "node": "parser",
           "instability": 0.5,
           "ca": 0,
@@ -69,6 +57,18 @@
         },
         {
           "node": "godotenv",
+          "instability": 0.5,
+          "ca": 0,
+          "ce": 0
+        },
+        {
+          "node": "cmd::godotenv::cmd",
+          "instability": 0.5,
+          "ca": 0,
+          "ce": 0
+        },
+        {
+          "node": "godotenv_test",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
@@ -143,11 +143,11 @@
       "description": "Компоненты без связей (возможно мертвый код)",
       "status": "WARNING",
       "orphans": [
-        "cmd::godotenv::cmd",
-        "godotenv_test",
         "parser",
         "autoload::autoload",
-        "godotenv"
+        "godotenv",
+        "cmd::godotenv::cmd",
+        "godotenv_test"
       ],
       "orphans_count": 5
     },
