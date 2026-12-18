@@ -34,7 +34,7 @@
       "name": "modularity",
       "description": "Модульность графа должна быть >= 0.3",
       "status": "PASSED",
-      "modularity": 0.364,
+      "modularity": 0.373,
       "threshold": 0.3,
       "communities_count": 14
     },
@@ -65,7 +65,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "pkg::metrics::basic",
+          "package": "pkg::metrics::nlp",
           "abstractness": 0.0,
           "instability": 0.5,
           "distance": 0.5,
@@ -79,7 +79,7 @@
           "nodes_count": 1
         },
         {
-          "package": "pkg::metrics::nlp",
+          "package": "pkg::metrics::basic",
           "abstractness": 0.0,
           "instability": 0.5,
           "distance": 0.5,
@@ -100,7 +100,7 @@
           "nodes_count": 1
         },
         {
-          "package": "pkg::template::template",
+          "package": "pkg::analyzer::analyzer_test",
           "abstractness": 0.0,
           "instability": 0.5,
           "distance": 0.5,
@@ -114,14 +114,14 @@
           "nodes_count": 1
         },
         {
-          "package": "pkg::config::config",
+          "package": "pkg::template::template",
           "abstractness": 0.0,
           "instability": 0.5,
           "distance": 0.5,
           "nodes_count": 1
         },
         {
-          "package": "pkg::analyzer::analyzer_test",
+          "package": "pkg::config::config",
           "abstractness": 0.0,
           "instability": 0.5,
           "distance": 0.5,
@@ -149,6 +149,18 @@
       "threshold": 0.1,
       "low_clustering_nodes": [
         {
+          "node": "cmd::promptlint::main",
+          "coefficient": 0.0
+        },
+        {
+          "node": "pkg::perf::perf",
+          "coefficient": 0.0
+        },
+        {
+          "node": "pkg::analyzer::analyzer",
+          "coefficient": 0.0
+        },
+        {
           "node": "pkg::abtest::abtest",
           "coefficient": 0.0
         },
@@ -157,19 +169,11 @@
           "coefficient": 0.0
         },
         {
-          "node": "pkg::analyzer::analyzer",
-          "coefficient": 0.0
-        },
-        {
-          "node": "pkg::perf::perf",
-          "coefficient": 0.0
-        },
-        {
           "node": "pkg::router::router",
           "coefficient": 0.0
         },
         {
-          "node": "cmd::promptlint::main",
+          "node": "pkg/analyzer",
           "coefficient": 0.0
         },
         {
@@ -178,10 +182,6 @@
         },
         {
           "node": "pkg/router",
-          "coefficient": 0.0
-        },
-        {
-          "node": "pkg/analyzer",
           "coefficient": 0.0
         },
         {
@@ -205,10 +205,10 @@
       "description": "Критические узлы (удаление разбивает граф)",
       "status": "WARNING",
       "articulation_points": [
-        "cmd::promptlint::main",
         "pkg/analyzer",
         "pkg/metrics",
-        "pkg::analyzer::analyzer"
+        "pkg::analyzer::analyzer",
+        "cmd::promptlint::main"
       ],
       "count": 4,
       "recommendation": "Уменьшить зависимость от критических узлов"
@@ -218,22 +218,6 @@
       "description": "Критические рёбра (удаление разбивает граф)",
       "status": "INFO",
       "bridges": [
-        {
-          "from": "pkg::middleware::middleware",
-          "to": "pkg/analyzer"
-        },
-        {
-          "from": "pkg::analyzer::analyzer",
-          "to": "pkg/score"
-        },
-        {
-          "from": "pkg::telemetry::telemetry",
-          "to": "pkg/analyzer"
-        },
-        {
-          "from": "pkg::score::score",
-          "to": "pkg/metrics"
-        },
         {
           "from": "cmd::promptlint::main",
           "to": "pkg/abtest"
@@ -253,6 +237,22 @@
         {
           "from": "cmd::promptlint::main",
           "to": "pkg/trend"
+        },
+        {
+          "from": "pkg::telemetry::telemetry",
+          "to": "pkg/analyzer"
+        },
+        {
+          "from": "pkg::score::score",
+          "to": "pkg/metrics"
+        },
+        {
+          "from": "pkg::analyzer::analyzer",
+          "to": "pkg/score"
+        },
+        {
+          "from": "pkg::middleware::middleware",
+          "to": "pkg/analyzer"
         }
       ],
       "count": 9
@@ -295,10 +295,6 @@
           "closeness": 0.103
         },
         {
-          "node": "pkg/score",
-          "closeness": 0.034
-        },
-        {
           "node": "pkg/abtest",
           "closeness": 0.034
         },
@@ -316,6 +312,10 @@
         },
         {
           "node": "pkg/trend",
+          "closeness": 0.034
+        },
+        {
+          "node": "pkg/score",
           "closeness": 0.034
         }
       ],

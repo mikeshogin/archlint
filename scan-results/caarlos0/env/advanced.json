@@ -56,42 +56,7 @@
       "status": "PASSED",
       "packages": [
         {
-          "package": "env_test",
-          "abstractness": 0.0,
-          "instability": 0.5,
-          "distance": 0.5,
-          "nodes_count": 1
-        },
-        {
-          "package": "env_tomap_test",
-          "abstractness": 0.0,
-          "instability": 0.5,
-          "distance": 0.5,
-          "nodes_count": 1
-        },
-        {
           "package": "env_tomap_windows",
-          "abstractness": 0.0,
-          "instability": 0.5,
-          "distance": 0.5,
-          "nodes_count": 1
-        },
-        {
-          "package": "scalar_slice_consumed_test",
-          "abstractness": 0.0,
-          "instability": 0.5,
-          "distance": 0.5,
-          "nodes_count": 1
-        },
-        {
-          "package": "example_test",
-          "abstractness": 0.0,
-          "instability": 0.5,
-          "distance": 0.5,
-          "nodes_count": 1
-        },
-        {
-          "package": "scalar_slice_io_test",
           "abstractness": 0.0,
           "instability": 0.5,
           "distance": 0.5,
@@ -105,7 +70,7 @@
           "nodes_count": 1
         },
         {
-          "package": "env_tomap",
+          "package": "error",
           "abstractness": 0.0,
           "instability": 0.5,
           "distance": 0.5,
@@ -119,7 +84,42 @@
           "nodes_count": 1
         },
         {
+          "package": "scalar_slice_io_test",
+          "abstractness": 0.0,
+          "instability": 0.5,
+          "distance": 0.5,
+          "nodes_count": 1
+        },
+        {
+          "package": "env_tomap_windows_test",
+          "abstractness": 0.0,
+          "instability": 0.5,
+          "distance": 0.5,
+          "nodes_count": 1
+        },
+        {
           "package": "slice_pointer_defaults_test",
+          "abstractness": 0.0,
+          "instability": 0.5,
+          "distance": 0.5,
+          "nodes_count": 1
+        },
+        {
+          "package": "example_test",
+          "abstractness": 0.0,
+          "instability": 0.5,
+          "distance": 0.5,
+          "nodes_count": 1
+        },
+        {
+          "package": "env_tomap",
+          "abstractness": 0.0,
+          "instability": 0.5,
+          "distance": 0.5,
+          "nodes_count": 1
+        },
+        {
+          "package": "env_test",
           "abstractness": 0.0,
           "instability": 0.5,
           "distance": 0.5,
@@ -185,27 +185,7 @@
       "central_nodes": [],
       "peripheral_nodes": [
         {
-          "node": "env_test",
-          "closeness": 0.0
-        },
-        {
-          "node": "env_tomap_test",
-          "closeness": 0.0
-        },
-        {
           "node": "env_tomap_windows",
-          "closeness": 0.0
-        },
-        {
-          "node": "scalar_slice_consumed_test",
-          "closeness": 0.0
-        },
-        {
-          "node": "example_test",
-          "closeness": 0.0
-        },
-        {
-          "node": "scalar_slice_io_test",
           "closeness": 0.0
         },
         {
@@ -213,7 +193,7 @@
           "closeness": 0.0
         },
         {
-          "node": "env_tomap",
+          "node": "error",
           "closeness": 0.0
         },
         {
@@ -221,7 +201,27 @@
           "closeness": 0.0
         },
         {
+          "node": "scalar_slice_io_test",
+          "closeness": 0.0
+        },
+        {
+          "node": "env_tomap_windows_test",
+          "closeness": 0.0
+        },
+        {
           "node": "slice_pointer_defaults_test",
+          "closeness": 0.0
+        },
+        {
+          "node": "example_test",
+          "closeness": 0.0
+        },
+        {
+          "node": "env_tomap",
+          "closeness": 0.0
+        },
+        {
+          "node": "env_test",
           "closeness": 0.0
         }
       ],
@@ -236,23 +236,23 @@
       "influential_count": 0,
       "top_5": [
         {
-          "node": "env_test",
-          "eigenvector": 0.289
-        },
-        {
-          "node": "env_tomap_test",
-          "eigenvector": 0.289
-        },
-        {
           "node": "env_tomap_windows",
           "eigenvector": 0.289
         },
         {
-          "node": "scalar_slice_consumed_test",
+          "node": "scalar_slice_test",
           "eigenvector": 0.289
         },
         {
-          "node": "example_test",
+          "node": "error",
+          "eigenvector": 0.289
+        },
+        {
+          "node": "env",
+          "eigenvector": 0.289
+        },
+        {
+          "node": "scalar_slice_io_test",
           "eigenvector": 0.289
         }
       ]
@@ -342,23 +342,23 @@
       "max_impact": 0,
       "top_impact": [
         {
-          "node": "env_test",
-          "impact": 0
-        },
-        {
-          "node": "env_tomap_test",
-          "impact": 0
-        },
-        {
           "node": "env_tomap_windows",
           "impact": 0
         },
         {
-          "node": "scalar_slice_consumed_test",
+          "node": "scalar_slice_test",
           "impact": 0
         },
         {
-          "node": "example_test",
+          "node": "error",
+          "impact": 0
+        },
+        {
+          "node": "env",
+          "impact": 0
+        },
+        {
+          "node": "scalar_slice_io_test",
           "impact": 0
         }
       ],

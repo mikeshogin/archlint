@@ -56,12 +56,6 @@
           "ce": 0
         },
         {
-          "node": "godotenv",
-          "instability": 0.5,
-          "ca": 0,
-          "ce": 0
-        },
-        {
           "node": "cmd::godotenv::cmd",
           "instability": 0.5,
           "ca": 0,
@@ -69,6 +63,12 @@
         },
         {
           "node": "godotenv_test",
+          "instability": 0.5,
+          "ca": 0,
+          "ce": 0
+        },
+        {
+          "node": "godotenv",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
@@ -145,9 +145,9 @@
       "orphans": [
         "parser",
         "autoload::autoload",
-        "godotenv",
         "cmd::godotenv::cmd",
-        "godotenv_test"
+        "godotenv_test",
+        "godotenv"
       ],
       "orphans_count": 5
     },

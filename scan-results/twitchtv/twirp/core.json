@@ -20,10 +20,10 @@
       "status": "FAILED",
       "cycles": [
         [
-          "errors"
+          "context"
         ],
         [
-          "context"
+          "errors"
         ]
       ],
       "cycles_count": 2
@@ -40,6 +40,16 @@
           "threshold": 10
         },
         {
+          "node": "_tools::src::github.com::kisielk::errcheck::internal::errcheck::errcheck",
+          "fan_out": 13,
+          "threshold": 10
+        },
+        {
+          "node": "_tools::src::google.golang.org::protobuf::compiler::protogen::protogen",
+          "fan_out": 24,
+          "threshold": 10
+        },
+        {
           "node": "_tools::src::google.golang.org::protobuf::encoding::prototext::encode",
           "fan_out": 15,
           "threshold": 10
@@ -50,18 +60,8 @@
           "threshold": 10
         },
         {
-          "node": "_tools::src::google.golang.org::protobuf::compiler::protogen::protogen",
-          "fan_out": 24,
-          "threshold": 10
-        },
-        {
           "node": "_tools::src::google.golang.org::protobuf::cmd::protoc-gen-go::internal_gengo::main",
           "fan_out": 17,
-          "threshold": 10
-        },
-        {
-          "node": "_tools::src::google.golang.org::protobuf::internal::impl::legacy_message",
-          "fan_out": 11,
           "threshold": 10
         },
         {
@@ -70,18 +70,18 @@
           "threshold": 10
         },
         {
+          "node": "_tools::src::google.golang.org::protobuf::internal::impl::legacy_message",
+          "fan_out": 11,
+          "threshold": 10
+        },
+        {
           "node": "_tools::src::google.golang.org::protobuf::internal::filedesc::desc",
           "fan_out": 13,
           "threshold": 10
         },
         {
-          "node": "_tools::src::golang.org::x::tools::go::loader::loader",
-          "fan_out": 15,
-          "threshold": 10
-        },
-        {
-          "node": "_tools::src::golang.org::x::tools::go::internal::cgo::cgo",
-          "fan_out": 12,
+          "node": "_tools::src::golang.org::x::tools::go::buildutil::util",
+          "fan_out": 11,
           "threshold": 10
         }
       ],
@@ -95,13 +95,6 @@
       "ce_threshold": 10,
       "violations": [
         {
-          "node": "errors",
-          "afferent_coupling": 46,
-          "efferent_coupling": 5,
-          "ca_threshold": 10,
-          "ce_threshold": 10
-        },
-        {
           "node": "protoc-gen-twirp::generator",
           "afferent_coupling": 0,
           "efferent_coupling": 18,
@@ -109,9 +102,16 @@
           "ce_threshold": 10
         },
         {
-          "node": "context",
-          "afferent_coupling": 22,
-          "efferent_coupling": 4,
+          "node": "_tools::src::github.com::kisielk::errcheck::internal::errcheck::errcheck",
+          "afferent_coupling": 0,
+          "efferent_coupling": 13,
+          "ca_threshold": 10,
+          "ce_threshold": 10
+        },
+        {
+          "node": "_tools::src::google.golang.org::protobuf::compiler::protogen::protogen",
+          "afferent_coupling": 0,
+          "efferent_coupling": 24,
           "ca_threshold": 10,
           "ce_threshold": 10
         },
@@ -130,23 +130,9 @@
           "ce_threshold": 10
         },
         {
-          "node": "_tools::src::google.golang.org::protobuf::compiler::protogen::protogen",
-          "afferent_coupling": 0,
-          "efferent_coupling": 24,
-          "ca_threshold": 10,
-          "ce_threshold": 10
-        },
-        {
           "node": "_tools::src::google.golang.org::protobuf::cmd::protoc-gen-go::internal_gengo::main",
           "afferent_coupling": 0,
           "efferent_coupling": 17,
-          "ca_threshold": 10,
-          "ce_threshold": 10
-        },
-        {
-          "node": "_tools::src::google.golang.org::protobuf::internal::impl::legacy_message",
-          "afferent_coupling": 0,
-          "efferent_coupling": 11,
           "ca_threshold": 10,
           "ce_threshold": 10
         },
@@ -158,9 +144,23 @@
           "ce_threshold": 10
         },
         {
+          "node": "_tools::src::google.golang.org::protobuf::internal::impl::legacy_message",
+          "afferent_coupling": 0,
+          "efferent_coupling": 11,
+          "ca_threshold": 10,
+          "ce_threshold": 10
+        },
+        {
           "node": "_tools::src::google.golang.org::protobuf::internal::filedesc::desc",
           "afferent_coupling": 0,
           "efferent_coupling": 13,
+          "ca_threshold": 10,
+          "ce_threshold": 10
+        },
+        {
+          "node": "_tools::src::golang.org::x::tools::go::buildutil::util",
+          "afferent_coupling": 0,
+          "efferent_coupling": 11,
           "ca_threshold": 10,
           "ce_threshold": 10
         }
@@ -173,65 +173,65 @@
       "status": "PASSED",
       "most_unstable": [
         {
-          "node": "ctxsetters::ctxsetters",
+          "node": "interceptors",
           "instability": 1.0,
           "ca": 0,
-          "ce": 4
+          "ce": 1
         },
         {
-          "node": "protoc-gen-twirp::command_line_test",
+          "node": "license_test",
           "instability": 1.0,
           "ca": 0,
-          "ce": 3
+          "ce": 7
         },
         {
-          "node": "protoc-gen-twirp::main",
-          "instability": 1.0,
-          "ca": 0,
-          "ce": 4
-        },
-        {
-          "node": "protoc-gen-twirp::generator_test",
-          "instability": 1.0,
-          "ca": 0,
-          "ce": 5
-        },
-        {
-          "node": "protoc-gen-twirp::go_naming_test",
+          "node": "interceptors_test",
           "instability": 1.0,
           "ca": 0,
           "ce": 2
+        },
+        {
+          "node": "client_options_test",
+          "instability": 1.0,
+          "ca": 0,
+          "ce": 4
+        },
+        {
+          "node": "errors_test",
+          "instability": 1.0,
+          "ca": 0,
+          "ce": 7
         }
       ],
       "most_stable": [
         {
-          "node": "emptypb",
+          "node": "y",
           "instability": 0.0,
           "ca": 1,
           "ce": 0
         },
         {
-          "node": "wrapperspb",
+          "node": "importable",
           "instability": 0.0,
           "ca": 1,
           "ce": 0
         },
         {
-          "node": "tls",
+          "node": "assert",
           "instability": 0.0,
           "ca": 1,
           "ce": 0
         },
         {
-          "node": "protojson",
+          "node": "require",
           "instability": 0.0,
           "ca": 1,
           "ce": 0
         },
         {
-          "node": "descriptors",
+          "node": "clientcompat",
           "instability": 0.0,
-          "ca": 1,
+          "ca": 4,
           "ce": 0
         }
       ],
@@ -364,26 +364,26 @@
       "description": "Компоненты без связей (возможно мертвый код)",
       "status": "WARNING",
       "orphans": [
-        "example::service.twirp",
-        "example::gen",
-        "_tools::src::google.golang.org::protobuf::reflect::protoreflect::source_gen",
-        "_tools::src::google.golang.org::protobuf::reflect::protoreflect::type",
-        "_tools::src::google.golang.org::protobuf::reflect::protoreflect::value",
-        "_tools::src::google.golang.org::protobuf::reflect::protoreflect::value_pure",
-        "_tools::src::google.golang.org::protobuf::runtime::protoiface::legacy",
+        "version_constant",
+        "_tools::src::github.com::twitchtv::retool::remove",
+        "_tools::src::github.com::twitchtv::retool::upgrade",
+        "_tools::src::github.com::twitchtv::retool::add",
+        "_tools::src::github.com::twitchtv::retool::build",
+        "_tools::src::github.com::twitchtv::retool::sync",
+        "_tools::src::github.com::kisielk::gotool::tool",
         "_tools::src::google.golang.org::protobuf::encoding::prototext::doc",
         "_tools::src::google.golang.org::protobuf::proto::wrappers",
         "_tools::src::google.golang.org::protobuf::proto::doc",
-        "_tools::src::google.golang.org::protobuf::internal::genid::wrappers",
+        "_tools::src::google.golang.org::protobuf::runtime::protoiface::legacy",
+        "_tools::src::google.golang.org::protobuf::internal::errors::is_go112",
+        "_tools::src::google.golang.org::protobuf::internal::errors::is_go113",
+        "_tools::src::google.golang.org::protobuf::internal::descopts::options",
         "_tools::src::google.golang.org::protobuf::internal::genid::goname",
-        "_tools::src::google.golang.org::protobuf::internal::genid::doc",
+        "_tools::src::google.golang.org::protobuf::internal::genid::wrappers",
         "_tools::src::google.golang.org::protobuf::internal::genid::map_entry",
-        "_tools::src::google.golang.org::protobuf::internal::flags::proto_legacy_disable",
-        "_tools::src::google.golang.org::protobuf::internal::flags::flags",
-        "_tools::src::google.golang.org::protobuf::internal::flags::proto_legacy_enable",
-        "_tools::src::google.golang.org::protobuf::internal::impl::codec_unsafe",
-        "_tools::src::google.golang.org::protobuf::internal::impl::codec_map_go112",
-        "_tools::src::google.golang.org::protobuf::internal::impl::merge_gen"
+        "_tools::src::google.golang.org::protobuf::internal::genid::doc",
+        "_tools::src::google.golang.org::protobuf::internal::encoding::text::doc",
+        "_tools::src::google.golang.org::protobuf::internal::encoding::text::decode_number"
       ],
       "orphans_count": 81
     },

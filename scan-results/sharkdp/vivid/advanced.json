@@ -61,15 +61,6 @@
       "status": "WARNING",
       "packages": [
         {
-          "package": "src::font_style",
-          "abstractness": 0.0,
-          "instability": 0.0,
-          "distance": 1.0,
-          "nodes_count": 1,
-          "zone": "pain",
-          "issue": "Зона боли: конкретный и стабильный"
-        },
-        {
           "package": "src::types",
           "abstractness": 0.0,
           "instability": 0.0,
@@ -79,7 +70,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::error",
+          "package": "src::font_style",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -88,7 +79,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::Theme",
+          "package": "src::error",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -149,11 +140,20 @@
           "nodes_count": 1,
           "zone": "pain",
           "issue": "Зона боли: конкретный и стабильный"
+        },
+        {
+          "package": "util",
+          "abstractness": 0.0,
+          "instability": 0.0,
+          "distance": 1.0,
+          "nodes_count": 1,
+          "zone": "pain",
+          "issue": "Зона боли: конкретный и стабильный"
         }
       ],
       "violations": [
         {
-          "package": "src::font_style",
+          "package": "src::types",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -162,7 +162,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::types",
+          "package": "src::font_style",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -187,7 +187,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::Theme",
+          "package": "color",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -206,12 +206,12 @@
       "threshold": 0.1,
       "low_clustering_nodes": [
         {
-          "node": "src::types",
-          "coefficient": 0.0
-        },
-        {
           "node": "src::main",
           "coefficient": 0.073
+        },
+        {
+          "node": "src::types",
+          "coefficient": 0.0
         }
       ],
       "low_clustering_count": 2
@@ -230,9 +230,9 @@
       "description": "Критические узлы (удаление разбивает граф)",
       "status": "WARNING",
       "articulation_points": [
-        "src::main",
         "src::filetypes",
-        "src::theme"
+        "src::theme",
+        "src::main"
       ],
       "count": 3,
       "recommendation": "Уменьшить зависимость от критических узлов"
@@ -242,14 +242,6 @@
       "description": "Критические рёбра (удаление разбивает граф)",
       "status": "INFO",
       "bridges": [
-        {
-          "from": "src::font_style",
-          "to": "src::theme"
-        },
-        {
-          "from": "src::theme",
-          "to": "src::Theme"
-        },
         {
           "from": "src::main",
           "to": "color"
@@ -277,6 +269,14 @@
         {
           "from": "src::main",
           "to": "util"
+        },
+        {
+          "from": "src::font_style",
+          "to": "src::theme"
+        },
+        {
+          "from": "src::theme",
+          "to": "src::Theme"
         },
         {
           "from": "src::filetypes",

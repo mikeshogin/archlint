@@ -70,25 +70,19 @@
       "status": "PASSED",
       "most_unstable": [
         {
+          "node": "tests::create_directories",
+          "instability": 1.0,
+          "ca": 0,
+          "ce": 2
+        },
+        {
+          "node": "tests::archive",
+          "instability": 1.0,
+          "ca": 0,
+          "ce": 2
+        },
+        {
           "node": "tests::header",
-          "instability": 1.0,
-          "ca": 0,
-          "ce": 2
-        },
-        {
-          "node": "tests::api",
-          "instability": 1.0,
-          "ca": 0,
-          "ce": 2
-        },
-        {
-          "node": "tests::upload_files",
-          "instability": 1.0,
-          "ca": 0,
-          "ce": 2
-        },
-        {
-          "node": "tests::cli",
           "instability": 1.0,
           "ca": 0,
           "ce": 2
@@ -98,21 +92,15 @@
           "instability": 1.0,
           "ca": 0,
           "ce": 3
+        },
+        {
+          "node": "tests::auth",
+          "instability": 1.0,
+          "ca": 0,
+          "ce": 2
         }
       ],
       "most_stable": [
-        {
-          "node": "webdav_fs",
-          "instability": 0.0,
-          "ca": 1,
-          "ce": 0
-        },
-        {
-          "node": "RequiredAuthPassword",
-          "instability": 0.0,
-          "ca": 2,
-          "ce": 0
-        },
         {
           "node": "src::percent_encode_sets",
           "instability": 0.0,
@@ -123,6 +111,18 @@
           "node": "percent_encode_sets",
           "instability": 0.0,
           "ca": 1,
+          "ce": 0
+        },
+        {
+          "node": "tests",
+          "instability": 0.0,
+          "ca": 4,
+          "ce": 0
+        },
+        {
+          "node": "RequiredAuthPassword",
+          "instability": 0.0,
+          "ca": 2,
           "ce": 0
         },
         {

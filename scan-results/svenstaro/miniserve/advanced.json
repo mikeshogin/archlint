@@ -43,7 +43,7 @@
       "name": "modularity",
       "description": "Модульность графа должна быть >= 0.3",
       "status": "PASSED",
-      "modularity": 0.577,
+      "modularity": 0.582,
       "threshold": 0.3,
       "communities_count": 5
     },
@@ -65,7 +65,7 @@
       "status": "WARNING",
       "packages": [
         {
-          "package": "src::file_op",
+          "package": "src::errors",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -74,7 +74,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::errors",
+          "package": "src::consts",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -92,7 +92,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::consts",
+          "package": "src::file_op",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -157,7 +157,7 @@
       ],
       "violations": [
         {
-          "package": "src::file_op",
+          "package": "src::errors",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -166,7 +166,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::errors",
+          "package": "src::consts",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -184,7 +184,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::consts",
+          "package": "src::file_op",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -212,19 +212,15 @@
       "threshold": 0.1,
       "low_clustering_nodes": [
         {
+          "node": "tests::create_directories",
+          "coefficient": 0.0
+        },
+        {
+          "node": "tests::archive",
+          "coefficient": 0.0
+        },
+        {
           "node": "tests::header",
-          "coefficient": 0.0
-        },
-        {
-          "node": "tests::api",
-          "coefficient": 0.0
-        },
-        {
-          "node": "tests::upload_files",
-          "coefficient": 0.0
-        },
-        {
-          "node": "tests::cli",
           "coefficient": 0.0
         },
         {
@@ -232,19 +228,23 @@
           "coefficient": 0.0
         },
         {
-          "node": "tests::webdav",
-          "coefficient": 0.0
-        },
-        {
-          "node": "tests::serve_request",
-          "coefficient": 0.0
-        },
-        {
           "node": "tests::auth",
           "coefficient": 0.0
         },
         {
-          "node": "tests::tls",
+          "node": "tests::bind",
+          "coefficient": 0.0
+        },
+        {
+          "node": "tests::readme",
+          "coefficient": 0.0
+        },
+        {
+          "node": "tests::rm_files",
+          "coefficient": 0.0
+        },
+        {
+          "node": "tests::cli",
           "coefficient": 0.0
         },
         {
@@ -270,10 +270,10 @@
       "articulation_points": [
         "tests::qrcode",
         "tests::navigation",
-        "src::main",
         "src::listing",
+        "src::renderer",
         "src::args",
-        "src::renderer"
+        "src::main"
       ],
       "count": 6,
       "recommendation": "Уменьшить зависимость от критических узлов"
@@ -288,20 +288,12 @@
           "to": "fake_tty"
         },
         {
-          "from": "tests::utils",
-          "to": "tests::navigation"
-        },
-        {
           "from": "tests::navigation",
           "to": "utils"
         },
         {
-          "from": "src::renderer",
-          "to": "src::consts"
-        },
-        {
-          "from": "src::file_op",
-          "to": "src::main"
+          "from": "tests::navigation",
+          "to": "tests::utils"
         },
         {
           "from": "src::main",
@@ -349,7 +341,15 @@
         },
         {
           "from": "src::main",
+          "to": "src::file_op"
+        },
+        {
+          "from": "src::main",
           "to": "src::webdav_fs"
+        },
+        {
+          "from": "src::consts",
+          "to": "src::renderer"
         },
         {
           "from": "src::listing",
@@ -404,11 +404,11 @@
           "closeness": 0.06
         },
         {
-          "node": "src::renderer",
+          "node": "src::listing",
           "closeness": 0.043
         },
         {
-          "node": "src::listing",
+          "node": "src::renderer",
           "closeness": 0.043
         },
         {
@@ -472,7 +472,7 @@
           "eigenvector": 0.32
         },
         {
-          "node": "src::renderer",
+          "node": "src::listing",
           "eigenvector": 0.16
         }
       ]

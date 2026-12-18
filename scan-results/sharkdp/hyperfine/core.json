@@ -23,9 +23,9 @@
           "src::benchmark"
         ],
         [
-          "src::benchmark",
           "src::options",
-          "src::metric"
+          "src::metric",
+          "src::benchmark"
         ]
       ],
       "cycles_count": 2
@@ -76,16 +76,16 @@
           "ce_threshold": 10
         },
         {
-          "node": "src::export",
-          "afferent_coupling": 5,
-          "efferent_coupling": 15,
+          "node": "src::quantity",
+          "afferent_coupling": 12,
+          "efferent_coupling": 2,
           "ca_threshold": 10,
           "ce_threshold": 10
         },
         {
-          "node": "src::quantity",
-          "afferent_coupling": 12,
-          "efferent_coupling": 2,
+          "node": "src::export",
+          "afferent_coupling": 5,
+          "efferent_coupling": 15,
           "ca_threshold": 10,
           "ce_threshold": 10
         }
@@ -110,57 +110,64 @@
           "ce": 1
         },
         {
-          "node": "src::timer::wall_clock_timer",
+          "node": "src::parameter::range_step",
           "instability": 1.0,
           "ca": 0,
-          "ce": 1
+          "ce": 3
         },
         {
-          "node": "src::timer::macos_counters",
+          "node": "src::main",
           "instability": 1.0,
           "ca": 0,
-          "ce": 1
+          "ce": 14
         },
         {
-          "node": "src::timer::unix_timer",
+          "node": "src::benchmark::scheduler",
           "instability": 1.0,
           "ca": 0,
-          "ce": 1
+          "ce": 7
         }
       ],
       "most_stable": [
         {
-          "node": "src::markdown",
+          "node": "unix_timer",
           "instability": 0.0,
           "ca": 1,
           "ce": 0
         },
         {
-          "node": "src::orgmode",
+          "node": "nix",
           "instability": 0.0,
           "ca": 1,
           "ce": 0
         },
         {
-          "node": "metadata",
+          "node": "progress_bar",
           "instability": 0.0,
           "ca": 1,
           "ce": 0
         },
         {
-          "node": "si",
+          "node": "report",
           "instability": 0.0,
           "ca": 1,
           "ce": 0
         },
         {
-          "node": "statistics",
+          "node": "warnings",
           "instability": 0.0,
           "ca": 1,
           "ce": 0
         }
       ],
       "violations": [
+        {
+          "from": "src::command",
+          "to": "src::parameter",
+          "from_instability": 0.333,
+          "to_instability": 0.6,
+          "issue": "Зависимость направлена к менее стабильному компоненту"
+        },
         {
           "from": "src::benchmark",
           "to": "src::parameter",
@@ -173,13 +180,6 @@
           "to": "src::benchmark",
           "from_instability": 0.25,
           "to_instability": 0.462,
-          "issue": "Зависимость направлена к менее стабильному компоненту"
-        },
-        {
-          "from": "src::command",
-          "to": "src::parameter",
-          "from_instability": 0.333,
-          "to_instability": 0.6,
           "issue": "Зависимость направлена к менее стабильному компоненту"
         }
       ],
@@ -281,13 +281,13 @@
       "description": "Компоненты без связей (возможно мертвый код)",
       "status": "WARNING",
       "orphans": [
+        "build",
         "tests::common",
-        "src::util::randomized_environment_offset",
-        "src::util::exit_code",
-        "src::util::number",
         "src::parameter::tokenize",
-        "src::export::json::metadata",
-        "build"
+        "src::util::exit_code",
+        "src::util::randomized_environment_offset",
+        "src::util::number",
+        "src::export::json::metadata"
       ],
       "orphans_count": 7
     },
@@ -298,9 +298,9 @@
       "total_sccs": 98,
       "problematic_sccs": [
         [
-          "src::benchmark",
           "src::options",
-          "src::metric"
+          "src::metric",
+          "src::benchmark"
         ]
       ],
       "problematic_count": 1

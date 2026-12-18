@@ -44,13 +44,39 @@
       "status": "PASSED",
       "most_unstable": [
         {
-          "node": "styles",
+          "node": "context_test",
+          "instability": 0.5,
+          "ca": 0,
+          "ce": 0
+        },
+        {
+          "node": "logger_121",
+          "instability": 0.5,
+          "ca": 0,
+          "ce": 0
+        },
+        {
+          "node": "text",
+          "instability": 0.5,
+          "ca": 0,
+          "ce": 0
+        },
+        {
+          "node": "json",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
         },
         {
           "node": "logger_121_test",
+          "instability": 0.5,
+          "ca": 0,
+          "ce": 0
+        }
+      ],
+      "most_stable": [
+        {
+          "node": "examples::temperature::temperature",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
@@ -62,45 +88,19 @@
           "ce": 0
         },
         {
-          "node": "text_test",
-          "instability": 0.5,
-          "ca": 0,
-          "ce": 0
-        },
-        {
           "node": "logger_test",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
-        }
-      ],
-      "most_stable": [
+        },
         {
-          "node": "examples::format::format",
+          "node": "formatter",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
         },
         {
-          "node": "examples::error::error",
-          "instability": 0.5,
-          "ca": 0,
-          "ce": 0
-        },
-        {
-          "node": "examples::options::options",
-          "instability": 0.5,
-          "ca": 0,
-          "ce": 0
-        },
-        {
-          "node": "examples::app::app",
-          "instability": 0.5,
-          "ca": 0,
-          "ce": 0
-        },
-        {
-          "node": "logger_121",
+          "node": "context",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
@@ -174,26 +174,26 @@
       "description": "Компоненты без связей (возможно мертвый код)",
       "status": "WARNING",
       "orphans": [
-        "styles",
-        "logger_121_test",
-        "logfmt",
-        "text_test",
-        "logger_test",
-        "text",
-        "logger_no121",
-        "context",
-        "logfmt_test",
         "context_test",
-        "logger",
-        "pkg_test",
+        "logger_121",
+        "text",
         "json",
-        "level",
+        "logger_121_test",
         "level_test",
-        "options",
-        "json_test",
         "pkg",
+        "level",
+        "styles",
+        "pkg_test",
+        "text_test",
+        "logger",
         "stdlog",
-        "formatter"
+        "json_test",
+        "doc",
+        "logger_no121",
+        "options",
+        "logfmt_test",
+        "options_test",
+        "stdlog_test"
       ],
       "orphans_count": 37
     },
