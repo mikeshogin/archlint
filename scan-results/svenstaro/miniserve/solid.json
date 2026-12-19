@@ -24,41 +24,41 @@
           "package": "src::main",
           "domains_count": 17,
           "domains": [
-            "src::args",
-            "listing",
-            "src::webdav_fs",
-            "consts",
-            "src::errors",
-            "config",
             "args",
+            "config",
+            "auth",
             "src::file_op",
-            "renderer",
-            "file_op"
+            "file_utils",
+            "src::errors",
+            "listing",
+            "consts",
+            "file_op",
+            "pipe"
           ]
         },
         {
           "package": "src::args",
           "domains_count": 7,
           "domains": [
-            "src::listing",
-            "RequiredAuthPassword",
-            "src::auth",
             "src::renderer",
-            "tests",
+            "auth",
             "AuthParseError",
-            "auth"
+            "RequiredAuthPassword",
+            "src::listing",
+            "src::auth",
+            "tests"
           ]
         },
         {
           "package": "src::listing",
           "domains_count": 6,
           "domains": [
-            "percent_encode_sets",
             "src::archive",
+            "src::renderer",
+            "percent_encode_sets",
             "src::errors",
-            "src::percent_encode_sets",
             "src::auth",
-            "src::renderer"
+            "src::percent_encode_sets"
           ]
         },
         {
@@ -67,18 +67,18 @@
           "domains": [
             "utils",
             "tests::fixtures",
-            "fixtures",
-            "tests::utils"
+            "tests::utils",
+            "fixtures"
           ]
         },
         {
           "package": "src::renderer",
           "domains_count": 4,
           "domains": [
-            "tests",
             "src::auth",
-            "src::listing",
-            "src::consts"
+            "tests",
+            "src::consts",
+            "src::listing"
           ]
         }
       ],

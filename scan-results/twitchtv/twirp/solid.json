@@ -24,15 +24,15 @@
           "package": "_tools::src::google.golang.org::protobuf::compiler::protogen::protogen",
           "domains_count": 24,
           "domains": [
-            "protodesc",
-            "parser",
-            "strs",
-            "protoreflect",
-            "bytes",
+            "prototext",
             "protoregistry",
+            "sort",
             "ast",
-            "strings",
-            "descriptorpb",
+            "types",
+            "strs",
+            "parser",
+            "pluginpb",
+            "filepath",
             "fmt"
           ]
         },
@@ -40,128 +40,128 @@
           "package": "internal::twirptest::service_test",
           "domains_count": 19,
           "domains": [
-            "httptest",
+            "regexp",
             "http",
-            "testing",
+            "fmt",
+            "time",
+            "descriptors",
+            "httptest",
+            "context",
             "twirp",
             "bytes",
-            "io",
-            "reflect",
-            "strings",
-            "fmt",
-            "context"
+            "io"
           ]
         },
         {
           "package": "protoc-gen-twirp::generator",
           "domains_count": 18,
           "domains": [
-            "printer",
-            "typemap",
-            "errors",
-            "strings",
-            "gen",
-            "descriptorpb",
-            "fmt",
+            "parser",
+            "token",
             "sort",
+            "pluginpb",
+            "proto",
             "gzip",
-            "parser"
+            "fmt",
+            "bufio",
+            "strconv",
+            "typemap"
           ]
         },
         {
           "package": "_tools::src::google.golang.org::protobuf::cmd::protoc-gen-go::internal_gengo::main",
           "domains_count": 17,
           "domains": [
-            "ast",
-            "utf8",
-            "unicode",
-            "genid",
-            "math",
-            "protogen",
+            "parser",
+            "protoreflect",
+            "token",
             "pluginpb",
-            "protoimpl",
-            "strings",
-            "tag"
+            "utf8",
+            "version",
+            "fmt",
+            "strconv",
+            "tag",
+            "ast"
           ]
         },
         {
           "package": "_tools::src::google.golang.org::protobuf::encoding::prototext::encode",
           "domains_count": 15,
           "domains": [
-            "utf8",
-            "genid",
-            "order",
-            "errors",
+            "protoreflect",
             "protoregistry",
-            "messageset",
-            "protowire",
+            "utf8",
+            "proto",
             "fmt",
+            "order",
             "strconv",
-            "pragma"
+            "messageset",
+            "errors",
+            "genid"
           ]
         },
         {
           "package": "_tools::src::golang.org::x::tools::go::loader::loader",
           "domains_count": 15,
           "domains": [
-            "ast",
-            "build",
-            "types",
-            "astutil",
-            "errors",
-            "filepath",
-            "strings",
-            "fmt",
+            "parser",
+            "token",
             "sort",
-            "parser"
+            "os",
+            "filepath",
+            "fmt",
+            "sync",
+            "build",
+            "ast",
+            "types"
           ]
         },
         {
           "package": "_tools::src::github.com::kisielk::errcheck::internal::errcheck::errcheck",
           "domains_count": 13,
           "domains": [
-            "ast",
-            "build",
-            "types",
-            "regexp",
-            "loader",
-            "errors",
-            "strings",
-            "fmt",
+            "token",
             "sort",
-            "bufio"
+            "os",
+            "fmt",
+            "bufio",
+            "sync",
+            "build",
+            "ast",
+            "types",
+            "regexp"
           ]
         },
         {
           "package": "_tools::src::google.golang.org::protobuf::encoding::prototext::decode",
           "domains_count": 13,
           "domains": [
-            "utf8",
-            "genid",
-            "errors",
+            "protoreflect",
             "protoregistry",
-            "messageset",
-            "set",
+            "utf8",
+            "proto",
             "fmt",
             "pragma",
-            "proto",
-            "strs"
+            "messageset",
+            "genid",
+            "flags",
+            "text"
           ]
         },
         {
           "package": "_tools::src::google.golang.org::protobuf::internal::impl::validate",
           "domains_count": 13,
           "domains": [
+            "protoreflect",
+            "protoregistry",
             "utf8",
-            "genid",
-            "reflect",
+            "fmt",
+            "messageset",
             "bits",
             "math",
+            "genid",
             "protoiface",
-            "protowire",
-            "messageset",
-            "fmt",
-            "strs"
+            "reflect"
           ]
         },
         {
@@ -169,15 +169,15 @@
           "domains_count": 13,
           "domains": [
             "descfmt",
-            "genid",
+            "protoreflect",
+            "protoregistry",
+            "defval",
             "atomic",
-            "messageset",
             "fmt",
             "pragma",
+            "messageset",
             "descopts",
-            "strs",
-            "protoreflect",
-            "defval"
+            "bytes"
           ]
         }
       ],

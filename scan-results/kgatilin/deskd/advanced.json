@@ -627,110 +627,110 @@
           "component": "tests",
           "impact_radius": 124,
           "sample_dependents": [
-            "src::app::adapters::discord",
-            "src::app::tasklog",
-            "src::app::adapters::federation::registry",
-            "src::app::doctor",
-            "src::infra::dto::instance"
+            "src::app::schedule",
+            "src::infra::diag",
+            "src::infra::bus_server",
+            "src::app::process_builder",
+            "src::app::a2a_jwt"
           ]
         },
         {
           "component": "task",
           "impact_radius": 95,
           "sample_dependents": [
-            "src::app::adapters::web::routes::metrics",
-            "src::app::doctor",
-            "src::infra::dto::instance",
-            "src::app::adapters::web::view::detail",
-            "src::app::serve"
+            "src::app::schedule",
+            "src::infra::bus_server",
+            "src::app::process_builder",
+            "src::domain::workitem",
+            "src::app"
           ]
         },
         {
           "component": "context",
           "impact_radius": 94,
           "sample_dependents": [
-            "src::app::adapters::web::routes::metrics",
-            "src::app::doctor",
-            "src::infra::dto::instance",
-            "src::app::adapters::web::view::detail",
-            "src::app::serve"
+            "src::app::schedule",
+            "src::infra::bus_server",
+            "src::app::process_builder",
+            "src::domain::workitem",
+            "src::app"
           ]
         },
         {
           "component": "agent",
           "impact_radius": 93,
           "sample_dependents": [
-            "src::app::adapters::web::routes::metrics",
-            "src::app::doctor",
-            "src::infra::dto::instance",
-            "src::app::adapters::web::view::detail",
-            "src::app::serve"
+            "src::app::schedule",
+            "src::infra::bus_server",
+            "src::app::process_builder",
+            "src::domain::workitem",
+            "src::app"
           ]
         },
         {
           "component": "message",
           "impact_radius": 92,
           "sample_dependents": [
-            "src::app::adapters::web::routes::metrics",
-            "src::app::doctor",
-            "src::infra::dto::instance",
-            "src::app::adapters::web::view::detail",
-            "src::app::serve"
+            "src::app::schedule",
+            "src::infra::bus_server",
+            "src::app::process_builder",
+            "src::domain::workitem",
+            "src::app"
           ]
         },
         {
           "component": "statemachine",
           "impact_radius": 92,
           "sample_dependents": [
-            "src::app::adapters::web::routes::metrics",
-            "src::app::doctor",
-            "src::infra::dto::instance",
-            "src::app::adapters::web::view::detail",
-            "src::app::serve"
+            "src::app::schedule",
+            "src::infra::bus_server",
+            "src::app::process_builder",
+            "src::domain::workitem",
+            "src::app"
           ]
         },
         {
           "component": "bus",
           "impact_radius": 74,
           "sample_dependents": [
-            "src::app::adapters::web::routes::metrics",
-            "src::app::doctor",
-            "src::app::adapters::web::view::detail",
-            "src::app::serve",
-            "src::app::adapters::web::data"
+            "src::app::schedule",
+            "src::infra::diag",
+            "src::app::timeout_sweep",
+            "src::app",
+            "src::app::adapters::web::routes::metrics"
           ]
         },
         {
           "component": "events",
           "impact_radius": 61,
           "sample_dependents": [
-            "src::app::agent_registry",
-            "src::app::adapters::telegram",
-            "src::config",
-            "src::infra::agent_file",
-            "src::infra::dto::instance"
+            "src::app::adapters::discord",
+            "src::app::schedule",
+            "src::infra::bus_server",
+            "src::app::process_builder",
+            "src::app::commands::dashboard"
           ]
         },
         {
           "component": "config_types",
           "impact_radius": 60,
           "sample_dependents": [
-            "src::app::agent_registry",
-            "src::app::adapters::telegram",
-            "src::config",
-            "src::infra::agent_file",
-            "src::infra::dto::instance"
+            "src::app::adapters::discord",
+            "src::app::schedule",
+            "src::infra::bus_server",
+            "src::app::process_builder",
+            "src::app::commands::dashboard"
           ]
         },
         {
           "component": "workitem",
           "impact_radius": 60,
           "sample_dependents": [
-            "src::app::agent_registry",
-            "src::app::adapters::telegram",
-            "src::config",
-            "src::infra::agent_file",
-            "src::infra::dto::instance"
+            "src::app::adapters::discord",
+            "src::app::schedule",
+            "src::infra::bus_server",
+            "src::app::process_builder",
+            "src::app::commands::dashboard"
           ]
         }
       ],
