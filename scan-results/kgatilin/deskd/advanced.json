@@ -627,110 +627,110 @@
           "component": "tests",
           "impact_radius": 124,
           "sample_dependents": [
-            "src::app::adapters::telegram::attachments",
-            "src::infra::task_store",
-            "src::app::adapters::web::routes::cost_feed",
-            "src::app::adapters::web::templates",
-            "src::infra::context_store"
+            "src::app::agent_provisioning",
+            "src::app::adapters::federation::routing",
+            "src::domain::events",
+            "src::app::tmux_launcher",
+            "src::app::adapters::telegram::attachments"
           ]
         },
         {
           "component": "task",
           "impact_radius": 95,
           "sample_dependents": [
-            "src::infra::task_store",
-            "src::app::adapters::web::routes::cost_feed",
+            "src::app::context",
+            "src::app::adapters::web::routes::github_webhook",
+            "src::app::adapters::web::routes::agent_task",
             "src::infra::context_store",
-            "src::app::adapters::web::routes::agent_detail",
-            "src::app::serve"
+            "src::app::adapters::web::routes::agent_log"
           ]
         },
         {
           "component": "context",
           "impact_radius": 94,
           "sample_dependents": [
-            "src::infra::task_store",
-            "src::app::adapters::web::routes::cost_feed",
+            "src::app::context",
+            "src::app::adapters::web::routes::github_webhook",
+            "src::app::adapters::web::routes::agent_task",
             "src::infra::context_store",
-            "src::app::adapters::web::routes::agent_detail",
-            "src::app::serve"
+            "src::app::adapters::web::routes::agent_log"
           ]
         },
         {
           "component": "agent",
           "impact_radius": 93,
           "sample_dependents": [
-            "src::infra::task_store",
-            "src::app::adapters::web::routes::cost_feed",
+            "src::app::context",
+            "src::app::adapters::web::routes::github_webhook",
+            "src::app::adapters::web::routes::agent_task",
             "src::infra::context_store",
-            "src::app::adapters::web::routes::agent_detail",
-            "src::app::serve"
+            "src::app::adapters::web::routes::agent_log"
           ]
         },
         {
           "component": "message",
           "impact_radius": 92,
           "sample_dependents": [
-            "src::infra::task_store",
-            "src::app::adapters::web::routes::cost_feed",
+            "src::app::context",
+            "src::app::adapters::web::routes::github_webhook",
+            "src::app::adapters::web::routes::agent_task",
             "src::infra::context_store",
-            "src::app::adapters::web::routes::agent_detail",
-            "src::app::serve"
+            "src::app::adapters::web::routes::agent_log"
           ]
         },
         {
           "component": "statemachine",
           "impact_radius": 92,
           "sample_dependents": [
-            "src::infra::task_store",
-            "src::app::adapters::web::routes::cost_feed",
+            "src::app::context",
+            "src::app::adapters::web::routes::github_webhook",
+            "src::app::adapters::web::routes::agent_task",
             "src::infra::context_store",
-            "src::app::adapters::web::routes::agent_detail",
-            "src::app::serve"
+            "src::app::adapters::web::routes::agent_log"
           ]
         },
         {
           "component": "bus",
           "impact_radius": 74,
           "sample_dependents": [
-            "src::app::adapters::web::routes::cost_feed",
+            "src::app::context",
             "src::infra::context_store",
-            "src::app::adapters::web::routes::agent_detail",
-            "src::app::serve",
-            "src::app::adapters::web::data"
+            "src::app::adapters::web::routes::agent_log",
+            "src::app::adapters::web::routes::agent_task",
+            "src::ports"
           ]
         },
         {
           "component": "events",
           "impact_radius": 61,
           "sample_dependents": [
-            "src::infra::task_store",
-            "src::app::adapters::web::routes::cost_feed",
-            "src::app::a2a",
-            "src::app::adapters::web::data_cost",
-            "src::app::adapters::discord"
+            "src::infra::dto::bus",
+            "src::app::worker",
+            "src::app::mcp_service",
+            "src::infra::bus_server",
+            "src::app::adapters::telegram"
           ]
         },
         {
           "component": "config_types",
           "impact_radius": 60,
           "sample_dependents": [
-            "src::infra::task_store",
-            "src::app::adapters::web::routes::cost_feed",
-            "src::app::a2a",
-            "src::app::adapters::web::data_cost",
-            "src::app::adapters::discord"
+            "src::infra::dto::bus",
+            "src::app::worker",
+            "src::app::mcp_service",
+            "src::infra::bus_server",
+            "src::app::adapters::telegram"
           ]
         },
         {
           "component": "workitem",
           "impact_radius": 60,
           "sample_dependents": [
-            "src::infra::task_store",
-            "src::app::adapters::web::routes::cost_feed",
-            "src::app::a2a",
-            "src::app::adapters::web::data_cost",
-            "src::app::adapters::discord"
+            "src::infra::dto::bus",
+            "src::app::worker",
+            "src::app::mcp_service",
+            "src::infra::bus_server",
+            "src::app::adapters::telegram"
           ]
         }
       ],
