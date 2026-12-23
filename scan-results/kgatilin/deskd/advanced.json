@@ -41,7 +41,7 @@
       "status": "PASSED",
       "modularity": 0.578,
       "threshold": 0.3,
-      "communities_count": 30
+      "communities_count": 29
     },
     {
       "name": "abstractness",
@@ -106,7 +106,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "config",
+          "package": "bus_wire",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -115,7 +115,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "context",
+          "package": "executor",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -124,7 +124,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "instance",
+          "package": "store",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -133,7 +133,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "task",
+          "package": "src::events",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -142,7 +142,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::__diag_details",
+          "package": "cursors",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -153,11 +153,31 @@
       ],
       "violations": [
         {
-          "package": "src::infra",
-          "abstractness": 0.0,
-          "instability": 0.407,
-          "distance": 0.593,
-          "nodes_count": 1
+          "package": "src::ports::bus_wire",
+          "abstractness": 1.0,
+          "instability": 1.0,
+          "distance": 1.0,
+          "nodes_count": 1,
+          "zone": "uselessness",
+          "issue": "Зона бесполезности: абстрактный и нестабильный"
+        },
+        {
+          "package": "src::ports::store",
+          "abstractness": 1.0,
+          "instability": 1.0,
+          "distance": 1.0,
+          "nodes_count": 1,
+          "zone": "uselessness",
+          "issue": "Зона бесполезности: абстрактный и нестабильный"
+        },
+        {
+          "package": "src::ports::bus",
+          "abstractness": 1.0,
+          "instability": 1.0,
+          "distance": 1.0,
+          "nodes_count": 1,
+          "zone": "uselessness",
+          "issue": "Зона бесполезности: абстрактный и нестабильный"
         },
         {
           "package": "src::app",
@@ -174,22 +194,6 @@
           "nodes_count": 1,
           "zone": "pain",
           "issue": "Зона боли: конкретный и стабильный"
-        },
-        {
-          "package": "src::domain",
-          "abstractness": 0.0,
-          "instability": 0.211,
-          "distance": 0.789,
-          "nodes_count": 1
-        },
-        {
-          "package": "src::ports::bus_wire",
-          "abstractness": 1.0,
-          "instability": 1.0,
-          "distance": 1.0,
-          "nodes_count": 1,
-          "zone": "uselessness",
-          "issue": "Зона бесполезности: абстрактный и нестабильный"
         }
       ],
       "violations_count": 177
@@ -202,43 +206,43 @@
       "threshold": 0.1,
       "low_clustering_nodes": [
         {
-          "node": "src::main",
+          "node": "src::ports",
           "coefficient": 0.0
         },
         {
-          "node": "src::infra::context_store",
+          "node": "src::app::transcript_extractor::patterns",
           "coefficient": 0.0
         },
         {
-          "node": "src::infra::dto::instance",
+          "node": "src::app::transcript_extractor",
           "coefficient": 0.0
         },
         {
-          "node": "src::infra::dto::config",
+          "node": "src::app::transcript_extractor::event_store",
           "coefficient": 0.0
         },
         {
-          "node": "src::infra::dto::task",
+          "node": "src::app::transcript_extractor::parser",
           "coefficient": 0.0
         },
         {
-          "node": "src::infra::dto",
+          "node": "src::app::agent_process",
           "coefficient": 0.0
         },
         {
-          "node": "src::infra::dto::bus",
+          "node": "src::app::adapters::federation::peer",
           "coefficient": 0.0
         },
         {
-          "node": "src::infra::unix_bus",
+          "node": "src::app::adapters::federation::hub",
           "coefficient": 0.0
         },
         {
-          "node": "src::infra::diag",
+          "node": "src::app::adapters::federation",
           "coefficient": 0.0
         },
         {
-          "node": "src::infra::bus_server",
+          "node": "src::app::adapters::federation::routing",
           "coefficient": 0.0
         }
       ],
@@ -260,25 +264,25 @@
       "status": "WARNING",
       "articulation_points": [
         "deskd",
+        "tests",
+        "src::app::transcript_extractor::parser",
+        "src::app::transcript_extractor",
         "src::domain",
-        "src::infra",
-        "src::app::adapters::web::state",
-        "src::app::adapters::web::router",
-        "src::app::adapters::web::routes::github_webhook",
-        "src::app::adapters::web",
-        "src::app::adapters::web::routes",
-        "src::app::adapters::web::view",
-        "src::app::commands",
-        "src::app::adapters::web::auth",
-        "session",
         "src::lib",
         "config",
         "src::infra::dto",
-        "src::app::adapters",
-        "src::config",
-        "src::app::adapters::telegram",
+        "src::app::adapters::web::view",
+        "src::app::adapters::web::routes",
+        "src::app::adapters::web",
         "src::app::agent",
-        "src::app::agent_process"
+        "src::app::agent_process",
+        "src::app::process_builder",
+        "src::app::adapters::web::state",
+        "src::app::adapters::web::router",
+        "src::app::adapters::web::routes::github_webhook",
+        "src::config",
+        "src::app::adapters",
+        "src::app::adapters::telegram"
       ],
       "count": 38,
       "recommendation": "Уменьшить зависимость от критических узлов"
@@ -293,55 +297,7 @@
           "to": "deskd"
         },
         {
-          "from": "tests::systemd_unit_persistent",
-          "to": "deskd"
-        },
-        {
-          "from": "tests::reload_hot",
-          "to": "deskd"
-        },
-        {
-          "from": "tests::a2a_cross_instance",
-          "to": "deskd"
-        },
-        {
-          "from": "tests::message_bus_trait",
-          "to": "deskd"
-        },
-        {
-          "from": "tests::web_dashboard",
-          "to": "deskd"
-        },
-        {
-          "from": "tests::web_agent_detail",
-          "to": "deskd"
-        },
-        {
-          "from": "tests::web_adapter",
-          "to": "deskd"
-        },
-        {
-          "from": "tests::add_persistent_agent_lifecycle",
-          "to": "deskd"
-        },
-        {
-          "from": "tests::web_panel",
-          "to": "deskd"
-        },
-        {
           "from": "tests::recurring_reminders",
-          "to": "deskd"
-        },
-        {
-          "from": "tests::federation_forward",
-          "to": "deskd"
-        },
-        {
-          "from": "tests::workflow_transitions",
-          "to": "deskd"
-        },
-        {
-          "from": "tests::federation_smoke",
           "to": "deskd"
         },
         {
@@ -349,24 +305,72 @@
           "to": "deskd"
         },
         {
+          "from": "tests::message_bus_trait",
+          "to": "deskd"
+        },
+        {
+          "from": "tests::systemd_unit_persistent",
+          "to": "deskd"
+        },
+        {
+          "from": "tests::federation_smoke",
+          "to": "deskd"
+        },
+        {
+          "from": "tests::a2a_cross_instance",
+          "to": "deskd"
+        },
+        {
+          "from": "tests::add_persistent_agent_lifecycle",
+          "to": "deskd"
+        },
+        {
+          "from": "tests::federation_forward",
+          "to": "deskd"
+        },
+        {
+          "from": "tests::web_adapter",
+          "to": "deskd"
+        },
+        {
           "from": "tests::bus_integration",
           "to": "deskd"
         },
         {
-          "from": "src::main",
+          "from": "tests::web_panel",
           "to": "deskd"
         },
         {
-          "from": "src::main",
-          "to": "tests"
+          "from": "tests::web_dashboard",
+          "to": "deskd"
         },
         {
-          "from": "src::infra::dto::context",
+          "from": "tests::workflow_transitions",
+          "to": "deskd"
+        },
+        {
+          "from": "tests::web_agent_detail",
+          "to": "deskd"
+        },
+        {
+          "from": "tests::reload_hot",
+          "to": "deskd"
+        },
+        {
+          "from": "src::ports::bus_wire",
           "to": "src::domain"
         },
         {
-          "from": "src::infra::dto",
-          "to": "config"
+          "from": "src::ports::store",
+          "to": "src::domain"
+        },
+        {
+          "from": "src::ports::bus",
+          "to": "src::domain"
+        },
+        {
+          "from": "src::ports",
+          "to": "bus_wire"
         }
       ],
       "count": 220
@@ -627,66 +631,66 @@
           "component": "tests",
           "impact_radius": 124,
           "sample_dependents": [
-            "src::app::agent_provisioning",
-            "src::app::adapters::federation::routing",
-            "src::domain::events",
-            "src::app::tmux_launcher",
-            "src::app::adapters::telegram::attachments"
+            "src::app::agent_registry",
+            "src::app::transcript_extractor::patterns",
+            "src::app::context",
+            "src::app::mcp_tools",
+            "src::app::scope"
           ]
         },
         {
           "component": "task",
           "impact_radius": 95,
           "sample_dependents": [
+            "src::app::agent_registry",
             "src::app::context",
-            "src::app::adapters::web::routes::github_webhook",
-            "src::app::adapters::web::routes::agent_task",
-            "src::infra::context_store",
-            "src::app::adapters::web::routes::agent_log"
+            "src::app::mcp_tools",
+            "src::app::worker",
+            "src::app::commands::sm"
           ]
         },
         {
           "component": "context",
           "impact_radius": 94,
           "sample_dependents": [
+            "src::app::agent_registry",
             "src::app::context",
-            "src::app::adapters::web::routes::github_webhook",
-            "src::app::adapters::web::routes::agent_task",
-            "src::infra::context_store",
-            "src::app::adapters::web::routes::agent_log"
+            "src::app::mcp_tools",
+            "src::app::worker",
+            "src::app::commands::sm"
           ]
         },
         {
           "component": "agent",
           "impact_radius": 93,
           "sample_dependents": [
+            "src::app::agent_registry",
             "src::app::context",
-            "src::app::adapters::web::routes::github_webhook",
-            "src::app::adapters::web::routes::agent_task",
-            "src::infra::context_store",
-            "src::app::adapters::web::routes::agent_log"
+            "src::app::mcp_tools",
+            "src::app::worker",
+            "src::app::commands::sm"
           ]
         },
         {
           "component": "message",
           "impact_radius": 92,
           "sample_dependents": [
+            "src::app::agent_registry",
             "src::app::context",
-            "src::app::adapters::web::routes::github_webhook",
-            "src::app::adapters::web::routes::agent_task",
-            "src::infra::context_store",
-            "src::app::adapters::web::routes::agent_log"
+            "src::app::mcp_tools",
+            "src::app::worker",
+            "src::app::commands::sm"
           ]
         },
         {
           "component": "statemachine",
           "impact_radius": 92,
           "sample_dependents": [
+            "src::app::agent_registry",
             "src::app::context",
-            "src::app::adapters::web::routes::github_webhook",
-            "src::app::adapters::web::routes::agent_task",
-            "src::infra::context_store",
-            "src::app::adapters::web::routes::agent_log"
+            "src::app::mcp_tools",
+            "src::app::worker",
+            "src::app::commands::sm"
           ]
         },
         {
@@ -694,43 +698,43 @@
           "impact_radius": 74,
           "sample_dependents": [
             "src::app::context",
-            "src::infra::context_store",
-            "src::app::adapters::web::routes::agent_log",
-            "src::app::adapters::web::routes::agent_task",
-            "src::ports"
+            "src::app::mcp_tools",
+            "src::app::worker",
+            "src::app::commands::sm",
+            "src::infra::memory_bus"
           ]
         },
         {
           "component": "events",
           "impact_radius": 61,
           "sample_dependents": [
-            "src::infra::dto::bus",
-            "src::app::worker",
-            "src::app::mcp_service",
-            "src::infra::bus_server",
-            "src::app::adapters::telegram"
+            "src::app::agent_registry",
+            "src::app::context",
+            "src::app::mcp_tools",
+            "src::app::bus_api",
+            "src::app::worker"
           ]
         },
         {
           "component": "config_types",
           "impact_radius": 60,
           "sample_dependents": [
-            "src::infra::dto::bus",
-            "src::app::worker",
-            "src::app::mcp_service",
-            "src::infra::bus_server",
-            "src::app::adapters::telegram"
+            "src::app::agent_registry",
+            "src::app::context",
+            "src::app::mcp_tools",
+            "src::app::bus_api",
+            "src::app::worker"
           ]
         },
         {
           "component": "workitem",
           "impact_radius": 60,
           "sample_dependents": [
-            "src::infra::dto::bus",
-            "src::app::worker",
-            "src::app::mcp_service",
-            "src::infra::bus_server",
-            "src::app::adapters::telegram"
+            "src::app::agent_registry",
+            "src::app::context",
+            "src::app::mcp_tools",
+            "src::app::bus_api",
+            "src::app::worker"
           ]
         }
       ],

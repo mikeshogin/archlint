@@ -20,8 +20,8 @@
       "status": "FAILED",
       "cycles": [
         [
-          "src::request_items",
-          "src::cli"
+          "src::cli",
+          "src::request_items"
         ]
       ],
       "cycles_count": 1
@@ -70,19 +70,19 @@
       "status": "ERROR",
       "most_unstable": [
         {
-          "node": "tests::cases::xml",
+          "node": "tests::cli",
           "instability": 1.0,
           "ca": 0,
-          "ce": 1
+          "ce": 3
         },
         {
-          "node": "tests::cases::unix_socket",
+          "node": "tests::cases",
           "instability": 1.0,
           "ca": 0,
-          "ce": 1
+          "ce": 6
         },
         {
-          "node": "tests::cases::compress_request_body",
+          "node": "tests::cases::download",
           "instability": 1.0,
           "ca": 0,
           "ce": 1
@@ -94,13 +94,25 @@
           "ce": 1
         },
         {
-          "node": "tests::cases",
+          "node": "tests::cases::unix_socket",
           "instability": 1.0,
           "ca": 0,
-          "ce": 6
+          "ce": 1
         }
       ],
       "most_stable": [
+        {
+          "node": "utils",
+          "instability": 0.0,
+          "ca": 1,
+          "ce": 0
+        },
+        {
+          "node": "network_interface",
+          "instability": 0.0,
+          "ca": 1,
+          "ce": 0
+        },
         {
           "node": "util",
           "instability": 0.0,
@@ -115,18 +127,6 @@
         },
         {
           "node": "palette",
-          "instability": 0.0,
-          "ca": 1,
-          "ce": 0
-        },
-        {
-          "node": "imp",
-          "instability": 0.0,
-          "ca": 1,
-          "ce": 0
-        },
-        {
-          "node": "RequestItem",
           "instability": 0.0,
           "ca": 1,
           "ce": 0
@@ -234,10 +234,10 @@
       "description": "Компоненты без связей (возможно мертвый код)",
       "status": "WARNING",
       "orphans": [
-        "build",
         "tests::cases::auth_message_signature",
         "tests::server",
-        "src::error_reporting"
+        "src::error_reporting",
+        "build"
       ],
       "orphans_count": 4
     },
@@ -248,8 +248,8 @@
       "total_sccs": 70,
       "problematic_sccs": [
         [
-          "src::request_items",
-          "src::cli"
+          "src::cli",
+          "src::request_items"
         ]
       ],
       "problematic_count": 1
