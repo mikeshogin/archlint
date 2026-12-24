@@ -70,19 +70,19 @@
       "status": "ERROR",
       "most_unstable": [
         {
-          "node": "tests::cli",
+          "node": "tests::cases::xml",
           "instability": 1.0,
           "ca": 0,
-          "ce": 3
+          "ce": 1
         },
         {
-          "node": "tests::cases",
+          "node": "tests::cases::unix_socket",
           "instability": 1.0,
           "ca": 0,
-          "ce": 6
+          "ce": 1
         },
         {
-          "node": "tests::cases::download",
+          "node": "tests::cases::compress_request_body",
           "instability": 1.0,
           "ca": 0,
           "ce": 1
@@ -94,25 +94,13 @@
           "ce": 1
         },
         {
-          "node": "tests::cases::unix_socket",
+          "node": "tests::cases",
           "instability": 1.0,
           "ca": 0,
-          "ce": 1
+          "ce": 6
         }
       ],
       "most_stable": [
-        {
-          "node": "utils",
-          "instability": 0.0,
-          "ca": 1,
-          "ce": 0
-        },
-        {
-          "node": "network_interface",
-          "instability": 0.0,
-          "ca": 1,
-          "ce": 0
-        },
         {
           "node": "util",
           "instability": 0.0,
@@ -127,6 +115,18 @@
         },
         {
           "node": "palette",
+          "instability": 0.0,
+          "ca": 1,
+          "ce": 0
+        },
+        {
+          "node": "imp",
+          "instability": 0.0,
+          "ca": 1,
+          "ce": 0
+        },
+        {
+          "node": "RequestItem",
           "instability": 0.0,
           "ca": 1,
           "ce": 0
@@ -234,10 +234,10 @@
       "description": "Компоненты без связей (возможно мертвый код)",
       "status": "WARNING",
       "orphans": [
+        "build",
         "tests::cases::auth_message_signature",
         "tests::server",
-        "src::error_reporting",
-        "build"
+        "src::error_reporting"
       ],
       "orphans_count": 4
     },

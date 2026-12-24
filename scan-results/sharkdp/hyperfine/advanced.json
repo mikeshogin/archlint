@@ -73,15 +73,6 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::output::report",
-          "abstractness": 1.0,
-          "instability": 1.0,
-          "distance": 1.0,
-          "nodes_count": 1,
-          "zone": "uselessness",
-          "issue": "Зона бесполезности: абстрактный и нестабильный"
-        },
-        {
           "package": "src::export::asciidoc",
           "abstractness": 1.0,
           "instability": 1.0,
@@ -91,7 +82,7 @@
           "issue": "Зона бесполезности: абстрактный и нестабильный"
         },
         {
-          "package": "src::export::orgmode",
+          "package": "src::export::json",
           "abstractness": 1.0,
           "instability": 1.0,
           "distance": 1.0,
@@ -109,7 +100,7 @@
           "issue": "Зона бесполезности: абстрактный и нестабильный"
         },
         {
-          "package": "src::export::json",
+          "package": "src::export::orgmode",
           "abstractness": 1.0,
           "instability": 1.0,
           "distance": 1.0,
@@ -136,6 +127,15 @@
           "issue": "Зона бесполезности: абстрактный и нестабильный"
         },
         {
+          "package": "src::output::report",
+          "abstractness": 1.0,
+          "instability": 1.0,
+          "distance": 1.0,
+          "nodes_count": 1,
+          "zone": "uselessness",
+          "issue": "Зона бесполезности: абстрактный и нестабильный"
+        },
+        {
           "package": "common",
           "abstractness": 0.0,
           "instability": 0.0,
@@ -147,6 +147,27 @@
       ],
       "violations": [
         {
+          "package": "src::util",
+          "abstractness": 0.0,
+          "instability": 0.429,
+          "distance": 0.571,
+          "nodes_count": 1
+        },
+        {
+          "package": "src::command",
+          "abstractness": 0.0,
+          "instability": 0.333,
+          "distance": 0.667,
+          "nodes_count": 1
+        },
+        {
+          "package": "src::benchmark",
+          "abstractness": 0.0,
+          "instability": 0.462,
+          "distance": 0.538,
+          "nodes_count": 1
+        },
+        {
           "package": "src::cli",
           "abstractness": 0.0,
           "instability": 0.0,
@@ -156,36 +177,13 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::error",
+          "package": "src::quantity",
           "abstractness": 0.0,
-          "instability": 0.0,
-          "distance": 1.0,
+          "instability": 0.143,
+          "distance": 0.857,
           "nodes_count": 1,
           "zone": "pain",
           "issue": "Зона боли: конкретный и стабильный"
-        },
-        {
-          "package": "src::output",
-          "abstractness": 0.0,
-          "instability": 0.429,
-          "distance": 0.571,
-          "nodes_count": 1
-        },
-        {
-          "package": "src::output::report",
-          "abstractness": 1.0,
-          "instability": 1.0,
-          "distance": 1.0,
-          "nodes_count": 1,
-          "zone": "uselessness",
-          "issue": "Зона бесполезности: абстрактный и нестабильный"
-        },
-        {
-          "package": "src::outlier_detection",
-          "abstractness": 0.0,
-          "instability": 0.333,
-          "distance": 0.667,
-          "nodes_count": 1
         }
       ],
       "violations_count": 68
@@ -198,15 +196,7 @@
       "threshold": 0.1,
       "low_clustering_nodes": [
         {
-          "node": "src::error",
-          "coefficient": 0.0
-        },
-        {
-          "node": "src::timer",
-          "coefficient": 0.028
-        },
-        {
-          "node": "src::timer::windows_timer",
+          "node": "src::parameter::range_step",
           "coefficient": 0.0
         },
         {
@@ -214,15 +204,19 @@
           "coefficient": 0.0
         },
         {
-          "node": "src::benchmark",
-          "coefficient": 0.087
+          "node": "src::util",
+          "coefficient": 0.0
         },
         {
           "node": "src::benchmark::scheduler",
           "coefficient": 0.095
         },
         {
-          "node": "src::parameter::range_step",
+          "node": "src::benchmark",
+          "coefficient": 0.087
+        },
+        {
+          "node": "src::error",
           "coefficient": 0.0
         },
         {
@@ -230,12 +224,16 @@
           "coefficient": 0.0
         },
         {
+          "node": "src::export::markdown",
+          "coefficient": 0.0
+        },
+        {
           "node": "src::export::orgmode",
           "coefficient": 0.0
         },
         {
-          "node": "src::export::markdown",
-          "coefficient": 0.0
+          "node": "src::export",
+          "coefficient": 0.026
         }
       ],
       "low_clustering_count": 17
@@ -255,18 +253,18 @@
       "status": "WARNING",
       "articulation_points": [
         "common",
-        "src::output",
+        "src::benchmark::scheduler",
+        "src::util",
         "src::quantity",
+        "src::export::json",
+        "src::export",
+        "tests",
+        "src::output",
         "src::timer",
         "src::timer::windows_timer",
-        "src::options",
-        "src::benchmark::scheduler",
-        "src::export",
-        "src::export::json",
-        "src::util",
         "src::parameter",
         "src::benchmark",
-        "tests",
+        "src::options",
         "src::main"
       ],
       "count": 14,
@@ -278,76 +276,20 @@
       "status": "INFO",
       "bridges": [
         {
-          "from": "tests::execution_order_tests",
-          "to": "common"
-        },
-        {
           "from": "tests::integration_tests",
           "to": "common"
         },
         {
-          "from": "src::shell_syntax",
-          "to": "tests"
+          "from": "tests::execution_order_tests",
+          "to": "common"
         },
         {
-          "from": "src::output",
-          "to": "progress_bar"
+          "from": "src::parameter",
+          "to": "range_step"
         },
         {
-          "from": "src::output",
-          "to": "report"
-        },
-        {
-          "from": "src::output",
-          "to": "warnings"
-        },
-        {
-          "from": "src::output::progress_bar",
-          "to": "src::options"
-        },
-        {
-          "from": "src::timer::wall_clock_timer",
-          "to": "src::quantity"
-        },
-        {
-          "from": "src::timer::linux_counters",
-          "to": "src::benchmark"
-        },
-        {
-          "from": "src::timer::unix_timer",
-          "to": "src::quantity"
-        },
-        {
-          "from": "src::timer",
-          "to": "wall_clock_timer"
-        },
-        {
-          "from": "src::timer",
-          "to": "linux_counters"
-        },
-        {
-          "from": "src::timer",
-          "to": "macos_counters"
-        },
-        {
-          "from": "src::timer",
-          "to": "windows_timer"
-        },
-        {
-          "from": "src::timer",
-          "to": "unix_timer"
-        },
-        {
-          "from": "src::timer",
-          "to": "nix"
-        },
-        {
-          "from": "src::timer::macos_counters",
-          "to": "src::benchmark"
-        },
-        {
-          "from": "src::timer::windows_timer",
-          "to": "once_cell"
+          "from": "src::parameter",
+          "to": "tokenize"
         },
         {
           "from": "src::main",
@@ -356,6 +298,62 @@
         {
           "from": "src::main",
           "to": "cli"
+        },
+        {
+          "from": "src::main",
+          "to": "command"
+        },
+        {
+          "from": "src::main",
+          "to": "error"
+        },
+        {
+          "from": "src::main",
+          "to": "export"
+        },
+        {
+          "from": "src::main",
+          "to": "options"
+        },
+        {
+          "from": "src::main",
+          "to": "metric"
+        },
+        {
+          "from": "src::main",
+          "to": "outlier_detection"
+        },
+        {
+          "from": "src::main",
+          "to": "output"
+        },
+        {
+          "from": "src::main",
+          "to": "parameter"
+        },
+        {
+          "from": "src::main",
+          "to": "quantity"
+        },
+        {
+          "from": "src::main",
+          "to": "shell_syntax"
+        },
+        {
+          "from": "src::main",
+          "to": "timer"
+        },
+        {
+          "from": "src::main",
+          "to": "util"
+        },
+        {
+          "from": "src::util",
+          "to": "exit_code"
+        },
+        {
+          "from": "src::util",
+          "to": "number"
         }
       ],
       "count": 59
@@ -398,11 +396,11 @@
           "closeness": 0.11
         },
         {
-          "node": "src::output",
+          "node": "src::command",
           "closeness": 0.106
         },
         {
-          "node": "src::command",
+          "node": "src::output",
           "closeness": 0.106
         },
         {
@@ -598,110 +596,110 @@
           "component": "si",
           "impact_radius": 26,
           "sample_dependents": [
-            "src::export::json",
-            "src::options",
-            "src::timer::wall_clock_timer",
+            "src::benchmark::benchmark_result",
             "src::export::csv",
-            "src::benchmark::executor"
+            "src::timer::windows_timer",
+            "src::timer::unix_timer",
+            "src::export::tests"
           ]
         },
         {
           "component": "statistics",
           "impact_radius": 26,
           "sample_dependents": [
-            "src::export::json",
-            "src::options",
-            "src::timer::wall_clock_timer",
+            "src::benchmark::benchmark_result",
             "src::export::csv",
-            "src::benchmark::executor"
+            "src::timer::windows_timer",
+            "src::timer::unix_timer",
+            "src::export::tests"
           ]
         },
         {
           "component": "src::quantity",
           "impact_radius": 25,
           "sample_dependents": [
-            "src::export::json",
-            "src::options",
-            "src::timer::wall_clock_timer",
+            "src::benchmark::benchmark_result",
             "src::export::csv",
-            "src::benchmark::executor"
+            "src::timer::windows_timer",
+            "src::timer::unix_timer",
+            "src::export::tests"
           ]
         },
         {
           "component": "exit_code",
           "impact_radius": 25,
           "sample_dependents": [
-            "src::export::json",
-            "src::options",
+            "src::command",
+            "src::benchmark::benchmark_result",
             "src::export::csv",
-            "src::benchmark::executor",
-            "src::benchmark"
+            "src::export::tests",
+            "src::util"
           ]
         },
         {
           "component": "number",
           "impact_radius": 25,
           "sample_dependents": [
-            "src::export::json",
-            "src::options",
+            "src::command",
+            "src::benchmark::benchmark_result",
             "src::export::csv",
-            "src::benchmark::executor",
-            "src::benchmark"
+            "src::export::tests",
+            "src::util"
           ]
         },
         {
           "component": "randomized_environment_offset",
           "impact_radius": 25,
           "sample_dependents": [
-            "src::export::json",
-            "src::options",
+            "src::command",
+            "src::benchmark::benchmark_result",
             "src::export::csv",
-            "src::benchmark::executor",
-            "src::benchmark"
+            "src::export::tests",
+            "src::util"
           ]
         },
         {
           "component": "src::util",
           "impact_radius": 24,
           "sample_dependents": [
-            "src::export::json",
-            "src::options",
+            "src::command",
+            "src::benchmark::benchmark_result",
             "src::export::csv",
-            "src::benchmark::executor",
-            "src::benchmark"
+            "src::export::tests",
+            "src::metric"
           ]
         },
         {
           "component": "tests",
           "impact_radius": 24,
           "sample_dependents": [
-            "src::export::json",
-            "src::options",
+            "src::shell_syntax",
+            "src::benchmark::benchmark_result",
             "src::export::csv",
-            "src::quantity::statistics",
-            "src::benchmark::executor"
+            "src::export::tests",
+            "src::metric"
           ]
         },
         {
           "component": "range_step",
           "impact_radius": 23,
           "sample_dependents": [
-            "src::export::json",
-            "src::options",
+            "src::command",
+            "src::benchmark::benchmark_result",
             "src::export::csv",
-            "src::benchmark::executor",
-            "src::benchmark"
+            "src::export::tests",
+            "src::metric"
           ]
         },
         {
           "component": "tokenize",
           "impact_radius": 23,
           "sample_dependents": [
-            "src::export::json",
-            "src::options",
+            "src::command",
+            "src::benchmark::benchmark_result",
             "src::export::csv",
-            "src::benchmark::executor",
-            "src::benchmark"
+            "src::export::tests",
+            "src::metric"
           ]
         }
       ],

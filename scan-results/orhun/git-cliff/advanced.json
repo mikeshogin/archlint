@@ -34,9 +34,9 @@
       "name": "modularity",
       "description": "Модульность графа должна быть >= 0.3",
       "status": "PASSED",
-      "modularity": 0.519,
+      "modularity": 0.515,
       "threshold": 0.3,
-      "communities_count": 7
+      "communities_count": 8
     },
     {
       "name": "abstractness",
@@ -74,51 +74,6 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "git_cliff_core",
-          "abstractness": 0.0,
-          "instability": 0.0,
-          "distance": 1.0,
-          "nodes_count": 1,
-          "zone": "pain",
-          "issue": "Зона боли: конкретный и стабильный"
-        },
-        {
-          "package": "args",
-          "abstractness": 0.0,
-          "instability": 0.0,
-          "distance": 1.0,
-          "nodes_count": 1,
-          "zone": "pain",
-          "issue": "Зона боли: конкретный и стабильный"
-        },
-        {
-          "package": "config_path",
-          "abstractness": 0.0,
-          "instability": 0.0,
-          "distance": 1.0,
-          "nodes_count": 1,
-          "zone": "pain",
-          "issue": "Зона боли: конкретный и стабильный"
-        },
-        {
-          "package": "file",
-          "abstractness": 0.0,
-          "instability": 0.0,
-          "distance": 1.0,
-          "nodes_count": 1,
-          "zone": "pain",
-          "issue": "Зона боли: конкретный и стабильный"
-        },
-        {
-          "package": "logger",
-          "abstractness": 0.0,
-          "instability": 0.0,
-          "distance": 1.0,
-          "nodes_count": 1,
-          "zone": "pain",
-          "issue": "Зона боли: конкретный и стабильный"
-        },
-        {
           "package": "clap",
           "abstractness": 0.0,
           "instability": 0.0,
@@ -128,7 +83,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "glob",
+          "package": "criterion",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -137,7 +92,52 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "update_informer",
+          "package": "git_cliff",
+          "abstractness": 0.0,
+          "instability": 0.0,
+          "distance": 1.0,
+          "nodes_count": 1,
+          "zone": "pain",
+          "issue": "Зона боли: конкретный и стабильный"
+        },
+        {
+          "package": "git_cliff_core",
+          "abstractness": 0.0,
+          "instability": 0.0,
+          "distance": 1.0,
+          "nodes_count": 1,
+          "zone": "pain",
+          "issue": "Зона боли: конкретный и стабильный"
+        },
+        {
+          "package": "profiler",
+          "abstractness": 0.0,
+          "instability": 0.0,
+          "distance": 1.0,
+          "nodes_count": 1,
+          "zone": "pain",
+          "issue": "Зона боли: конкретный и стабильный"
+        },
+        {
+          "package": "pretty_assertions",
+          "abstractness": 0.0,
+          "instability": 0.0,
+          "distance": 1.0,
+          "nodes_count": 1,
+          "zone": "pain",
+          "issue": "Зона боли: конкретный и стабильный"
+        },
+        {
+          "package": "indicatif",
+          "abstractness": 0.0,
+          "instability": 0.0,
+          "distance": 1.0,
+          "nodes_count": 1,
+          "zone": "pain",
+          "issue": "Зона боли: конкретный и стабильный"
+        },
+        {
+          "package": "owo_colors",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -166,7 +166,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "git_cliff_core",
+          "package": "clap",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -175,7 +175,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "args",
+          "package": "criterion",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -184,7 +184,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "config_path",
+          "package": "git_cliff",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -207,11 +207,7 @@
           "coefficient": 0.0
         },
         {
-          "node": "git-cliff::src::lib",
-          "coefficient": 0.0
-        },
-        {
-          "node": "git-cliff::src::file",
+          "node": "git-cliff::benches::changelog",
           "coefficient": 0.0
         },
         {
@@ -219,19 +215,7 @@
           "coefficient": 0.0
         },
         {
-          "node": "git-cliff::src::args",
-          "coefficient": 0.0
-        },
-        {
           "node": "git-cliff::src::config_path",
-          "coefficient": 0.0
-        },
-        {
-          "node": "git-cliff::src::bin::mangen",
-          "coefficient": 0.0
-        },
-        {
-          "node": "git-cliff::src::bin::completions",
           "coefficient": 0.0
         },
         {
@@ -239,7 +223,23 @@
           "coefficient": 0.0
         },
         {
-          "node": "git-cliff::examples::basic",
+          "node": "git-cliff::src::file",
+          "coefficient": 0.0
+        },
+        {
+          "node": "git-cliff::src::lib",
+          "coefficient": 0.0
+        },
+        {
+          "node": "git-cliff::src::args",
+          "coefficient": 0.0
+        },
+        {
+          "node": "git-cliff::src::bin::completions",
+          "coefficient": 0.0
+        },
+        {
+          "node": "git-cliff::src::bin::mangen",
           "coefficient": 0.0
         }
       ],
@@ -259,26 +259,26 @@
       "description": "Критические узлы (удаление разбивает граф)",
       "status": "WARNING",
       "articulation_points": [
-        "git-cliff::src::lib",
-        "git_cliff_core",
+        "git-cliff::src::bin::completions",
+        "git-cliff::src::bin::mangen",
         "git-cliff::src::file",
-        "git-cliff-core::src::remote",
-        "git-cliff-core::src::error",
-        "git-cliff-core::src::release",
+        "git-cliff::src::lib",
         "git-cliff-core::src::statistics",
-        "git-cliff-core::src::changelog",
+        "git-cliff-core::src::release",
+        "git-cliff-core::src::template",
+        "git-cliff-core::src::remote",
+        "git-cliff-core::src::config",
         "git-cliff-core::src::markdown",
+        "git-cliff-core::src::error",
         "test",
         "git-cliff-core::src::embed",
-        "git-cliff-core::src::repo",
-        "git-cliff-core::src::template",
         "serde",
-        "git-cliff-core::src::config",
+        "git-cliff-core::src::repo",
+        "git-cliff-core::src::changelog",
         "git-cliff::src::args",
-        "git-cliff::src::bin::mangen",
-        "git-cliff::src::bin::completions",
-        "git-cliff::src::main",
-        "git-cliff::src::logger"
+        "git-cliff::src::logger",
+        "git-cliff-core::src::lib",
+        "git_cliff_core"
       ],
       "count": 21,
       "recommendation": "Уменьшить зависимость от критических узлов"
@@ -289,8 +289,28 @@
       "status": "INFO",
       "bridges": [
         {
-          "from": "git-cliff::src::profiler",
+          "from": "git-cliff::src::main",
+          "to": "profiler"
+        },
+        {
+          "from": "git-cliff::src::logger",
           "to": "git_cliff_core"
+        },
+        {
+          "from": "git-cliff::src::logger",
+          "to": "indicatif"
+        },
+        {
+          "from": "git-cliff::src::logger",
+          "to": "owo_colors"
+        },
+        {
+          "from": "git-cliff::src::logger",
+          "to": "tracing_subscriber"
+        },
+        {
+          "from": "git-cliff::src::file",
+          "to": "tempfile"
         },
         {
           "from": "git-cliff::src::lib",
@@ -313,60 +333,40 @@
           "to": "update_informer"
         },
         {
-          "from": "git-cliff::src::file",
-          "to": "tempfile"
-        },
-        {
-          "from": "git-cliff::src::main",
-          "to": "profiler"
-        },
-        {
           "from": "git-cliff::src::args",
           "to": "serial_test"
-        },
-        {
-          "from": "git-cliff::src::bin::mangen",
-          "to": "clap_mangen"
         },
         {
           "from": "git-cliff::src::bin::completions",
           "to": "clap_complete"
         },
         {
-          "from": "git-cliff::src::logger",
+          "from": "git-cliff::src::bin::mangen",
+          "to": "clap_mangen"
+        },
+        {
+          "from": "git-cliff::src::profiler",
           "to": "git_cliff_core"
         },
         {
-          "from": "git-cliff::src::logger",
-          "to": "indicatif"
+          "from": "git-cliff-core::src::changelog",
+          "to": "git-cliff-core::process"
         },
         {
-          "from": "git-cliff::src::logger",
-          "to": "owo_colors"
+          "from": "git-cliff-core::src::statistics",
+          "to": "chrono"
         },
         {
-          "from": "git-cliff::src::logger",
-          "to": "tracing_subscriber"
+          "from": "git-cliff-core::src::repo",
+          "to": "git-cliff-core::tag"
         },
         {
-          "from": "git-cliff-core::src::template",
-          "to": "tera"
+          "from": "git-cliff-core::src::lib",
+          "to": "changelog"
         },
         {
-          "from": "git-cliff-core::src::embed",
-          "to": "inner"
-        },
-        {
-          "from": "git-cliff-core::src::embed",
-          "to": "rust_embed"
-        },
-        {
-          "from": "git-cliff-core::src::remote",
-          "to": "github"
-        },
-        {
-          "from": "git-cliff-core::src::remote",
-          "to": "gitlab"
+          "from": "git-cliff-core::src::lib",
+          "to": "command"
         }
       ],
       "count": 56
@@ -496,26 +496,26 @@
         "6": 12
       },
       "high_core_nodes": [
+        "git-cliff-core::src::commit",
+        "git-cliff-core::src::changelog",
+        "git-cliff-core::src::statistics",
+        "git-cliff-core::src::repo",
+        "git-cliff-core::src::process",
+        "git-cliff-core::src::release",
+        "git-cliff-core::src::config",
         "git-cliff-core::src::template",
+        "git-cliff-core::src::remote::gitlab",
         "git-cliff-core::src::remote::azure_devops",
+        "git-cliff-core::src::remote::gitea",
         "git-cliff-core::src::remote::bitbucket",
         "git-cliff-core::src::remote::github",
-        "git-cliff-core::src::remote::gitea",
-        "git-cliff-core::src::remote::gitlab",
-        "git-cliff-core::src::release",
-        "git-cliff-core::src::statistics",
-        "git-cliff-core::src::config",
-        "git-cliff-core::src::repo",
-        "git-cliff-core::src::commit",
-        "git-cliff-core::src::process",
-        "git-cliff-core::src::changelog",
         "pretty_assertions",
         "regex",
-        "serde",
-        "git-cliff-core::config",
         "git-cliff-core::error",
         "test",
-        "git-cliff-core::commit"
+        "serde",
+        "git-cliff-core::config",
+        "git-cliff-core::remote"
       ],
       "high_core_count": 24
     },

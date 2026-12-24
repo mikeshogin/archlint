@@ -43,7 +43,7 @@
       "name": "modularity",
       "description": "Модульность графа должна быть >= 0.3",
       "status": "PASSED",
-      "modularity": 0.582,
+      "modularity": 0.583,
       "threshold": 0.3,
       "communities_count": 5
     },
@@ -64,6 +64,15 @@
       "description": "D = |A + I - 1| должен быть близок к 0",
       "status": "WARNING",
       "packages": [
+        {
+          "package": "src::errors",
+          "abstractness": 0.0,
+          "instability": 0.0,
+          "distance": 1.0,
+          "nodes_count": 1,
+          "zone": "pain",
+          "issue": "Зона боли: конкретный и стабильный"
+        },
         {
           "package": "src::consts",
           "abstractness": 0.0,
@@ -92,15 +101,6 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::errors",
-          "abstractness": 0.0,
-          "instability": 0.0,
-          "distance": 1.0,
-          "nodes_count": 1,
-          "zone": "pain",
-          "issue": "Зона боли: конкретный и стабильный"
-        },
-        {
           "package": "fixtures",
           "abstractness": 0.0,
           "instability": 0.0,
@@ -110,7 +110,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "utils",
+          "package": "fake_tty",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -119,7 +119,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "fake_tty",
+          "package": "utils",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -157,6 +157,15 @@
       ],
       "violations": [
         {
+          "package": "src::errors",
+          "abstractness": 0.0,
+          "instability": 0.0,
+          "distance": 1.0,
+          "nodes_count": 1,
+          "zone": "pain",
+          "issue": "Зона боли: конкретный и стабильный"
+        },
+        {
           "package": "src::consts",
           "abstractness": 0.0,
           "instability": 0.0,
@@ -184,15 +193,6 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::errors",
-          "abstractness": 0.0,
-          "instability": 0.0,
-          "distance": 1.0,
-          "nodes_count": 1,
-          "zone": "pain",
-          "issue": "Зона боли: конкретный и стабильный"
-        },
-        {
           "package": "fixtures",
           "abstractness": 0.0,
           "instability": 0.0,
@@ -212,19 +212,23 @@
       "threshold": 0.1,
       "low_clustering_nodes": [
         {
-          "node": "tests::cli",
+          "node": "tests::create_directories",
           "coefficient": 0.0
         },
         {
-          "node": "tests::raw",
+          "node": "tests::archive",
           "coefficient": 0.0
         },
         {
-          "node": "tests::rm_files",
+          "node": "tests::header",
           "coefficient": 0.0
         },
         {
-          "node": "tests::navigation",
+          "node": "tests::qrcode",
+          "coefficient": 0.0
+        },
+        {
+          "node": "tests::auth",
           "coefficient": 0.0
         },
         {
@@ -236,19 +240,15 @@
           "coefficient": 0.0
         },
         {
-          "node": "tests::fixtures",
+          "node": "tests::rm_files",
           "coefficient": 0.0
         },
         {
-          "node": "tests::create_directories",
+          "node": "tests::cli",
           "coefficient": 0.0
         },
         {
-          "node": "tests::header",
-          "coefficient": 0.0
-        },
-        {
-          "node": "tests::api",
+          "node": "tests::auth_file",
           "coefficient": 0.0
         }
       ],
@@ -268,12 +268,12 @@
       "description": "Критические узлы (удаление разбивает граф)",
       "status": "WARNING",
       "articulation_points": [
-        "tests::navigation",
         "tests::qrcode",
-        "src::main",
+        "tests::navigation",
         "src::listing",
+        "src::renderer",
         "src::args",
-        "src::renderer"
+        "src::main"
       ],
       "count": 6,
       "recommendation": "Уменьшить зависимость от критических узлов"
@@ -284,24 +284,16 @@
       "status": "INFO",
       "bridges": [
         {
+          "from": "tests::qrcode",
+          "to": "fake_tty"
+        },
+        {
           "from": "tests::navigation",
           "to": "utils"
         },
         {
           "from": "tests::navigation",
           "to": "tests::utils"
-        },
-        {
-          "from": "tests::qrcode",
-          "to": "fake_tty"
-        },
-        {
-          "from": "src::consts",
-          "to": "src::renderer"
-        },
-        {
-          "from": "src::webdav_fs",
-          "to": "src::main"
         },
         {
           "from": "src::main",
@@ -352,8 +344,12 @@
           "to": "src::file_op"
         },
         {
-          "from": "src::args",
-          "to": "AuthParseError"
+          "from": "src::main",
+          "to": "src::webdav_fs"
+        },
+        {
+          "from": "src::consts",
+          "to": "src::renderer"
         },
         {
           "from": "src::listing",
@@ -362,6 +358,10 @@
         {
           "from": "src::listing",
           "to": "percent_encode_sets"
+        },
+        {
+          "from": "src::args",
+          "to": "AuthParseError"
         }
       ],
       "count": 20
@@ -404,11 +404,11 @@
           "closeness": 0.06
         },
         {
-          "node": "src::renderer",
+          "node": "src::listing",
           "closeness": 0.043
         },
         {
-          "node": "src::listing",
+          "node": "src::renderer",
           "closeness": 0.043
         },
         {
@@ -472,7 +472,7 @@
           "eigenvector": 0.32
         },
         {
-          "node": "src::renderer",
+          "node": "src::listing",
           "eigenvector": 0.16
         }
       ]

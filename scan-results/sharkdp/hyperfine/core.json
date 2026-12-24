@@ -69,16 +69,16 @@
           "ce_threshold": 10
         },
         {
-          "node": "src::quantity",
-          "afferent_coupling": 12,
-          "efferent_coupling": 2,
+          "node": "src::benchmark",
+          "afferent_coupling": 14,
+          "efferent_coupling": 12,
           "ca_threshold": 10,
           "ce_threshold": 10
         },
         {
-          "node": "src::benchmark",
-          "afferent_coupling": 14,
-          "efferent_coupling": 12,
+          "node": "src::quantity",
+          "afferent_coupling": 12,
+          "efferent_coupling": 2,
           "ca_threshold": 10,
           "ce_threshold": 10
         },
@@ -98,63 +98,63 @@
       "status": "ERROR",
       "most_unstable": [
         {
-          "node": "tests::execution_order_tests",
-          "instability": 1.0,
-          "ca": 0,
-          "ce": 1
-        },
-        {
           "node": "tests::integration_tests",
           "instability": 1.0,
           "ca": 0,
           "ce": 1
         },
         {
-          "node": "src::shell_syntax",
+          "node": "tests::execution_order_tests",
           "instability": 1.0,
           "ca": 0,
           "ce": 1
         },
         {
-          "node": "src::output::warnings",
+          "node": "src::parameter::range_step",
           "instability": 1.0,
           "ca": 0,
           "ce": 3
         },
         {
-          "node": "src::output::progress_bar",
+          "node": "src::main",
           "instability": 1.0,
           "ca": 0,
-          "ce": 1
+          "ce": 14
+        },
+        {
+          "node": "src::benchmark::scheduler",
+          "instability": 1.0,
+          "ca": 0,
+          "ce": 7
         }
       ],
       "most_stable": [
         {
-          "node": "src::markdown",
+          "node": "unix_timer",
           "instability": 0.0,
           "ca": 1,
           "ce": 0
         },
         {
-          "node": "src::orgmode",
+          "node": "nix",
           "instability": 0.0,
           "ca": 1,
           "ce": 0
         },
         {
-          "node": "exit_code",
+          "node": "progress_bar",
           "instability": 0.0,
           "ca": 1,
           "ce": 0
         },
         {
-          "node": "number",
+          "node": "report",
           "instability": 0.0,
           "ca": 1,
           "ce": 0
         },
         {
-          "node": "randomized_environment_offset",
+          "node": "warnings",
           "instability": 0.0,
           "ca": 1,
           "ce": 0
@@ -169,17 +169,17 @@
           "issue": "Зависимость направлена к менее стабильному компоненту"
         },
         {
-          "from": "src::metric",
-          "to": "src::benchmark",
-          "from_instability": 0.25,
-          "to_instability": 0.462,
-          "issue": "Зависимость направлена к менее стабильному компоненту"
-        },
-        {
           "from": "src::benchmark",
           "to": "src::parameter",
           "from_instability": 0.462,
           "to_instability": 0.6,
+          "issue": "Зависимость направлена к менее стабильному компоненту"
+        },
+        {
+          "from": "src::metric",
+          "to": "src::benchmark",
+          "from_instability": 0.25,
+          "to_instability": 0.462,
           "issue": "Зависимость направлена к менее стабильному компоненту"
         }
       ],
@@ -281,13 +281,13 @@
       "description": "Компоненты без связей (возможно мертвый код)",
       "status": "WARNING",
       "orphans": [
+        "build",
         "tests::common",
         "src::parameter::tokenize",
-        "src::export::json::metadata",
+        "src::util::exit_code",
         "src::util::randomized_environment_offset",
         "src::util::number",
-        "src::util::exit_code",
-        "build"
+        "src::export::json::metadata"
       ],
       "orphans_count": 7
     },
@@ -299,8 +299,8 @@
       "problematic_sccs": [
         [
           "src::options",
-          "src::metric",
-          "src::benchmark"
+          "src::benchmark",
+          "src::metric"
         ]
       ],
       "problematic_count": 1

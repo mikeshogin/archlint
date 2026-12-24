@@ -39,7 +39,7 @@
       "name": "modularity",
       "description": "Модульность графа должна быть >= 0.3",
       "status": "PASSED",
-      "modularity": 0.53,
+      "modularity": 0.523,
       "threshold": 0.3,
       "communities_count": 12
     },
@@ -71,33 +71,6 @@
         },
         {
           "package": "src::redacted",
-          "abstractness": 0.0,
-          "instability": 0.0,
-          "distance": 1.0,
-          "nodes_count": 1,
-          "zone": "pain",
-          "issue": "Зона боли: конкретный и стабильный"
-        },
-        {
-          "package": "cases",
-          "abstractness": 0.0,
-          "instability": 0.0,
-          "distance": 1.0,
-          "nodes_count": 1,
-          "zone": "pain",
-          "issue": "Зона боли: конкретный и стабильный"
-        },
-        {
-          "package": "server",
-          "abstractness": 0.0,
-          "instability": 0.0,
-          "distance": 1.0,
-          "nodes_count": 1,
-          "zone": "pain",
-          "issue": "Зона боли: конкретный и стабильный"
-        },
-        {
-          "package": "prelude",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -149,9 +122,45 @@
           "nodes_count": 1,
           "zone": "pain",
           "issue": "Зона боли: конкретный и стабильный"
+        },
+        {
+          "package": "xml",
+          "abstractness": 0.0,
+          "instability": 0.0,
+          "distance": 1.0,
+          "nodes_count": 1,
+          "zone": "pain",
+          "issue": "Зона боли: конкретный и стабильный"
+        },
+        {
+          "package": "cases",
+          "abstractness": 0.0,
+          "instability": 0.0,
+          "distance": 1.0,
+          "nodes_count": 1,
+          "zone": "pain",
+          "issue": "Зона боли: конкретный и стабильный"
+        },
+        {
+          "package": "server",
+          "abstractness": 0.0,
+          "instability": 0.0,
+          "distance": 1.0,
+          "nodes_count": 1,
+          "zone": "pain",
+          "issue": "Зона боли: конкретный и стабильный"
         }
       ],
       "violations": [
+        {
+          "package": "src::utils",
+          "abstractness": 0.0,
+          "instability": 0.071,
+          "distance": 0.929,
+          "nodes_count": 1,
+          "zone": "pain",
+          "issue": "Зона боли: конкретный и стабильный"
+        },
         {
           "package": "src::cli",
           "abstractness": 0.0,
@@ -169,15 +178,6 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::utils",
-          "abstractness": 0.0,
-          "instability": 0.071,
-          "distance": 0.929,
-          "nodes_count": 1,
-          "zone": "pain",
-          "issue": "Зона боли: конкретный и стабильный"
-        },
-        {
           "package": "src::redacted",
           "abstractness": 0.0,
           "instability": 0.0,
@@ -187,7 +187,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "cases",
+          "package": "auth_message_signature",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -206,11 +206,11 @@
       "threshold": 0.1,
       "low_clustering_nodes": [
         {
-          "node": "tests::cli",
+          "node": "tests::cases",
           "coefficient": 0.0
         },
         {
-          "node": "tests::cases",
+          "node": "tests::cli",
           "coefficient": 0.0
         },
         {
@@ -226,11 +226,11 @@
           "coefficient": 0.0
         },
         {
-          "node": "download",
+          "node": "tests::prelude",
           "coefficient": 0.0
         },
         {
-          "node": "tests::prelude",
+          "node": "download",
           "coefficient": 0.0
         }
       ],
@@ -250,19 +250,19 @@
       "description": "Критические узлы (удаление разбивает граф)",
       "status": "WARNING",
       "articulation_points": [
-        "tests::cli",
+        "tests::prelude",
         "src::main",
-        "src::nested_json",
-        "src::buffer",
-        "src::cli",
-        "src::request_items",
         "src::formatting::palette",
         "src::formatting",
         "src::printer",
         "tests",
+        "src::buffer",
+        "src::nested_json",
+        "src::request_items",
+        "src::cli",
         "download",
         "tests::cases",
-        "tests::prelude"
+        "tests::cli"
       ],
       "count": 13,
       "recommendation": "Уменьшить зависимость от критических узлов"
@@ -273,16 +273,20 @@
       "status": "INFO",
       "bridges": [
         {
-          "from": "tests::cli",
-          "to": "cases"
+          "from": "tests::cases::xml",
+          "to": "tests::prelude"
         },
         {
-          "from": "tests::cli",
-          "to": "server"
+          "from": "tests::cases::unix_socket",
+          "to": "tests::prelude"
         },
         {
-          "from": "tests::cli",
-          "to": "prelude"
+          "from": "tests::cases::compress_request_body",
+          "to": "tests::prelude"
+        },
+        {
+          "from": "tests::cases::logging",
+          "to": "tests::prelude"
         },
         {
           "from": "tests::cases",
@@ -313,44 +317,40 @@
           "to": "tests::prelude"
         },
         {
-          "from": "tests::cases::logging",
-          "to": "tests::prelude"
+          "from": "tests::cli",
+          "to": "cases"
         },
         {
-          "from": "tests::cases::unix_socket",
-          "to": "tests::prelude"
+          "from": "tests::cli",
+          "to": "server"
         },
         {
-          "from": "tests::cases::compress_request_body",
-          "to": "tests::prelude"
-        },
-        {
-          "from": "tests::cases::xml",
-          "to": "tests::prelude"
-        },
-        {
-          "from": "src::nested_json",
-          "to": "PathAction"
-        },
-        {
-          "from": "src::nested_json",
-          "to": "Token"
-        },
-        {
-          "from": "src::cli",
-          "to": "src::redacted"
-        },
-        {
-          "from": "src::buffer",
-          "to": "imp"
-        },
-        {
-          "from": "src::request_items",
-          "to": "RequestItem"
+          "from": "tests::cli",
+          "to": "prelude"
         },
         {
           "from": "src::main",
           "to": "auth"
+        },
+        {
+          "from": "src::main",
+          "to": "buffer"
+        },
+        {
+          "from": "src::main",
+          "to": "cli"
+        },
+        {
+          "from": "src::main",
+          "to": "content_disposition"
+        },
+        {
+          "from": "src::main",
+          "to": "decoder"
+        },
+        {
+          "from": "src::main",
+          "to": "download"
         }
       ],
       "count": 46
@@ -483,10 +483,10 @@
       "large_cliques": [
         [
           "src::to_curl",
-          "src::cli",
-          "tests",
           "src::utils",
-          "src::request_items"
+          "tests",
+          "src::request_items",
+          "src::cli"
         ]
       ],
       "large_cliques_count": 1,
