@@ -34,9 +34,9 @@
       "name": "modularity",
       "description": "Модульность графа должна быть >= 0.3",
       "status": "PASSED",
-      "modularity": 0.451,
+      "modularity": 0.452,
       "threshold": 0.3,
-      "communities_count": 88
+      "communities_count": 89
     },
     {
       "name": "abstractness",
@@ -56,7 +56,7 @@
       "status": "WARNING",
       "packages": [
         {
-          "package": "internal::twirptest::no_package_name_importer::no_package_name_importer",
+          "package": "internal::twirptest::google_protobuf_imports::service",
           "abstractness": 1.0,
           "instability": 1.0,
           "distance": 1.0,
@@ -65,7 +65,7 @@
           "issue": "Зона бесполезности: абстрактный и нестабильный"
         },
         {
-          "package": "internal::twirptest::google_protobuf_imports::service",
+          "package": "internal::twirptest::importer::importer",
           "abstractness": 1.0,
           "instability": 1.0,
           "distance": 1.0,
@@ -83,7 +83,7 @@
           "issue": "Зона бесполезности: абстрактный и нестабильный"
         },
         {
-          "package": "internal::twirptest::importmapping::x::x",
+          "package": "internal::twirptest::no_package_name_importer::no_package_name_importer",
           "abstractness": 1.0,
           "instability": 1.0,
           "distance": 1.0,
@@ -92,16 +92,7 @@
           "issue": "Зона бесполезности: абстрактный и нестабильный"
         },
         {
-          "package": "internal::twirptest::importmapping::y::y",
-          "abstractness": 1.0,
-          "instability": 1.0,
-          "distance": 1.0,
-          "nodes_count": 1,
-          "zone": "uselessness",
-          "issue": "Зона бесполезности: абстрактный и нестабильный"
-        },
-        {
-          "package": "internal::twirptest::importer::importer",
+          "package": "internal::twirptest::importer_local::importer_local",
           "abstractness": 1.0,
           "instability": 1.0,
           "distance": 1.0,
@@ -119,7 +110,7 @@
           "issue": "Зона бесполезности: абстрактный и нестабильный"
         },
         {
-          "package": "internal::twirptest::importer_local::importer_local",
+          "package": "internal::twirptest::importmapping::x::x",
           "abstractness": 1.0,
           "instability": 1.0,
           "distance": 1.0,
@@ -128,7 +119,16 @@
           "issue": "Зона бесполезности: абстрактный и нестабильный"
         },
         {
-          "package": "bytes",
+          "package": "internal::twirptest::importmapping::y::y",
+          "abstractness": 1.0,
+          "instability": 1.0,
+          "distance": 1.0,
+          "nodes_count": 1,
+          "zone": "uselessness",
+          "issue": "Зона бесполезности: абстрактный и нестабильный"
+        },
+        {
+          "package": "testing",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -137,7 +137,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "io",
+          "package": "descriptorpb",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -148,7 +148,7 @@
       ],
       "violations": [
         {
-          "package": "internal::twirptest::no_package_name_importer::no_package_name_importer",
+          "package": "internal::twirptest::google_protobuf_imports::service",
           "abstractness": 1.0,
           "instability": 1.0,
           "distance": 1.0,
@@ -157,7 +157,7 @@
           "issue": "Зона бесполезности: абстрактный и нестабильный"
         },
         {
-          "package": "internal::twirptest::google_protobuf_imports::service",
+          "package": "internal::twirptest::importer::importer",
           "abstractness": 1.0,
           "instability": 1.0,
           "distance": 1.0,
@@ -175,7 +175,7 @@
           "issue": "Зона бесполезности: абстрактный и нестабильный"
         },
         {
-          "package": "internal::twirptest::importmapping::x::x",
+          "package": "internal::twirptest::no_package_name_importer::no_package_name_importer",
           "abstractness": 1.0,
           "instability": 1.0,
           "distance": 1.0,
@@ -184,11 +184,11 @@
           "issue": "Зона бесполезности: абстрактный и нестабильный"
         },
         {
-          "package": "internal::twirptest::importmapping::y::y",
+          "package": "internal::twirptest::importer_local::importer_local",
           "abstractness": 1.0,
           "instability": 1.0,
           "distance": 1.0,
-          "nodes_count": 1,
+          "nodes_count": 2,
           "zone": "uselessness",
           "issue": "Зона бесполезности: абстрактный и нестабильный"
         }
@@ -203,24 +203,8 @@
       "threshold": 0.1,
       "low_clustering_nodes": [
         {
-          "node": "license_test",
-          "coefficient": 0.0
-        },
-        {
           "node": "interceptors_test",
           "coefficient": 0.0
-        },
-        {
-          "node": "errors_test",
-          "coefficient": 0.095
-        },
-        {
-          "node": "protoc-gen-twirp::generator_test",
-          "coefficient": 0.0
-        },
-        {
-          "node": "protoc-gen-twirp::generator",
-          "coefficient": 0.013
         },
         {
           "node": "protoc-gen-twirp::go_naming_test",
@@ -231,15 +215,31 @@
           "coefficient": 0.0
         },
         {
-          "node": "protoc-gen-twirp::command_line_test",
+          "node": "protoc-gen-twirp::generator_test",
           "coefficient": 0.0
+        },
+        {
+          "node": "protoc-gen-twirp::main",
+          "coefficient": 0.0
+        },
+        {
+          "node": "protoc-gen-twirp::generator",
+          "coefficient": 0.013
         },
         {
           "node": "protoc-gen-twirp::go_naming",
           "coefficient": 0.0
         },
         {
-          "node": "protoc-gen-twirp::main",
+          "node": "protoc-gen-twirp::command_line_test",
+          "coefficient": 0.0
+        },
+        {
+          "node": "clientcompat::main",
+          "coefficient": 0.022
+        },
+        {
+          "node": "clientcompat::run",
           "coefficient": 0.0
         }
       ],
@@ -260,26 +260,26 @@
       "description": "Критические узлы (удаление разбивает граф)",
       "status": "WARNING",
       "articulation_points": [
-        "example::cmd::server::main",
-        "internal::twirptest::client_test",
-        "internal::twirptest::service_test",
         "_tools::src::google.golang.org::protobuf::internal::detrand::rand",
-        "_tools::src::google.golang.org::protobuf::internal::impl::legacy_export",
+        "strconv",
         "_tools::src::google.golang.org::protobuf::runtime::protoimpl::impl",
-        "_tools::src::google.golang.org::protobuf::internal::encoding::text::decode_string",
-        "internal::gen::typemap::typemap_test",
-        "_tools::src::golang.org::x::tools::go::loader::loader",
         "_tools::src::google.golang.org::protobuf::cmd::protoc-gen-go::main",
         "version",
-        "pragma",
         "_tools::src::google.golang.org::protobuf::encoding::prototext::decode",
+        "_tools::src::github.com::kisielk::errcheck::internal::errcheck::errcheck",
+        "_tools::src::golang.org::x::tools::go::loader::loader",
         "_tools::src::golang.org::x::tools::go::loader::util",
-        "internal::twirptest::no_package_name_importer::no_package_name_importer.pb",
+        "pragma",
+        "_tools::src::google.golang.org::protobuf::internal::encoding::text::decode_string",
+        "internal::twirptest::service_test",
+        "example::cmd::server::main",
+        "internal::twirptest::client_test",
         "internal::twirptest::google_protobuf_imports::service.pb",
-        "internal::twirptest::importmapping::x::x.pb",
         "internal::twirptest::importer::importer.pb",
+        "internal::twirptest::no_package_name_importer::no_package_name_importer.pb",
+        "internal::twirptest::importmapping::x::x.pb",
         "protoreflect",
-        "hooks::statsd::statsd_test"
+        "_tools::src::github.com::twitchtv::retool::tooldir"
       ],
       "count": 30,
       "recommendation": "Уменьшить зависимость от критических узлов"
@@ -290,10 +290,6 @@
       "status": "INFO",
       "bridges": [
         {
-          "from": "interceptors",
-          "to": "context"
-        },
-        {
           "from": "protoc-gen-twirp::generator",
           "to": "typemap"
         },
@@ -302,48 +298,24 @@
           "to": "twirptest"
         },
         {
-          "from": "_tools::src::github.com::twitchtv::retool::tooldir",
-          "to": "syscall"
+          "from": "example::cmd::server::main",
+          "to": "rand"
         },
         {
-          "from": "_tools::src::github.com::kisielk::errcheck::internal::errcheck::errcheck",
-          "to": "loader"
+          "from": "example::cmd::server::main",
+          "to": "statsd"
         },
         {
-          "from": "_tools::src::github.com::kisielk::errcheck::main",
-          "to": "errcheck"
+          "from": "interceptors",
+          "to": "context"
         },
         {
-          "from": "_tools::src::github.com::kisielk::errcheck::main",
-          "to": "gotool"
+          "from": "_tools::src::google.golang.org::protobuf::reflect::protoreflect::methods",
+          "to": "pragma"
         },
         {
-          "from": "_tools::src::github.com::kisielk::gotool::match",
-          "to": "filepath"
-        },
-        {
-          "from": "_tools::src::github.com::kisielk::gotool::match",
-          "to": "load"
-        },
-        {
-          "from": "_tools::src::github.com::kisielk::gotool::internal::load::pkg",
-          "to": "strings"
-        },
-        {
-          "from": "_tools::src::github.com::kisielk::gotool::internal::load::path",
-          "to": "strings"
-        },
-        {
-          "from": "_tools::src::google.golang.org::protobuf::compiler::protogen::protogen",
-          "to": "protodesc"
-        },
-        {
-          "from": "_tools::src::google.golang.org::protobuf::encoding::prototext::decode",
-          "to": "set"
-        },
-        {
-          "from": "_tools::src::google.golang.org::protobuf::proto::extension",
-          "to": "protoreflect"
+          "from": "_tools::src::google.golang.org::protobuf::reflect::protoreflect::source",
+          "to": "strconv"
         },
         {
           "from": "_tools::src::google.golang.org::protobuf::runtime::protoimpl::impl",
@@ -354,6 +326,14 @@
           "to": "version"
         },
         {
+          "from": "_tools::src::google.golang.org::protobuf::proto::extension",
+          "to": "protoreflect"
+        },
+        {
+          "from": "_tools::src::google.golang.org::protobuf::compiler::protogen::protogen",
+          "to": "protodesc"
+        },
+        {
           "from": "_tools::src::google.golang.org::protobuf::cmd::protoc-gen-go::main",
           "to": "internal_gengo"
         },
@@ -362,11 +342,31 @@
           "to": "fnv"
         },
         {
-          "from": "_tools::src::google.golang.org::protobuf::internal::genid::wrappers_gen",
+          "from": "_tools::src::google.golang.org::protobuf::internal::impl::legacy_export",
+          "to": "crc32"
+        },
+        {
+          "from": "_tools::src::google.golang.org::protobuf::internal::order::order",
+          "to": "protoreflect"
+        },
+        {
+          "from": "_tools::src::google.golang.org::protobuf::internal::genid::api_gen",
           "to": "protoreflect"
         },
         {
           "from": "_tools::src::google.golang.org::protobuf::internal::genid::struct_gen",
+          "to": "protoreflect"
+        },
+        {
+          "from": "_tools::src::google.golang.org::protobuf::internal::genid::source_context_gen",
+          "to": "protoreflect"
+        },
+        {
+          "from": "_tools::src::google.golang.org::protobuf::internal::genid::wrappers_gen",
+          "to": "protoreflect"
+        },
+        {
+          "from": "_tools::src::google.golang.org::protobuf::internal::genid::any_gen",
           "to": "protoreflect"
         }
       ],
@@ -451,15 +451,15 @@
           "eigenvector": 0.452
         },
         {
-          "node": "json",
-          "eigenvector": 0.444
-        },
-        {
           "node": "fmt",
           "eigenvector": 0.444
         },
         {
           "node": "strconv",
+          "eigenvector": 0.444
+        },
+        {
+          "node": "json",
           "eigenvector": 0.444
         }
       ],
@@ -474,15 +474,15 @@
           "eigenvector": 0.452
         },
         {
-          "node": "json",
-          "eigenvector": 0.444
-        },
-        {
           "node": "fmt",
           "eigenvector": 0.444
         },
         {
           "node": "strconv",
+          "eigenvector": 0.444
+        },
+        {
+          "node": "json",
           "eigenvector": 0.444
         }
       ]
@@ -661,87 +661,87 @@
           "impact_radius": 109,
           "sample_dependents": [
             "internal::gen::wrappers",
-            "_tools::src::google.golang.org::protobuf::internal::encoding::text::encode",
-            "_tools::src::google.golang.org::protobuf::internal::descfmt::stringer",
-            "interceptors",
-            "_tools::src::google.golang.org::protobuf::internal::impl::merge"
+            "client_options_test",
+            "_tools::src::google.golang.org::protobuf::reflect::protodesc::desc_resolve",
+            "_tools::src::golang.org::x::tools::go::ast::astutil::imports",
+            "_tools::src::google.golang.org::protobuf::proto::merge"
           ]
         },
         {
           "component": "protoreflect",
           "impact_radius": 100,
           "sample_dependents": [
-            "_tools::src::google.golang.org::protobuf::proto::encode",
-            "_tools::src::google.golang.org::protobuf::internal::genid::empty_gen",
-            "internal::twirptest::importmapping::x::x.pb",
-            "_tools::src::google.golang.org::protobuf::internal::descfmt::stringer",
-            "_tools::src::google.golang.org::protobuf::internal::impl::merge"
+            "_tools::src::google.golang.org::protobuf::proto::size_gen",
+            "_tools::src::google.golang.org::protobuf::reflect::protodesc::desc_resolve",
+            "_tools::src::google.golang.org::protobuf::proto::proto_reflect",
+            "_tools::src::google.golang.org::protobuf::types::pluginpb::plugin.pb",
+            "_tools::src::google.golang.org::protobuf::proto::merge"
           ]
         },
         {
           "component": "strconv",
           "impact_radius": 76,
           "sample_dependents": [
-            "_tools::src::google.golang.org::protobuf::internal::encoding::text::encode",
             "internal::gen::wrappers",
-            "_tools::src::google.golang.org::protobuf::internal::descfmt::stringer",
-            "interceptors",
-            "_tools::src::google.golang.org::protobuf::internal::impl::checkinit"
+            "client_options_test",
+            "_tools::src::google.golang.org::protobuf::reflect::protodesc::desc_resolve",
+            "_tools::src::golang.org::x::tools::go::ast::astutil::imports",
+            "_tools::src::google.golang.org::protobuf::internal::impl::codec_messageset"
           ]
         },
         {
           "component": "json",
           "impact_radius": 66,
           "sample_dependents": [
-            "_tools::src::google.golang.org::protobuf::internal::encoding::text::encode",
-            "interceptors",
-            "_tools::src::google.golang.org::protobuf::internal::impl::checkinit",
-            "_tools::src::google.golang.org::protobuf::proto::decode",
-            "_tools::src::google.golang.org::protobuf::reflect::protodesc::desc_init"
+            "client_options_test",
+            "_tools::src::google.golang.org::protobuf::reflect::protodesc::desc_resolve",
+            "_tools::src::google.golang.org::protobuf::internal::impl::codec_messageset",
+            "_tools::src::google.golang.org::protobuf::internal::encoding::text::decode",
+            "_tools::src::google.golang.org::protobuf::internal::filedesc::desc_list"
           ]
         },
         {
           "component": "http",
           "impact_radius": 64,
           "sample_dependents": [
-            "_tools::src::google.golang.org::protobuf::internal::encoding::text::encode",
-            "interceptors",
-            "_tools::src::google.golang.org::protobuf::internal::impl::checkinit",
-            "_tools::src::google.golang.org::protobuf::proto::decode",
-            "_tools::src::google.golang.org::protobuf::reflect::protodesc::desc_init"
+            "client_options_test",
+            "_tools::src::google.golang.org::protobuf::reflect::protodesc::desc_resolve",
+            "_tools::src::google.golang.org::protobuf::internal::impl::codec_messageset",
+            "_tools::src::google.golang.org::protobuf::internal::encoding::text::decode",
+            "_tools::src::google.golang.org::protobuf::internal::filedesc::desc_list"
           ]
         },
         {
           "component": "errors",
           "impact_radius": 63,
           "sample_dependents": [
-            "_tools::src::golang.org::x::sys::execabs::execabs",
-            "clientcompat::clientcompat",
-            "_tools::src::google.golang.org::protobuf::internal::encoding::text::encode",
             "internal::twirptest::service_test",
-            "_tools::src::google.golang.org::protobuf::encoding::prototext::decode"
+            "client_options_test",
+            "_tools::src::google.golang.org::protobuf::reflect::protodesc::desc_resolve",
+            "internal::twirptest::snake_case_names::compatibility_test",
+            "_tools::src::google.golang.org::protobuf::internal::impl::codec_messageset"
           ]
         },
         {
           "component": "reflect",
           "impact_radius": 55,
           "sample_dependents": [
-            "internal::twirptest::importer_local::importer_local.pb",
-            "_tools::src::golang.org::x::sys::execabs::execabs",
-            "_tools::src::google.golang.org::protobuf::internal::descfmt::stringer",
             "internal::twirptest::service_test",
-            "internal::twirptest::importmapping::x::x.pb"
+            "_tools::src::google.golang.org::protobuf::internal::impl::convert_list",
+            "client_options_test",
+            "_tools::src::google.golang.org::protobuf::internal::encoding::tag::tag",
+            "_tools::src::google.golang.org::protobuf::types::pluginpb::plugin.pb"
           ]
         },
         {
           "component": "strings",
           "impact_radius": 47,
           "sample_dependents": [
-            "protoc-gen-twirp::command_line",
-            "_tools::src::google.golang.org::protobuf::internal::encoding::text::encode",
-            "_tools::src::google.golang.org::protobuf::cmd::protoc-gen-go::internal_gengo::reflect",
-            "_tools::src::google.golang.org::protobuf::internal::descfmt::stringer",
-            "_tools::src::google.golang.org::protobuf::reflect::protoreflect::proto"
+            "internal::twirptest::service_test",
+            "internal::gen::wrappers",
+            "_tools::src::google.golang.org::protobuf::internal::encoding::tag::tag",
+            "_tools::src::golang.org::x::tools::go::ast::astutil::imports",
+            "_tools::src::github.com::twitchtv::retool::clean"
           ]
         },
         {
@@ -749,10 +749,10 @@
           "impact_radius": 37,
           "sample_dependents": [
             "internal::twirptest::service_test",
-            "_tools::src::google.golang.org::protobuf::internal::impl::checkinit",
-            "_tools::src::google.golang.org::protobuf::internal::impl::message",
-            "internal::twirptest::multiple::multiple2.pb",
-            "_tools::src::google.golang.org::protobuf::internal::impl::legacy_message"
+            "_tools::src::google.golang.org::protobuf::internal::filedesc::desc_list_gen",
+            "_tools::src::google.golang.org::protobuf::types::pluginpb::plugin.pb",
+            "_tools::src::google.golang.org::protobuf::internal::impl::extension",
+            "internal::twirptest::importer_local::importer_local_msgdef.pb"
           ]
         },
         {
@@ -760,10 +760,10 @@
           "impact_radius": 34,
           "sample_dependents": [
             "internal::twirptest::service_test",
-            "_tools::src::golang.org::x::tools::go::internal::cgo::cgo",
             "_tools::src::github.com::twitchtv::retool::clean",
-            "_tools::src::github.com::twitchtv::retool::spec",
-            "_tools::src::github.com::twitchtv::retool::tooldir"
+            "_tools::src::golang.org::x::tools::go::buildutil::util",
+            "internal::gen::logging",
+            "protoc-gen-twirp::generator_test"
           ]
         }
       ],
@@ -861,16 +861,16 @@
       "description": "Отсутствие использования deprecated компонентов",
       "status": "PASSED",
       "deprecated_components": [
-        "_tools::src::google.golang.org::protobuf::internal::impl::legacy_file",
-        "_tools::src::github.com::twitchtv::retool::tooldir",
-        "_tools::src::google.golang.org::protobuf::internal::flags::proto_legacy_enable",
-        "_tools::src::google.golang.org::protobuf::internal::flags::proto_legacy_disable",
         "_tools::src::google.golang.org::protobuf::internal::filedesc::placeholder",
         "_tools::src::google.golang.org::protobuf::runtime::protoiface::legacy",
-        "_tools::src::google.golang.org::protobuf::internal::impl::legacy_message",
+        "_tools::src::google.golang.org::protobuf::internal::flags::proto_legacy_disable",
         "_tools::src::google.golang.org::protobuf::internal::impl::legacy_export",
+        "_tools::src::google.golang.org::protobuf::internal::impl::legacy_extension",
+        "_tools::src::google.golang.org::protobuf::internal::flags::proto_legacy_enable",
         "_tools::src::google.golang.org::protobuf::internal::impl::legacy_enum",
-        "_tools::src::google.golang.org::protobuf::internal::impl::legacy_extension"
+        "_tools::src::github.com::twitchtv::retool::tooldir",
+        "_tools::src::google.golang.org::protobuf::internal::impl::legacy_file",
+        "_tools::src::google.golang.org::protobuf::internal::impl::legacy_message"
       ],
       "deprecated_count": 10,
       "violations": [],
