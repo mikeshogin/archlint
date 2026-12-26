@@ -39,7 +39,7 @@
       "name": "modularity",
       "description": "Модульность графа должна быть >= 0.3",
       "status": "PASSED",
-      "modularity": 0.577,
+      "modularity": 0.578,
       "threshold": 0.3,
       "communities_count": 29
     },
@@ -631,110 +631,110 @@
           "component": "tests",
           "impact_radius": 124,
           "sample_dependents": [
-            "src::main",
-            "src::app::adapters::web::panel",
-            "src::app::agent_state",
-            "src::app::adapters::federation::registry",
-            "src::app::adapters::web::templates"
+            "src::app::adapters::web::middleware::rate_limit",
+            "src::app::context_log",
+            "src::app::mcp_tools",
+            "src::app::adapters::web::routes::static_assets",
+            "src::app::commands::reload"
           ]
         },
         {
           "component": "task",
           "impact_radius": 95,
           "sample_dependents": [
-            "src::app::adapters::web::panel",
+            "src::app::mcp_tools",
+            "src::app::commands::reload",
             "src::ports::bus",
-            "src::app::agent_state",
-            "src::infra::context_store",
-            "src::app::adapters::web::view::cost"
+            "src::app::adapters::web::data_cost",
+            "src::app::adapters::web::view::detail"
           ]
         },
         {
           "component": "context",
           "impact_radius": 94,
           "sample_dependents": [
-            "src::app::adapters::web::panel",
+            "src::app::mcp_tools",
+            "src::app::commands::reload",
             "src::ports::bus",
-            "src::app::agent_state",
-            "src::infra::context_store",
-            "src::app::adapters::web::view::cost"
+            "src::app::adapters::web::data_cost",
+            "src::app::adapters::web::view::detail"
           ]
         },
         {
           "component": "agent",
           "impact_radius": 93,
           "sample_dependents": [
-            "src::app::adapters::web::panel",
+            "src::app::mcp_tools",
+            "src::app::commands::reload",
             "src::ports::bus",
-            "src::app::agent_state",
-            "src::infra::context_store",
-            "src::app::adapters::web::view::cost"
+            "src::app::adapters::web::data_cost",
+            "src::app::adapters::web::view::detail"
           ]
         },
         {
           "component": "message",
           "impact_radius": 92,
           "sample_dependents": [
-            "src::app::adapters::web::panel",
+            "src::app::mcp_tools",
+            "src::app::commands::reload",
             "src::ports::bus",
-            "src::app::agent_state",
-            "src::infra::context_store",
-            "src::app::adapters::web::view::cost"
+            "src::app::adapters::web::data_cost",
+            "src::app::adapters::web::view::detail"
           ]
         },
         {
           "component": "statemachine",
           "impact_radius": 92,
           "sample_dependents": [
-            "src::app::adapters::web::panel",
+            "src::app::mcp_tools",
+            "src::app::commands::reload",
             "src::ports::bus",
-            "src::app::agent_state",
-            "src::infra::context_store",
-            "src::app::adapters::web::view::cost"
+            "src::app::adapters::web::data_cost",
+            "src::app::adapters::web::view::detail"
           ]
         },
         {
           "component": "bus",
           "impact_radius": 74,
           "sample_dependents": [
-            "src::app::adapters::web::panel",
-            "src::infra::context_store",
-            "src::app::adapters::web::view::cost",
-            "src::app::adapters::web::routes::agent_log",
-            "src::app::commands::sm"
+            "src::app::mcp_tools",
+            "src::app::adapters::web::data_cost",
+            "src::app::adapters::web::view::detail",
+            "src::app::adapters::web::routes::panel",
+            "src::app::commands::dashboard"
           ]
         },
         {
           "component": "events",
           "impact_radius": 61,
           "sample_dependents": [
-            "src::app::commands::tui",
-            "src::ports::bus",
-            "src::app::agent_state",
-            "src::infra::memory_store",
-            "src::infra::context_store"
+            "src::app::process_builder",
+            "src::app::message",
+            "src::app::adapters::web::data",
+            "src::app::acp",
+            "src::infra::memory_store"
           ]
         },
         {
           "component": "config_types",
           "impact_radius": 60,
           "sample_dependents": [
-            "src::app::commands::tui",
-            "src::ports::bus",
-            "src::app::agent_state",
-            "src::infra::memory_store",
-            "src::infra::context_store"
+            "src::app::process_builder",
+            "src::app::message",
+            "src::app::adapters::web::data",
+            "src::app::acp",
+            "src::infra::memory_store"
           ]
         },
         {
           "component": "workitem",
           "impact_radius": 60,
           "sample_dependents": [
-            "src::app::commands::tui",
-            "src::ports::bus",
-            "src::app::agent_state",
-            "src::infra::memory_store",
-            "src::infra::context_store"
+            "src::app::process_builder",
+            "src::app::message",
+            "src::app::adapters::web::data",
+            "src::app::acp",
+            "src::infra::memory_store"
           ]
         }
       ],

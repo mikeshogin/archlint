@@ -599,10 +599,10 @@
           "impact_radius": 26,
           "sample_dependents": [
             "src::timer::unix_timer",
-            "src::export::json",
-            "src::export::csv",
-            "src::timer::linux_counters",
-            "src::export::asciidoc"
+            "src::export::markup",
+            "src::export::markdown",
+            "src::benchmark",
+            "src::output::report"
           ]
         },
         {
@@ -610,10 +610,10 @@
           "impact_radius": 26,
           "sample_dependents": [
             "src::timer::unix_timer",
-            "src::export::json",
-            "src::export::csv",
-            "src::timer::linux_counters",
-            "src::export::asciidoc"
+            "src::export::markup",
+            "src::export::markdown",
+            "src::benchmark",
+            "src::output::report"
           ]
         },
         {
@@ -621,87 +621,87 @@
           "impact_radius": 25,
           "sample_dependents": [
             "src::timer::unix_timer",
-            "src::export::json",
-            "src::export::csv",
-            "src::timer::linux_counters",
-            "src::export::asciidoc"
+            "src::export::markup",
+            "src::export::markdown",
+            "src::benchmark",
+            "src::output::report"
           ]
         },
         {
           "component": "exit_code",
           "impact_radius": 25,
           "sample_dependents": [
-            "src::util",
-            "src::export::json",
-            "src::export::csv",
-            "src::timer::linux_counters",
-            "src::export::asciidoc"
+            "src::export::markup",
+            "src::export::markdown",
+            "src::benchmark",
+            "src::output::report",
+            "src::parameter::range_step"
           ]
         },
         {
           "component": "number",
           "impact_radius": 25,
           "sample_dependents": [
-            "src::util",
-            "src::export::json",
-            "src::export::csv",
-            "src::timer::linux_counters",
-            "src::export::asciidoc"
+            "src::export::markup",
+            "src::export::markdown",
+            "src::benchmark",
+            "src::output::report",
+            "src::parameter::range_step"
           ]
         },
         {
           "component": "randomized_environment_offset",
           "impact_radius": 25,
           "sample_dependents": [
-            "src::util",
-            "src::export::json",
-            "src::export::csv",
-            "src::timer::linux_counters",
-            "src::export::asciidoc"
+            "src::export::markup",
+            "src::export::markdown",
+            "src::benchmark",
+            "src::output::report",
+            "src::parameter::range_step"
           ]
         },
         {
           "component": "src::util",
           "impact_radius": 24,
           "sample_dependents": [
-            "src::export::json",
-            "src::export::csv",
-            "src::timer::linux_counters",
-            "src::export::asciidoc",
-            "src::output::progress_bar"
+            "src::export::markup",
+            "src::export::markdown",
+            "src::benchmark",
+            "src::output::report",
+            "src::parameter::range_step"
           ]
         },
         {
           "component": "tests",
           "impact_radius": 24,
           "sample_dependents": [
-            "src::export::json",
-            "src::export::csv",
-            "src::timer::linux_counters",
-            "src::export::asciidoc",
-            "src::output::progress_bar"
+            "src::export::markup",
+            "src::export::markdown",
+            "src::benchmark",
+            "src::output::report",
+            "src::parameter::range_step"
           ]
         },
         {
           "component": "range_step",
           "impact_radius": 23,
           "sample_dependents": [
-            "src::export::json",
-            "src::export::csv",
-            "src::timer::linux_counters",
-            "src::export::asciidoc",
-            "src::output::progress_bar"
+            "src::export::markup",
+            "src::export::markdown",
+            "src::benchmark",
+            "src::output::report",
+            "src::metric"
           ]
         },
         {
           "component": "tokenize",
           "impact_radius": 23,
           "sample_dependents": [
-            "src::export::json",
-            "src::export::csv",
-            "src::timer::linux_counters",
-            "src::export::asciidoc",
-            "src::output::progress_bar"
+            "src::export::markup",
+            "src::export::markdown",
+            "src::benchmark",
+            "src::output::report",
+            "src::metric"
           ]
         }
       ],

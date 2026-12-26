@@ -24,27 +24,27 @@
           "package": "src::main",
           "domains_count": 30,
           "domains": [
-            "src::buffer",
-            "cli",
-            "decoder",
-            "to_curl",
-            "utils",
-            "buffer",
-            "formatting",
-            "src::utils",
+            "nested_json",
+            "src::middleware",
+            "src::request_items",
+            "network_interface",
+            "message_signature",
+            "netrc",
             "middleware",
-            "src::request_items"
+            "decoder",
+            "src::buffer",
+            "redirect"
           ]
         },
         {
           "package": "tests::cases",
           "domains_count": 6,
           "domains": [
-            "download",
-            "compress_request_body",
             "xml",
-            "auth_message_signature",
             "logging",
+            "auth_message_signature",
+            "compress_request_body",
+            "download",
             "unix_socket"
           ]
         },
@@ -52,22 +52,22 @@
           "package": "src::cli",
           "domains_count": 5,
           "domains": [
-            "src::buffer",
+            "src::redacted",
             "src::utils",
             "src::request_items",
             "tests",
-            "src::redacted"
+            "src::buffer"
           ]
         },
         {
           "package": "src::request_items",
           "domains_count": 5,
           "domains": [
-            "RequestItem",
-            "src::nested_json",
             "src::utils",
             "tests",
-            "src::cli"
+            "src::cli",
+            "src::nested_json",
+            "RequestItem"
           ]
         },
         {
@@ -76,49 +76,49 @@
           "domains": [
             "src::middleware",
             "src::utils",
-            "src::netrc",
             "tests",
-            "src::cli"
+            "src::cli",
+            "src::netrc"
           ]
         },
         {
           "package": "src::nested_json",
           "domains_count": 4,
           "domains": [
-            "src::utils",
-            "Token",
             "tests",
-            "PathAction"
+            "PathAction",
+            "Token",
+            "src::utils"
           ]
         },
         {
           "package": "src::to_curl",
           "domains_count": 4,
           "domains": [
+            "tests",
             "src::utils",
             "src::request_items",
-            "src::cli",
-            "tests"
+            "src::cli"
           ]
         },
         {
           "package": "src::redirect",
           "domains_count": 4,
           "domains": [
-            "src::utils",
+            "tests",
             "src::middleware",
-            "src::cli",
-            "tests"
+            "src::utils",
+            "src::cli"
           ]
         },
         {
           "package": "src::download",
           "domains_count": 4,
           "domains": [
-            "src::utils",
-            "src::content_disposition",
+            "src::decoder",
             "tests",
-            "src::decoder"
+            "src::utils",
+            "src::content_disposition"
           ]
         }
       ],
