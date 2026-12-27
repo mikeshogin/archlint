@@ -56,6 +56,20 @@
       "status": "PASSED",
       "packages": [
         {
+          "package": "context_test",
+          "abstractness": 0.0,
+          "instability": 0.5,
+          "distance": 0.5,
+          "nodes_count": 1
+        },
+        {
+          "package": "logger_121",
+          "abstractness": 0.0,
+          "instability": 0.5,
+          "distance": 0.5,
+          "nodes_count": 1
+        },
+        {
           "package": "text",
           "abstractness": 0.0,
           "instability": 0.5,
@@ -63,28 +77,28 @@
           "nodes_count": 1
         },
         {
-          "package": "logfmt",
+          "package": "json",
           "abstractness": 0.0,
           "instability": 0.5,
           "distance": 0.5,
           "nodes_count": 1
         },
         {
-          "package": "stdlog_test",
+          "package": "logger_121_test",
           "abstractness": 0.0,
           "instability": 0.5,
           "distance": 0.5,
           "nodes_count": 1
         },
         {
-          "package": "options_test",
+          "package": "level_test",
           "abstractness": 0.0,
           "instability": 0.5,
           "distance": 0.5,
           "nodes_count": 1
         },
         {
-          "package": "logger_test",
+          "package": "pkg",
           "abstractness": 0.0,
           "instability": 0.5,
           "distance": 0.5,
@@ -98,28 +112,14 @@
           "nodes_count": 1
         },
         {
-          "package": "doc",
+          "package": "styles",
           "abstractness": 0.0,
           "instability": 0.5,
           "distance": 0.5,
           "nodes_count": 1
         },
         {
-          "package": "examples::options::options",
-          "abstractness": 0.0,
-          "instability": 0.5,
-          "distance": 0.5,
-          "nodes_count": 1
-        },
-        {
-          "package": "examples::app::app",
-          "abstractness": 0.0,
-          "instability": 0.5,
-          "distance": 0.5,
-          "nodes_count": 1
-        },
-        {
-          "package": "examples::format::format",
+          "package": "pkg_test",
           "abstractness": 0.0,
           "instability": 0.5,
           "distance": 0.5,
@@ -185,23 +185,31 @@
       "central_nodes": [],
       "peripheral_nodes": [
         {
+          "node": "context_test",
+          "closeness": 0.0
+        },
+        {
+          "node": "logger_121",
+          "closeness": 0.0
+        },
+        {
           "node": "text",
           "closeness": 0.0
         },
         {
-          "node": "logfmt",
+          "node": "json",
           "closeness": 0.0
         },
         {
-          "node": "stdlog_test",
+          "node": "logger_121_test",
           "closeness": 0.0
         },
         {
-          "node": "options_test",
+          "node": "level_test",
           "closeness": 0.0
         },
         {
-          "node": "logger_test",
+          "node": "pkg",
           "closeness": 0.0
         },
         {
@@ -209,19 +217,11 @@
           "closeness": 0.0
         },
         {
-          "node": "doc",
+          "node": "styles",
           "closeness": 0.0
         },
         {
-          "node": "examples::options::options",
-          "closeness": 0.0
-        },
-        {
-          "node": "examples::app::app",
-          "closeness": 0.0
-        },
-        {
-          "node": "examples::format::format",
+          "node": "pkg_test",
           "closeness": 0.0
         }
       ],
@@ -236,23 +236,23 @@
       "influential_count": 0,
       "top_5": [
         {
+          "node": "context_test",
+          "eigenvector": 0.164
+        },
+        {
+          "node": "logger_121",
+          "eigenvector": 0.164
+        },
+        {
           "node": "text",
           "eigenvector": 0.164
         },
         {
-          "node": "logfmt",
+          "node": "json",
           "eigenvector": 0.164
         },
         {
-          "node": "stdlog_test",
-          "eigenvector": 0.164
-        },
-        {
-          "node": "options_test",
-          "eigenvector": 0.164
-        },
-        {
-          "node": "logger_test",
+          "node": "logger_121_test",
           "eigenvector": 0.164
         }
       ]
@@ -342,23 +342,23 @@
       "max_impact": 0,
       "top_impact": [
         {
+          "node": "context_test",
+          "impact": 0
+        },
+        {
+          "node": "logger_121",
+          "impact": 0
+        },
+        {
           "node": "text",
           "impact": 0
         },
         {
-          "node": "logfmt",
+          "node": "json",
           "impact": 0
         },
         {
-          "node": "stdlog_test",
-          "impact": 0
-        },
-        {
-          "node": "options_test",
-          "impact": 0
-        },
-        {
-          "node": "logger_test",
+          "node": "logger_121_test",
           "impact": 0
         }
       ],

@@ -61,7 +61,7 @@
       "status": "WARNING",
       "packages": [
         {
-          "package": "src::error",
+          "package": "src::types",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -79,16 +79,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::types",
-          "abstractness": 0.0,
-          "instability": 0.0,
-          "distance": 1.0,
-          "nodes_count": 1,
-          "zone": "pain",
-          "issue": "Зона боли: конкретный и стабильный"
-        },
-        {
-          "package": "src::FileTypes",
+          "package": "src::error",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -149,18 +140,20 @@
           "nodes_count": 1,
           "zone": "pain",
           "issue": "Зона боли: конкретный и стабильный"
+        },
+        {
+          "package": "util",
+          "abstractness": 0.0,
+          "instability": 0.0,
+          "distance": 1.0,
+          "nodes_count": 1,
+          "zone": "pain",
+          "issue": "Зона боли: конкретный и стабильный"
         }
       ],
       "violations": [
         {
-          "package": "src::util",
-          "abstractness": 0.0,
-          "instability": 0.333,
-          "distance": 0.667,
-          "nodes_count": 1
-        },
-        {
-          "package": "src::error",
+          "package": "src::types",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -178,7 +171,14 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::types",
+          "package": "src::util",
+          "abstractness": 0.0,
+          "instability": 0.333,
+          "distance": 0.667,
+          "nodes_count": 1
+        },
+        {
+          "package": "src::error",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -187,7 +187,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::FileTypes",
+          "package": "color",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -230,9 +230,9 @@
       "description": "Критические узлы (удаление разбивает граф)",
       "status": "WARNING",
       "articulation_points": [
-        "src::main",
+        "src::filetypes",
         "src::theme",
-        "src::filetypes"
+        "src::main"
       ],
       "count": 3,
       "recommendation": "Уменьшить зависимость от критических узлов"
@@ -242,10 +242,6 @@
       "description": "Критические рёбра (удаление разбивает граф)",
       "status": "INFO",
       "bridges": [
-        {
-          "from": "src::filetypes",
-          "to": "src::FileTypes"
-        },
         {
           "from": "src::main",
           "to": "color"
@@ -281,6 +277,10 @@
         {
           "from": "src::theme",
           "to": "src::Theme"
+        },
+        {
+          "from": "src::filetypes",
+          "to": "src::FileTypes"
         }
       ],
       "count": 10
@@ -311,11 +311,11 @@
           "closeness": 0.178
         },
         {
-          "node": "src::util",
+          "node": "src::types",
           "closeness": 0.125
         },
         {
-          "node": "src::types",
+          "node": "src::util",
           "closeness": 0.125
         },
         {
@@ -327,19 +327,19 @@
           "closeness": 0.074
         },
         {
-          "node": "src::FileTypes",
-          "closeness": 0.074
-        },
-        {
           "node": "src::Theme",
           "closeness": 0.074
         },
         {
-          "node": "src::filetypes",
-          "closeness": 0.056
+          "node": "src::FileTypes",
+          "closeness": 0.074
         },
         {
           "node": "src::theme",
+          "closeness": 0.056
+        },
+        {
+          "node": "src::filetypes",
           "closeness": 0.056
         },
         {
@@ -383,11 +383,11 @@
           "eigenvector": 0.577
         },
         {
-          "node": "src::util",
+          "node": "src::types",
           "eigenvector": 0.0
         },
         {
-          "node": "src::types",
+          "node": "src::util",
           "eigenvector": 0.0
         }
       ]
@@ -493,11 +493,11 @@
           "impact": 4
         },
         {
-          "node": "src::util",
+          "node": "src::types",
           "impact": 3
         },
         {
-          "node": "src::types",
+          "node": "src::util",
           "impact": 3
         },
         {
