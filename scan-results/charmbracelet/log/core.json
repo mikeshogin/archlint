@@ -44,39 +44,7 @@
       "status": "PASSED",
       "most_unstable": [
         {
-          "node": "context_test",
-          "instability": 0.5,
-          "ca": 0,
-          "ce": 0
-        },
-        {
-          "node": "logger_121",
-          "instability": 0.5,
-          "ca": 0,
-          "ce": 0
-        },
-        {
           "node": "text",
-          "instability": 0.5,
-          "ca": 0,
-          "ce": 0
-        },
-        {
-          "node": "json",
-          "instability": 0.5,
-          "ca": 0,
-          "ce": 0
-        },
-        {
-          "node": "logger_121_test",
-          "instability": 0.5,
-          "ca": 0,
-          "ce": 0
-        }
-      ],
-      "most_stable": [
-        {
-          "node": "examples::temperature::temperature",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
@@ -88,19 +56,51 @@
           "ce": 0
         },
         {
-          "node": "logger_test",
+          "node": "stdlog_test",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
         },
         {
-          "node": "formatter",
+          "node": "options_test",
+          "instability": 0.5,
+          "ca": 0,
+          "ce": 0
+        },
+        {
+          "node": "logger_test",
+          "instability": 0.5,
+          "ca": 0,
+          "ce": 0
+        }
+      ],
+      "most_stable": [
+        {
+          "node": "options",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
         },
         {
           "node": "context",
+          "instability": 0.5,
+          "ca": 0,
+          "ce": 0
+        },
+        {
+          "node": "pkg",
+          "instability": 0.5,
+          "ca": 0,
+          "ce": 0
+        },
+        {
+          "node": "json",
+          "instability": 0.5,
+          "ca": 0,
+          "ce": 0
+        },
+        {
+          "node": "json_test",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
@@ -174,26 +174,26 @@
       "description": "Компоненты без связей (возможно мертвый код)",
       "status": "WARNING",
       "orphans": [
-        "context_test",
-        "logger_121",
         "text",
-        "json",
-        "logger_121_test",
-        "level_test",
-        "pkg",
-        "level",
-        "styles",
-        "pkg_test",
-        "text_test",
-        "logger",
-        "stdlog",
-        "json_test",
-        "doc",
-        "logger_no121",
-        "options",
-        "logfmt_test",
+        "logfmt",
+        "stdlog_test",
         "options_test",
-        "stdlog_test"
+        "logger_test",
+        "level",
+        "doc",
+        "examples::options::options",
+        "examples::app::app",
+        "examples::format::format",
+        "examples::batch2::batch2",
+        "examples::slog::main",
+        "examples::error::error",
+        "examples::new::new",
+        "examples::log::log",
+        "examples::temperature::temperature",
+        "examples::cookie::cookie",
+        "examples::styles::styles",
+        "examples::oven::oven",
+        "examples::chocolate-chips::chocolate-chips"
       ],
       "orphans_count": 37
     },

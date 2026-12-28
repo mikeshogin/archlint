@@ -62,27 +62,6 @@
           "nodes_count": 5
         },
         {
-          "package": "pkg::report::report",
-          "abstractness": 1.0,
-          "instability": 0.5,
-          "distance": 0.5,
-          "nodes_count": 1
-        },
-        {
-          "package": "pkg::report::report_test",
-          "abstractness": 1.0,
-          "instability": 0.5,
-          "distance": 0.5,
-          "nodes_count": 1
-        },
-        {
-          "package": "pkg::config::config_test",
-          "abstractness": 0.0,
-          "instability": 0.5,
-          "distance": 0.5,
-          "nodes_count": 1
-        },
-        {
           "package": "pkg::config::config",
           "abstractness": 0.0,
           "instability": 0.5,
@@ -90,14 +69,7 @@
           "nodes_count": 1
         },
         {
-          "package": "pkg::threat::threat_test",
-          "abstractness": 0.0,
-          "instability": 0.5,
-          "distance": 0.5,
-          "nodes_count": 1
-        },
-        {
-          "package": "pkg::threat::threat",
+          "package": "pkg::config::config_test",
           "abstractness": 0.0,
           "instability": 0.5,
           "distance": 0.5,
@@ -118,7 +90,35 @@
           "nodes_count": 1
         },
         {
-          "package": "cmd::seclint::main",
+          "package": "pkg::report::report",
+          "abstractness": 1.0,
+          "instability": 0.5,
+          "distance": 0.5,
+          "nodes_count": 1
+        },
+        {
+          "package": "pkg::report::report_test",
+          "abstractness": 1.0,
+          "instability": 0.5,
+          "distance": 0.5,
+          "nodes_count": 1
+        },
+        {
+          "package": "pkg::threat::threat",
+          "abstractness": 0.0,
+          "instability": 0.5,
+          "distance": 0.5,
+          "nodes_count": 1
+        },
+        {
+          "package": "pkg::threat::threat_test",
+          "abstractness": 0.0,
+          "instability": 0.5,
+          "distance": 0.5,
+          "nodes_count": 1
+        },
+        {
+          "package": "pkg::classifier::classifier",
           "abstractness": 0.0,
           "instability": 1.0,
           "distance": 0.0,
@@ -144,11 +144,11 @@
       "threshold": 0.1,
       "low_clustering_nodes": [
         {
-          "node": "cmd::seclint::main",
+          "node": "pkg::classifier::classifier",
           "coefficient": 0.0
         },
         {
-          "node": "pkg::classifier::classifier",
+          "node": "cmd::seclint::main",
           "coefficient": 0.0
         },
         {
@@ -243,15 +243,7 @@
           "closeness": 0.071
         },
         {
-          "node": "cmd::seclint::main",
-          "closeness": 0.0
-        },
-        {
-          "node": "pkg::report::report",
-          "closeness": 0.0
-        },
-        {
-          "node": "pkg::report::report_test",
+          "node": "pkg::config::config",
           "closeness": 0.0
         },
         {
@@ -259,7 +251,15 @@
           "closeness": 0.0
         },
         {
-          "node": "pkg::config::config",
+          "node": "pkg::classifier::classifier",
+          "closeness": 0.0
+        },
+        {
+          "node": "pkg::classifier::classifier_test",
+          "closeness": 0.0
+        },
+        {
+          "node": "pkg::audit::audit",
           "closeness": 0.0
         }
       ],
