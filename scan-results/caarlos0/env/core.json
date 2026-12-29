@@ -44,39 +44,7 @@
       "status": "PASSED",
       "most_unstable": [
         {
-          "node": "example_test",
-          "instability": 0.5,
-          "ca": 0,
-          "ce": 0
-        },
-        {
-          "node": "env",
-          "instability": 0.5,
-          "ca": 0,
-          "ce": 0
-        },
-        {
-          "node": "env_tomap_windows_test",
-          "instability": 0.5,
-          "ca": 0,
-          "ce": 0
-        },
-        {
-          "node": "env_tomap_test",
-          "instability": 0.5,
-          "ca": 0,
-          "ce": 0
-        },
-        {
-          "node": "error",
-          "instability": 0.5,
-          "ca": 0,
-          "ce": 0
-        }
-      ],
-      "most_stable": [
-        {
-          "node": "scalar_slice_consumed_test",
+          "node": "env_tomap_windows",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
@@ -88,19 +56,51 @@
           "ce": 0
         },
         {
+          "node": "error",
+          "instability": 0.5,
+          "ca": 0,
+          "ce": 0
+        },
+        {
+          "node": "env",
+          "instability": 0.5,
+          "ca": 0,
+          "ce": 0
+        },
+        {
+          "node": "scalar_slice_io_test",
+          "instability": 0.5,
+          "ca": 0,
+          "ce": 0
+        }
+      ],
+      "most_stable": [
+        {
+          "node": "example_test",
+          "instability": 0.5,
+          "ca": 0,
+          "ce": 0
+        },
+        {
           "node": "env_tomap",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
         },
         {
-          "node": "env_tomap_windows",
+          "node": "env_test",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
         },
         {
-          "node": "env_test",
+          "node": "env_tomap_test",
+          "instability": 0.5,
+          "ca": 0,
+          "ce": 0
+        },
+        {
+          "node": "scalar_slice_consumed_test",
           "instability": 0.5,
           "ca": 0,
           "ce": 0
@@ -174,18 +174,18 @@
       "description": "Компоненты без связей (возможно мертвый код)",
       "status": "WARNING",
       "orphans": [
-        "example_test",
-        "env",
-        "env_tomap_windows_test",
-        "env_tomap_test",
-        "error",
-        "slice_pointer_defaults_test",
-        "scalar_slice_io_test",
-        "scalar_slice_consumed_test",
-        "scalar_slice_test",
-        "env_tomap",
         "env_tomap_windows",
-        "env_test"
+        "scalar_slice_test",
+        "error",
+        "env",
+        "scalar_slice_io_test",
+        "env_tomap_windows_test",
+        "slice_pointer_defaults_test",
+        "example_test",
+        "env_tomap",
+        "env_test",
+        "env_tomap_test",
+        "scalar_slice_consumed_test"
       ],
       "orphans_count": 12
     },
