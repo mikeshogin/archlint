@@ -596,110 +596,110 @@
           "component": "si",
           "impact_radius": 26,
           "sample_dependents": [
-            "src::export::orgmode",
-            "src::timer::unix_timer",
-            "src::quantity",
-            "src::output::progress_bar",
-            "src::export::asciidoc"
+            "src::options",
+            "src::benchmark::benchmark_result",
+            "src::export",
+            "src::timer::windows_timer",
+            "src::output::progress_bar"
           ]
         },
         {
           "component": "statistics",
           "impact_radius": 26,
           "sample_dependents": [
-            "src::export::orgmode",
-            "src::timer::unix_timer",
-            "src::quantity",
-            "src::output::progress_bar",
-            "src::export::asciidoc"
+            "src::options",
+            "src::benchmark::benchmark_result",
+            "src::export",
+            "src::timer::windows_timer",
+            "src::output::progress_bar"
           ]
         },
         {
           "component": "src::quantity",
           "impact_radius": 25,
           "sample_dependents": [
-            "src::export::orgmode",
-            "src::timer::unix_timer",
-            "src::output::progress_bar",
-            "src::export::asciidoc",
-            "src::timer::windows_timer"
+            "src::options",
+            "src::benchmark::benchmark_result",
+            "src::export",
+            "src::timer::windows_timer",
+            "src::output::progress_bar"
           ]
         },
         {
           "component": "exit_code",
           "impact_radius": 25,
           "sample_dependents": [
-            "src::export::orgmode",
-            "src::output::progress_bar",
-            "src::export::asciidoc",
-            "src::parameter",
-            "src::export::markdown"
+            "src::parameter::range_step",
+            "src::options",
+            "src::benchmark::benchmark_result",
+            "src::export",
+            "src::util"
           ]
         },
         {
           "component": "number",
           "impact_radius": 25,
           "sample_dependents": [
-            "src::export::orgmode",
-            "src::output::progress_bar",
-            "src::export::asciidoc",
-            "src::parameter",
-            "src::export::markdown"
+            "src::parameter::range_step",
+            "src::options",
+            "src::benchmark::benchmark_result",
+            "src::export",
+            "src::util"
           ]
         },
         {
           "component": "randomized_environment_offset",
           "impact_radius": 25,
           "sample_dependents": [
-            "src::export::orgmode",
-            "src::output::progress_bar",
-            "src::export::asciidoc",
-            "src::parameter",
-            "src::export::markdown"
+            "src::parameter::range_step",
+            "src::options",
+            "src::benchmark::benchmark_result",
+            "src::export",
+            "src::util"
           ]
         },
         {
           "component": "src::util",
           "impact_radius": 24,
           "sample_dependents": [
-            "src::export::orgmode",
-            "src::output::progress_bar",
-            "src::export::asciidoc",
-            "src::parameter",
-            "src::export::markdown"
+            "src::parameter::range_step",
+            "src::options",
+            "src::benchmark::benchmark_result",
+            "src::export",
+            "src::parameter"
           ]
         },
         {
           "component": "tests",
           "impact_radius": 24,
           "sample_dependents": [
-            "src::export::orgmode",
-            "src::output::progress_bar",
-            "src::export::asciidoc",
-            "src::shell_syntax",
-            "src::quantity::statistics"
+            "src::parameter::range_step",
+            "src::options",
+            "src::benchmark::benchmark_result",
+            "src::export",
+            "src::output::progress_bar"
           ]
         },
         {
           "component": "range_step",
           "impact_radius": 23,
           "sample_dependents": [
-            "src::export::orgmode",
-            "src::output::progress_bar",
-            "src::export::asciidoc",
+            "src::options",
+            "src::benchmark::benchmark_result",
+            "src::export",
             "src::parameter",
-            "src::export::markdown"
+            "src::output::progress_bar"
           ]
         },
         {
           "component": "tokenize",
           "impact_radius": 23,
           "sample_dependents": [
-            "src::export::orgmode",
-            "src::output::progress_bar",
-            "src::export::asciidoc",
+            "src::options",
+            "src::benchmark::benchmark_result",
+            "src::export",
             "src::parameter",
-            "src::export::markdown"
+            "src::output::progress_bar"
           ]
         }
       ],
