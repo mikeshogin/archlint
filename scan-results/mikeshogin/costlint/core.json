@@ -50,13 +50,7 @@
           "ce": 10
         },
         {
-          "node": "pkg::predict::predict",
-          "instability": 1.0,
-          "ca": 0,
-          "ce": 2
-        },
-        {
-          "node": "pkg::daily::daily",
+          "node": "pkg::reporter::reporter",
           "instability": 1.0,
           "ca": 0,
           "ce": 1
@@ -66,6 +60,12 @@
           "instability": 1.0,
           "ca": 0,
           "ce": 1
+        },
+        {
+          "node": "pkg::predict::predict",
+          "instability": 1.0,
+          "ca": 0,
+          "ce": 2
         },
         {
           "node": "pkg::feature::feature",
@@ -174,13 +174,13 @@
       "description": "Компоненты без связей (возможно мертвый код)",
       "status": "WARNING",
       "orphans": [
-        "pkg::cache::cache",
-        "pkg::telemetry::telemetry",
-        "pkg::perf::perf",
         "pkg::counter::tiktoken",
         "pkg::counter::counter",
+        "pkg::telemetry::telemetry",
         "pkg::pricing::subscription",
-        "pkg::pricing::pricing"
+        "pkg::pricing::pricing",
+        "pkg::cache::cache",
+        "pkg::perf::perf"
       ],
       "orphans_count": 7
     },

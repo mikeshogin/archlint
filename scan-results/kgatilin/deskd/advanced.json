@@ -39,9 +39,9 @@
       "name": "modularity",
       "description": "Модульность графа должна быть >= 0.3",
       "status": "PASSED",
-      "modularity": 0.578,
+      "modularity": 0.575,
       "threshold": 0.3,
-      "communities_count": 30
+      "communities_count": 29
     },
     {
       "name": "abstractness",
@@ -61,7 +61,7 @@
       "status": "WARNING",
       "packages": [
         {
-          "package": "src::ports::bus_wire",
+          "package": "src::ports::bus",
           "abstractness": 1.0,
           "instability": 1.0,
           "distance": 1.0,
@@ -79,7 +79,7 @@
           "issue": "Зона бесполезности: абстрактный и нестабильный"
         },
         {
-          "package": "src::ports::bus",
+          "package": "src::ports::bus_wire",
           "abstractness": 1.0,
           "instability": 1.0,
           "distance": 1.0,
@@ -97,7 +97,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "bus",
+          "package": "app",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -115,7 +115,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "context",
+          "package": "domain",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -124,7 +124,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "instance",
+          "package": "infra",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -133,7 +133,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "task",
+          "package": "src::agent_registry",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -142,7 +142,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::__diag_details",
+          "package": "src::process_builder",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -152,13 +152,6 @@
         }
       ],
       "violations": [
-        {
-          "package": "src::infra",
-          "abstractness": 0.0,
-          "instability": 0.407,
-          "distance": 0.593,
-          "nodes_count": 1
-        },
         {
           "package": "src::app",
           "abstractness": 0.0,
@@ -176,11 +169,22 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::domain",
-          "abstractness": 0.0,
-          "instability": 0.211,
-          "distance": 0.789,
-          "nodes_count": 1
+          "package": "src::ports::bus",
+          "abstractness": 1.0,
+          "instability": 1.0,
+          "distance": 1.0,
+          "nodes_count": 1,
+          "zone": "uselessness",
+          "issue": "Зона бесполезности: абстрактный и нестабильный"
+        },
+        {
+          "package": "src::ports::store",
+          "abstractness": 1.0,
+          "instability": 1.0,
+          "distance": 1.0,
+          "nodes_count": 1,
+          "zone": "uselessness",
+          "issue": "Зона бесполезности: абстрактный и нестабильный"
         },
         {
           "package": "src::ports::bus_wire",
@@ -202,43 +206,43 @@
       "threshold": 0.1,
       "low_clustering_nodes": [
         {
-          "node": "src::main",
+          "node": "src::lib",
           "coefficient": 0.0
         },
         {
-          "node": "src::infra::context_store",
+          "node": "src::app::acp",
           "coefficient": 0.0
         },
         {
-          "node": "src::infra::dto::instance",
+          "node": "src::app::session_discover",
           "coefficient": 0.0
         },
         {
-          "node": "src::infra::dto::config",
+          "node": "src::app::timeout_sweep",
           "coefficient": 0.0
         },
         {
-          "node": "src::infra::dto::task",
+          "node": "src::app::bus",
           "coefficient": 0.0
         },
         {
-          "node": "src::infra::dto",
+          "node": "src::app::a2a_server",
           "coefficient": 0.0
         },
         {
-          "node": "src::infra::dto::bus",
+          "node": "src::app::agent_process",
           "coefficient": 0.0
         },
         {
-          "node": "src::infra::unix_bus",
+          "node": "src::app::mcp",
           "coefficient": 0.0
         },
         {
-          "node": "src::infra::diag",
+          "node": "src::app::transcript_extractor::parser",
           "coefficient": 0.0
         },
         {
-          "node": "src::infra::bus_server",
+          "node": "src::app::transcript_extractor::event_store",
           "coefficient": 0.0
         }
       ],
@@ -260,25 +264,25 @@
       "status": "WARNING",
       "articulation_points": [
         "deskd",
-        "src::domain",
         "src::infra",
-        "src::app::adapters::web::state",
-        "src::app::adapters::web::router",
-        "src::app::adapters::web::routes::github_webhook",
-        "src::app::adapters::web",
-        "src::app::adapters::web::routes",
-        "src::app::adapters::web::view",
-        "src::app::commands",
-        "src::app::adapters::web::auth",
-        "session",
+        "src::app::transcript_extractor",
+        "src::app::process_builder",
+        "src::app::agent",
+        "src::app::agent_process",
+        "src::app::mcp_service",
+        "src::app::adapters::federation::peer",
+        "src::app::adapters::federation::hub",
         "src::lib",
         "config",
         "src::infra::dto",
-        "src::app::adapters",
-        "src::config",
-        "src::app::adapters::telegram",
-        "src::app::agent",
-        "src::app::agent_process"
+        "src::app::adapters::web::view",
+        "src::app::adapters::web::routes",
+        "src::app::adapters::web",
+        "src::app::commands",
+        "src::app::adapters::web::auth",
+        "session",
+        "src::ports",
+        "src::infra::diag"
       ],
       "count": 38,
       "recommendation": "Уменьшить зависимость от критических узлов"
@@ -288,22 +292,6 @@
       "description": "Критические рёбра (удаление разбивает граф)",
       "status": "INFO",
       "bridges": [
-        {
-          "from": "tests::launch_mode_serve",
-          "to": "deskd"
-        },
-        {
-          "from": "tests::systemd_unit_persistent",
-          "to": "deskd"
-        },
-        {
-          "from": "tests::reload_hot",
-          "to": "deskd"
-        },
-        {
-          "from": "tests::a2a_cross_instance",
-          "to": "deskd"
-        },
         {
           "from": "tests::message_bus_trait",
           "to": "deskd"
@@ -317,7 +305,7 @@
           "to": "deskd"
         },
         {
-          "from": "tests::web_adapter",
+          "from": "tests::bus_integration",
           "to": "deskd"
         },
         {
@@ -325,7 +313,31 @@
           "to": "deskd"
         },
         {
+          "from": "tests::workflow_transitions",
+          "to": "deskd"
+        },
+        {
           "from": "tests::web_panel",
+          "to": "deskd"
+        },
+        {
+          "from": "tests::a2a_cross_instance",
+          "to": "deskd"
+        },
+        {
+          "from": "tests::web_dashboard_chart",
+          "to": "deskd"
+        },
+        {
+          "from": "tests::web_adapter",
+          "to": "deskd"
+        },
+        {
+          "from": "tests::systemd_unit_persistent",
+          "to": "deskd"
+        },
+        {
+          "from": "tests::reload_hot",
           "to": "deskd"
         },
         {
@@ -337,7 +349,7 @@
           "to": "deskd"
         },
         {
-          "from": "tests::workflow_transitions",
+          "from": "tests::launch_mode_serve",
           "to": "deskd"
         },
         {
@@ -345,28 +357,20 @@
           "to": "deskd"
         },
         {
-          "from": "tests::web_dashboard_chart",
-          "to": "deskd"
+          "from": "src::lib",
+          "to": "app"
         },
         {
-          "from": "tests::bus_integration",
-          "to": "deskd"
-        },
-        {
-          "from": "src::main",
-          "to": "deskd"
-        },
-        {
-          "from": "src::main",
-          "to": "tests"
-        },
-        {
-          "from": "src::infra::dto::context",
-          "to": "src::domain"
-        },
-        {
-          "from": "src::infra::dto",
+          "from": "src::lib",
           "to": "config"
+        },
+        {
+          "from": "src::lib",
+          "to": "domain"
+        },
+        {
+          "from": "src::lib",
+          "to": "infra"
         }
       ],
       "count": 220
@@ -627,110 +631,110 @@
           "component": "tests",
           "impact_radius": 124,
           "sample_dependents": [
-            "src::app::adapters::web::auth::magic_link",
-            "src::infra::memory_store",
-            "src::infra::dto::bus",
-            "src::app::adapters::web::view",
-            "src::app::schedule"
+            "src::infra::task_store",
+            "src::app::adapters::federation::preflight",
+            "src::app::commands::schedule",
+            "src::app::adapters::web::panel",
+            "src::app::adapters::web::view::cards"
           ]
         },
         {
           "component": "task",
           "impact_radius": 95,
           "sample_dependents": [
-            "src::app::adapters::web::routes::metrics",
-            "src::infra::dto::bus",
-            "src::infra::memory_store",
-            "src::app::adapters::web::view",
-            "src::app::schedule"
+            "src::infra::task_store",
+            "src::app::adapters::web::panel",
+            "src::app::commands::schedule",
+            "src::app::adapters::web::view::cards",
+            "src::app::timeout_sweep"
           ]
         },
         {
           "component": "context",
           "impact_radius": 94,
           "sample_dependents": [
-            "src::app::adapters::web::routes::metrics",
-            "src::infra::dto::bus",
-            "src::infra::memory_store",
-            "src::app::adapters::web::state",
-            "src::app::schedule"
+            "src::infra::task_store",
+            "src::app::adapters::web::panel",
+            "src::app::commands::schedule",
+            "src::app::adapters::web::view::cards",
+            "src::app::timeout_sweep"
           ]
         },
         {
           "component": "agent",
           "impact_radius": 93,
           "sample_dependents": [
-            "src::app::adapters::web::routes::metrics",
-            "src::infra::dto::bus",
-            "src::infra::memory_store",
-            "src::app::adapters::web::state",
-            "src::app::schedule"
+            "src::infra::task_store",
+            "src::app::adapters::web::panel",
+            "src::app::commands::schedule",
+            "src::app::adapters::web::view::cards",
+            "src::app::timeout_sweep"
           ]
         },
         {
           "component": "message",
           "impact_radius": 92,
           "sample_dependents": [
-            "src::app::adapters::web::routes::metrics",
-            "src::infra::dto::bus",
-            "src::infra::memory_store",
-            "src::app::adapters::web::state",
-            "src::app::schedule"
+            "src::infra::task_store",
+            "src::app::adapters::web::panel",
+            "src::app::commands::schedule",
+            "src::app::adapters::web::view::cards",
+            "src::app::timeout_sweep"
           ]
         },
         {
           "component": "statemachine",
           "impact_radius": 92,
           "sample_dependents": [
-            "src::app::adapters::web::routes::metrics",
-            "src::infra::dto::bus",
-            "src::infra::memory_store",
-            "src::app::adapters::web::state",
-            "src::app::schedule"
+            "src::infra::task_store",
+            "src::app::adapters::web::panel",
+            "src::app::commands::schedule",
+            "src::app::adapters::web::view::cards",
+            "src::app::timeout_sweep"
           ]
         },
         {
           "component": "bus",
           "impact_radius": 74,
           "sample_dependents": [
-            "src::app::adapters::web::routes::metrics",
-            "src::infra::dto::bus",
-            "src::infra::memory_store",
-            "src::app::adapters::web::state",
-            "src::app::schedule"
+            "src::app::adapters::web::panel",
+            "src::app::commands::schedule",
+            "src::app::adapters::web::view::cards",
+            "src::app::timeout_sweep",
+            "src::app::serve"
           ]
         },
         {
           "component": "events",
           "impact_radius": 61,
           "sample_dependents": [
-            "src::infra::memory_store",
-            "src::infra::dto::bus",
-            "src::app::adapters::web::data_cost",
-            "src::infra::dto::context",
-            "src::config"
+            "src::infra::task_store",
+            "src::app::commands::bus",
+            "src::app::commands::schedule",
+            "src::app::transcript_extractor",
+            "src::app::timeout_sweep"
           ]
         },
         {
           "component": "config_types",
           "impact_radius": 60,
           "sample_dependents": [
-            "src::infra::memory_store",
-            "src::infra::dto::bus",
-            "src::app::adapters::web::data_cost",
-            "src::infra::dto::context",
-            "src::config"
+            "src::infra::task_store",
+            "src::app::commands::bus",
+            "src::app::commands::schedule",
+            "src::app::timeout_sweep",
+            "src::app::config_changeset"
           ]
         },
         {
           "component": "workitem",
           "impact_radius": 60,
           "sample_dependents": [
-            "src::infra::memory_store",
-            "src::infra::dto::bus",
-            "src::app::adapters::web::data_cost",
-            "src::infra::dto::context",
-            "src::config"
+            "src::infra::task_store",
+            "src::app::commands::bus",
+            "src::app::commands::schedule",
+            "src::app::timeout_sweep",
+            "src::app::config_changeset"
           ]
         }
       ],

@@ -65,21 +65,21 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "pkg::metrics::nlp",
+          "package": "pkg::analyzer::analyzer_test",
           "abstractness": 0.0,
           "instability": 0.5,
           "distance": 0.5,
           "nodes_count": 1
         },
         {
-          "package": "pkg::metrics::domain",
+          "package": "pkg::validator::validator",
           "abstractness": 0.0,
           "instability": 0.5,
           "distance": 0.5,
           "nodes_count": 1
         },
         {
-          "package": "pkg::metrics::basic",
+          "package": "pkg::config::config",
           "abstractness": 0.0,
           "instability": 0.5,
           "distance": 0.5,
@@ -100,13 +100,6 @@
           "nodes_count": 1
         },
         {
-          "package": "pkg::analyzer::analyzer_test",
-          "abstractness": 0.0,
-          "instability": 0.5,
-          "distance": 0.5,
-          "nodes_count": 1
-        },
-        {
           "package": "pkg::template::template_test",
           "abstractness": 0.0,
           "instability": 0.5,
@@ -121,7 +114,14 @@
           "nodes_count": 1
         },
         {
-          "package": "pkg::config::config",
+          "package": "pkg::metrics::basic",
+          "abstractness": 0.0,
+          "instability": 0.5,
+          "distance": 0.5,
+          "nodes_count": 1
+        },
+        {
+          "package": "pkg::metrics::nlp",
           "abstractness": 0.0,
           "instability": 0.5,
           "distance": 0.5,
@@ -153,10 +153,6 @@
           "coefficient": 0.0
         },
         {
-          "node": "pkg::perf::perf",
-          "coefficient": 0.0
-        },
-        {
           "node": "pkg::analyzer::analyzer",
           "coefficient": 0.0
         },
@@ -165,11 +161,15 @@
           "coefficient": 0.0
         },
         {
-          "node": "pkg::server::server",
+          "node": "pkg::router::router",
           "coefficient": 0.0
         },
         {
-          "node": "pkg::router::router",
+          "node": "pkg::perf::perf",
+          "coefficient": 0.0
+        },
+        {
+          "node": "pkg::server::server",
           "coefficient": 0.0
         },
         {
@@ -239,16 +239,16 @@
           "to": "pkg/trend"
         },
         {
+          "from": "pkg::analyzer::analyzer",
+          "to": "pkg/score"
+        },
+        {
           "from": "pkg::telemetry::telemetry",
           "to": "pkg/analyzer"
         },
         {
           "from": "pkg::score::score",
           "to": "pkg/metrics"
-        },
-        {
-          "from": "pkg::analyzer::analyzer",
-          "to": "pkg/score"
         },
         {
           "from": "pkg::middleware::middleware",

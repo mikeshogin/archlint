@@ -24,28 +24,28 @@
           "package": "src::main",
           "domains_count": 30,
           "domains": [
-            "session",
-            "src::session",
-            "netrc",
-            "content_disposition",
-            "src::auth",
-            "error_reporting",
-            "utils",
+            "src::utils",
             "src::buffer",
+            "network_interface",
             "printer",
-            "network_interface"
+            "redacted",
+            "src::request_items",
+            "buffer",
+            "request_items",
+            "src::session",
+            "decoder"
           ]
         },
         {
           "package": "tests::cases",
           "domains_count": 6,
           "domains": [
-            "compress_request_body",
-            "download",
             "xml",
+            "unix_socket",
             "auth_message_signature",
+            "compress_request_body",
             "logging",
-            "unix_socket"
+            "download"
           ]
         },
         {
@@ -54,20 +54,9 @@
           "domains": [
             "src::utils",
             "src::cli",
-            "tests",
+            "src::netrc",
             "src::middleware",
-            "src::netrc"
-          ]
-        },
-        {
-          "package": "src::cli",
-          "domains_count": 5,
-          "domains": [
-            "src::utils",
-            "src::buffer",
-            "src::request_items",
-            "tests",
-            "src::redacted"
+            "tests"
           ]
         },
         {
@@ -76,8 +65,19 @@
           "domains": [
             "src::utils",
             "src::cli",
-            "src::nested_json",
             "RequestItem",
+            "tests",
+            "src::nested_json"
+          ]
+        },
+        {
+          "package": "src::cli",
+          "domains_count": 5,
+          "domains": [
+            "src::utils",
+            "src::buffer",
+            "src::redacted",
+            "src::request_items",
             "tests"
           ]
         },
@@ -86,9 +86,9 @@
           "domains_count": 4,
           "domains": [
             "src::utils",
-            "tests",
+            "src::cli",
             "src::request_items",
-            "src::cli"
+            "tests"
           ]
         },
         {
@@ -96,29 +96,29 @@
           "domains_count": 4,
           "domains": [
             "src::utils",
-            "PathAction",
+            "Token",
             "tests",
-            "Token"
-          ]
-        },
-        {
-          "package": "src::redirect",
-          "domains_count": 4,
-          "domains": [
-            "src::utils",
-            "tests",
-            "src::middleware",
-            "src::cli"
+            "PathAction"
           ]
         },
         {
           "package": "src::download",
           "domains_count": 4,
           "domains": [
-            "src::decoder",
-            "src::content_disposition",
             "src::utils",
-            "tests"
+            "tests",
+            "src::content_disposition",
+            "src::decoder"
+          ]
+        },
+        {
+          "package": "src::redirect",
+          "domains_count": 4,
+          "domains": [
+            "src::middleware",
+            "src::cli",
+            "tests",
+            "src::utils"
           ]
         }
       ],

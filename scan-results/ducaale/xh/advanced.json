@@ -61,7 +61,7 @@
       "status": "WARNING",
       "packages": [
         {
-          "package": "src::middleware",
+          "package": "src::redacted",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -70,7 +70,7 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::redacted",
+          "package": "src::middleware",
           "abstractness": 0.0,
           "instability": 0.0,
           "distance": 1.0,
@@ -162,11 +162,13 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::cli",
+          "package": "src::redacted",
           "abstractness": 0.0,
-          "instability": 0.455,
-          "distance": 0.545,
-          "nodes_count": 1
+          "instability": 0.0,
+          "distance": 1.0,
+          "nodes_count": 1,
+          "zone": "pain",
+          "issue": "Зона боли: конкретный и стабильный"
         },
         {
           "package": "src::middleware",
@@ -178,13 +180,11 @@
           "issue": "Зона боли: конкретный и стабильный"
         },
         {
-          "package": "src::redacted",
+          "package": "src::cli",
           "abstractness": 0.0,
-          "instability": 0.0,
-          "distance": 1.0,
-          "nodes_count": 1,
-          "zone": "pain",
-          "issue": "Зона боли: конкретный и стабильный"
+          "instability": 0.455,
+          "distance": 0.545,
+          "nodes_count": 1
         },
         {
           "package": "auth_message_signature",
@@ -214,16 +214,16 @@
           "coefficient": 0.0
         },
         {
-          "node": "src::main",
-          "coefficient": 0.028
-        },
-        {
           "node": "src::formatting::palette",
           "coefficient": 0.0
         },
         {
           "node": "src::formatting",
           "coefficient": 0.0
+        },
+        {
+          "node": "src::main",
+          "coefficient": 0.028
         },
         {
           "node": "tests::prelude",
@@ -252,10 +252,10 @@
       "articulation_points": [
         "tests::prelude",
         "src::main",
+        "tests",
         "src::formatting::palette",
         "src::formatting",
         "src::printer",
-        "tests",
         "src::buffer",
         "src::nested_json",
         "src::request_items",
@@ -273,11 +273,15 @@
       "status": "INFO",
       "bridges": [
         {
-          "from": "tests::cases::xml",
+          "from": "tests::cases::unix_socket",
           "to": "tests::prelude"
         },
         {
-          "from": "tests::cases::unix_socket",
+          "from": "tests::cases::logging",
+          "to": "tests::prelude"
+        },
+        {
+          "from": "tests::cases::xml",
           "to": "tests::prelude"
         },
         {
@@ -285,7 +289,7 @@
           "to": "tests::prelude"
         },
         {
-          "from": "tests::cases::logging",
+          "from": "tests::cases::download",
           "to": "tests::prelude"
         },
         {
@@ -313,10 +317,6 @@
           "to": "xml"
         },
         {
-          "from": "tests::cases::download",
-          "to": "tests::prelude"
-        },
-        {
           "from": "tests::cli",
           "to": "cases"
         },
@@ -329,28 +329,28 @@
           "to": "prelude"
         },
         {
-          "from": "src::main",
-          "to": "auth"
+          "from": "src::redacted",
+          "to": "src::cli"
         },
         {
-          "from": "src::main",
-          "to": "buffer"
+          "from": "src::message_signature",
+          "to": "tests"
         },
         {
-          "from": "src::main",
-          "to": "cli"
+          "from": "src::request_items",
+          "to": "RequestItem"
         },
         {
-          "from": "src::main",
-          "to": "content_disposition"
+          "from": "src::buffer",
+          "to": "imp"
         },
         {
-          "from": "src::main",
-          "to": "decoder"
+          "from": "src::nested_json",
+          "to": "PathAction"
         },
         {
-          "from": "src::main",
-          "to": "download"
+          "from": "src::nested_json",
+          "to": "Token"
         }
       ],
       "count": 46
@@ -405,11 +405,11 @@
           "closeness": 0.048
         },
         {
-          "node": "src::nested_json",
+          "node": "src::middleware",
           "closeness": 0.046
         },
         {
-          "node": "src::middleware",
+          "node": "src::nested_json",
           "closeness": 0.046
         },
         {
@@ -485,8 +485,8 @@
           "tests",
           "src::utils",
           "src::cli",
-          "src::request_items",
-          "src::to_curl"
+          "src::to_curl",
+          "src::request_items"
         ]
       ],
       "large_cliques_count": 1,
@@ -594,15 +594,15 @@
           "impact": 14
         },
         {
+          "node": "imp",
+          "impact": 9
+        },
+        {
           "node": "PathAction",
           "impact": 9
         },
         {
           "node": "Token",
-          "impact": 9
-        },
-        {
-          "node": "imp",
           "impact": 9
         }
       ],
