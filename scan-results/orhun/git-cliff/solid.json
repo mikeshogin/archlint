@@ -24,78 +24,78 @@
           "package": "git-cliff-core::src::lib",
           "domains_count": 18,
           "domains": [
-            "repo",
+            "commit",
             "config",
+            "markdown",
+            "contributor",
             "statistics",
             "release",
+            "changelog",
             "embed",
-            "tag",
-            "summary",
-            "tracing_indicatif",
-            "contributor",
-            "command"
+            "remote",
+            "tag"
           ]
         },
         {
           "package": "git-cliff-core::src::remote",
           "domains_count": 17,
           "domains": [
-            "git-cliff-core::error",
-            "azure_devops",
-            "reqwest",
-            "dyn_clone",
-            "git-cliff-core::contributor",
-            "gitea",
-            "bitbucket",
-            "serde",
             "etcetera",
-            "time"
+            "git-cliff-core::config",
+            "gitea",
+            "git-cliff-core::contributor",
+            "github",
+            "reqwest",
+            "azure_devops",
+            "secrecy",
+            "bitbucket",
+            "serde"
           ]
         },
         {
           "package": "git-cliff-core::src::changelog",
           "domains_count": 12,
           "domains": [
-            "pretty_assertions",
-            "git-cliff-core::error",
-            "git-cliff-core::remote",
-            "test",
-            "git-cliff-core::commit",
-            "git-cliff-core::process",
-            "git-cliff-core::template",
-            "git-cliff-core::release",
+            "git-cliff-core::config",
             "git-cliff-core::embed",
-            "git-cliff-core::summary"
+            "git-cliff-core::remote",
+            "regex",
+            "git-cliff-core::commit",
+            "pretty_assertions",
+            "git-cliff-core::template",
+            "git-cliff-core::summary",
+            "git-cliff-core::error",
+            "git-cliff-core::process"
           ]
         },
         {
           "package": "git-cliff-core::src::config",
           "domains_count": 12,
           "domains": [
-            "pretty_assertions",
-            "git-cliff-core::error",
-            "test",
-            "temp_dir",
-            "serde_pattern",
-            "secrecy",
             "etcetera",
             "git-cliff-core::embed",
+            "regex",
+            "secrecy",
+            "serde",
+            "pretty_assertions",
             "git-cliff-core::template",
-            "regex"
+            "serde_pattern",
+            "git-cliff-core::error",
+            "temp_dir"
           ]
         },
         {
           "package": "git-cliff::src::lib",
           "domains_count": 11,
           "domains": [
-            "update_informer",
-            "pretty_assertions",
             "temp_dir",
-            "file",
             "git_cliff_core",
+            "logger",
             "tests",
-            "args",
+            "update_informer",
             "clap",
+            "pretty_assertions",
+            "args",
             "config_path",
             "glob"
           ]
@@ -104,78 +104,78 @@
           "package": "git-cliff-core::src::release",
           "domains_count": 11,
           "domains": [
-            "serde_json",
-            "pretty_assertions",
-            "git-cliff-core::error",
+            "git-cliff-core::config",
+            "git-cliff-core::remote",
+            "serde",
             "git-cliff-core::commit",
             "next_version",
-            "test",
-            "git-cliff-core::remote",
+            "pretty_assertions",
+            "serde_json",
             "semver",
             "git-cliff-core::statistics",
-            "git-cliff-core::config"
+            "git-cliff-core::error"
           ]
         },
         {
           "package": "git-cliff-core::src::repo",
           "domains_count": 11,
           "domains": [
-            "git-cliff-core::error",
-            "url",
-            "git-cliff-core::commit",
-            "test",
-            "temp_dir",
-            "git-cliff-core::tag",
             "git2",
-            "indexmap",
             "git-cliff-core::config",
-            "regex"
+            "git-cliff-core::tag",
+            "regex",
+            "git-cliff-core::commit",
+            "url",
+            "indexmap",
+            "git-cliff-core::error",
+            "temp_dir",
+            "glob"
           ]
         },
         {
           "package": "git-cliff-core::src::template",
           "domains_count": 11,
           "domains": [
-            "serde_json",
-            "git-cliff-core::error",
-            "test",
-            "git-cliff-core::commit",
-            "semver",
-            "indexmap",
-            "git-cliff-core::release",
             "git-cliff-core::config",
             "regex",
-            "tera"
+            "serde",
+            "git-cliff-core::commit",
+            "serde_json",
+            "semver",
+            "indexmap",
+            "git-cliff-core::error",
+            "git-cliff-core::release",
+            "test"
           ]
         },
         {
           "package": "git-cliff-core::src::statistics",
           "domains_count": 9,
           "domains": [
-            "pretty_assertions",
-            "git-cliff-core::error",
-            "test",
-            "git-cliff-core::commit",
-            "git-cliff-core::release",
-            "chrono",
             "git-cliff-core::config",
             "regex",
-            "serde"
+            "serde",
+            "git-cliff-core::commit",
+            "pretty_assertions",
+            "git-cliff-core::error",
+            "chrono",
+            "git-cliff-core::release",
+            "test"
           ]
         },
         {
           "package": "git-cliff-core::src::remote::bitbucket",
           "domains_count": 9,
           "domains": [
-            "pretty_assertions",
-            "futures",
-            "git-cliff-core::error",
-            "test",
-            "git-cliff-core::remote",
             "async_stream",
             "git-cliff-core::config",
+            "git-cliff-core::remote",
+            "serde",
+            "pretty_assertions",
             "reqwest_middleware",
-            "serde"
+            "futures",
+            "git-cliff-core::error",
+            "test"
           ]
         }
       ],

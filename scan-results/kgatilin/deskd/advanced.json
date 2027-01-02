@@ -39,9 +39,9 @@
       "name": "modularity",
       "description": "Модульность графа должна быть >= 0.3",
       "status": "PASSED",
-      "modularity": 0.575,
+      "modularity": 0.578,
       "threshold": 0.3,
-      "communities_count": 29
+      "communities_count": 30
     },
     {
       "name": "abstractness",
@@ -631,10 +631,10 @@
           "component": "tests",
           "impact_radius": 124,
           "sample_dependents": [
-            "src::infra::task_store",
-            "src::app::adapters::federation::preflight",
-            "src::app::commands::schedule",
-            "src::app::adapters::web::panel",
+            "src::app::a2a_server",
+            "src::app::commands::session",
+            "src::app::tmux_launcher",
+            "src::infra::agent_file",
             "src::app::adapters::web::view::cards"
           ]
         },
@@ -642,99 +642,99 @@
           "component": "task",
           "impact_radius": 95,
           "sample_dependents": [
-            "src::infra::task_store",
-            "src::app::adapters::web::panel",
-            "src::app::commands::schedule",
+            "src::app::a2a_server",
+            "src::app::commands::session",
             "src::app::adapters::web::view::cards",
-            "src::app::timeout_sweep"
+            "src::infra::agent_file",
+            "src::app::bus"
           ]
         },
         {
           "component": "context",
           "impact_radius": 94,
           "sample_dependents": [
-            "src::infra::task_store",
-            "src::app::adapters::web::panel",
-            "src::app::commands::schedule",
+            "src::app::a2a_server",
+            "src::app::commands::session",
             "src::app::adapters::web::view::cards",
-            "src::app::timeout_sweep"
+            "src::infra::agent_file",
+            "src::app::bus"
           ]
         },
         {
           "component": "agent",
           "impact_radius": 93,
           "sample_dependents": [
-            "src::infra::task_store",
-            "src::app::adapters::web::panel",
-            "src::app::commands::schedule",
+            "src::app::a2a_server",
+            "src::app::commands::session",
             "src::app::adapters::web::view::cards",
-            "src::app::timeout_sweep"
+            "src::infra::agent_file",
+            "src::app::bus"
           ]
         },
         {
           "component": "message",
           "impact_radius": 92,
           "sample_dependents": [
-            "src::infra::task_store",
-            "src::app::adapters::web::panel",
-            "src::app::commands::schedule",
+            "src::app::a2a_server",
+            "src::app::commands::session",
             "src::app::adapters::web::view::cards",
-            "src::app::timeout_sweep"
+            "src::infra::agent_file",
+            "src::app::bus"
           ]
         },
         {
           "component": "statemachine",
           "impact_radius": 92,
           "sample_dependents": [
-            "src::infra::task_store",
-            "src::app::adapters::web::panel",
-            "src::app::commands::schedule",
+            "src::app::a2a_server",
+            "src::app::commands::session",
             "src::app::adapters::web::view::cards",
-            "src::app::timeout_sweep"
+            "src::infra::agent_file",
+            "src::app::bus"
           ]
         },
         {
           "component": "bus",
           "impact_radius": 74,
           "sample_dependents": [
-            "src::app::adapters::web::panel",
-            "src::app::commands::schedule",
+            "src::app::a2a_server",
+            "src::app::commands::session",
             "src::app::adapters::web::view::cards",
-            "src::app::timeout_sweep",
-            "src::app::serve"
+            "src::app::bus",
+            "src::app::commands::dashboard"
           ]
         },
         {
           "component": "events",
           "impact_radius": 61,
           "sample_dependents": [
-            "src::infra::task_store",
-            "src::app::commands::bus",
-            "src::app::commands::schedule",
-            "src::app::transcript_extractor",
-            "src::app::timeout_sweep"
+            "src::infra::sm_store",
+            "src::app::agent_state",
+            "src::app::adapters::web::view::cost",
+            "src::app::adapters::web::routes::cost_feed",
+            "src::infra::agent_file"
           ]
         },
         {
           "component": "config_types",
           "impact_radius": 60,
           "sample_dependents": [
-            "src::infra::task_store",
-            "src::app::commands::bus",
-            "src::app::commands::schedule",
-            "src::app::timeout_sweep",
-            "src::app::config_changeset"
+            "src::infra::sm_store",
+            "src::app::agent_state",
+            "src::app::adapters::web::view::cost",
+            "src::app::adapters::web::routes::cost_feed",
+            "src::infra::agent_file"
           ]
         },
         {
           "component": "workitem",
           "impact_radius": 60,
           "sample_dependents": [
-            "src::infra::task_store",
-            "src::app::commands::bus",
-            "src::app::commands::schedule",
-            "src::app::timeout_sweep",
-            "src::app::config_changeset"
+            "src::infra::sm_store",
+            "src::app::agent_state",
+            "src::app::adapters::web::view::cost",
+            "src::app::adapters::web::routes::cost_feed",
+            "src::infra::agent_file"
           ]
         }
       ],
